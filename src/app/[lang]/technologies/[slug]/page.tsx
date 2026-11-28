@@ -21,6 +21,7 @@ import { SITE_URL } from "@/lib/site";
 import { landingForCategory, landingPath } from "@/content/category-landings";
 import { Faq } from "@/components/system/Faq";
 import { LiteInstagram } from "@/components/media/LiteInstagram";
+import { FicheSections } from "@/components/technologies/FicheSections";
 
 export function generateStaticParams() {
   return locales.flatMap((lang) => technologies.map((tech) => ({ lang, slug: tech.slug })));
@@ -94,6 +95,8 @@ const t = {
     video: "En vidéo",
     play: "Lire la vidéo",
     faq: (m: string) => `Questions fréquentes sur ${m}`,
+    choose: "Je veux voir",
+    next: "Ensuite",
     steps: ["Pour qui", "Rentabilité", "Indications", "Preuves", "Technique", "Accompagnement", "Devis et démonstration"],
     proofsTitle: "Des preuves, pas seulement des promesses",
     certs: "Certifications",
@@ -148,6 +151,8 @@ const t = {
     video: "On video",
     play: "Play the video",
     faq: (m: string) => `${m}: frequently asked questions`,
+    choose: "Show me",
+    next: "Next",
     steps: ["Who it's for", "Return", "Indications", "Proof", "Technical", "Support", "Quote and demo"],
     proofsTitle: "Proof, not just promises",
     certs: "Certifications",
@@ -168,17 +173,6 @@ const t = {
     ],
   },
 } as const;
-
-/** Repère d'étape de la fiche (1 à 7) : numéro et nom de la section, au-dessus du bloc. */
-function Step({ n, label }: { n: number; label: string }) {
-  return (
-    <p className="data-label mb-4 mt-16 flex items-center gap-3 text-deep-soft">
-      <span className="text-deep">{String(n).padStart(2, "0")}</span>
-      <span className="h-px w-8 bg-deep/20" aria-hidden />
-      {label}
-    </p>
-  );
-}
 
 export default async function TechnologyDetailPage({
   params,
@@ -323,160 +317,193 @@ export default async function TechnologyDetailPage({
         )}
 
         {rich && (
-          <>
-            {/* 1. Promesse et cible (la promesse est dans l'en-tête) */}
-            <Step n={1} label={l.steps[0]} />
-            <Reveal className="glass rounded-[1.75rem] p-8 md:p-10">
-              <h2 className="display text-2xl text-deep md:text-3xl">{l.forWho}</h2>
-              <ul className="mt-6 grid gap-4 md:grid-cols-3">
-                {rich.forWho.map((x) => (
-                  <li key={x.fr} className="flex items-start gap-3 font-sans text-deep">
-                    <Check size={16} className="mt-1 shrink-0 text-[var(--rainbow-2)]" /> {x[lang]}
-                  </li>
-                ))}
-              </ul>
-            </Reveal>
-
-            {/* 2. Bénéfice économique */}
-            <Step n={2} label={l.steps[1]} />
-            <Reveal className="glass rounded-[1.75rem] p-8 md:p-10">
-              <h2 className="display text-2xl text-deep md:text-3xl">{l.profitTitle}</h2>
-              <p className="mt-4 max-w-3xl font-sans text-lg leading-relaxed text-deep">{rich.profit[lang]}</p>
-              {tech.description && <p className="mt-4 max-w-3xl font-sans leading-relaxed text-deep-soft">{tech.description[lang]}</p>}
-            </Reveal>
-
-            {/* 3. Indications */}
-            <Step n={3} label={l.steps[2]} />
-            <Reveal className="glass rounded-[1.75rem] p-8 md:p-10">
-              <h2 className="display text-2xl text-deep md:text-3xl">{l.indicationsTitle}</h2>
-              <table className="mt-6 w-full font-sans text-sm">
-                <thead>
-                  <tr className="data-label text-left text-deep-soft">
-                    <th className="pb-3 pr-4 font-normal">{l.indicationCol}</th>
-                    <th className="pb-3 font-normal">{l.techCol}</th>
-                  </tr>
-                </thead>
-                <tbody>
-                  {rich.indications.map((r) => (
-                    <tr key={r.indication.fr} className="border-t border-deep/10 align-top">
-                      <td className="py-3 pr-4 text-deep">{r.indication[lang]}</td>
-                      <td className="py-3 text-deep-soft">{loc(r.tech, lang)}</td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-              {machineIndications.length > 0 && (
-                <div className="mt-6 flex flex-wrap items-center gap-2">
-                  <span className="mr-1 font-sans text-sm text-deep-soft">{l.indicationPages}</span>
-                  {machineIndications.map((k) => (
-                    <Link key={k} href={`/${lang}${indicationPath(k)}`} className="glass-soft rounded-full px-4 py-2 font-sans text-sm text-deep transition-colors hover:bg-white">
-                      {indications[k].name[lang]}
-                    </Link>
-                  ))}
-                </div>
-              )}
-            </Reveal>
-
-            {/* 4. Preuves : seulement des faits vérifiés (fiche, marque, chiffres CELLULIFT validés, vidéo) */}
-            <Step n={4} label={l.steps[3]} />
-            <Reveal className="glass rounded-[1.75rem] p-8 md:p-10">
-              <h2 className="display text-2xl text-deep md:text-3xl">{l.proofsTitle}</h2>
-              <div className={`mt-6 grid gap-6 ${rich.instagram ? "lg:grid-cols-[1.6fr_1fr]" : ""}`}>
-                <div>
-                  <dl className={`grid grid-cols-2 gap-3 ${rich.instagram ? "" : "md:grid-cols-4"}`}>
-                    {[
-                      ...(tech.certifications?.length ? [[tech.certifications.join(" · "), l.certs]] : []),
-                      ...(rich.brand ? [[rich.brand, `${l.maker} · ${l.makerText}`]] : []),
-                      ["4 400+", l.equipped],
-                      [l.since, l.sinceText],
-                    ].map(([v, k]) => (
-                      <div key={k} className="rounded-[1.25rem] border border-deep/10 bg-white/50 p-5">
-                        <dt className="sr-only">{k}</dt>
-                        <dd className="display text-[clamp(1.3rem,2vw,1.8rem)] text-deep">{v}</dd>
-                        <dd className="mt-2 font-sans text-sm text-deep-soft">{k}</dd>
+          <FicheSections
+            chooseLabel={l.choose}
+            nextLabel={l.next}
+            sections={[
+              {
+                id: "pour-qui",
+                label: l.steps[0],
+                content: (
+                  <>
+                    <Reveal className="glass rounded-[1.75rem] p-8 md:p-10">
+                      <h2 className="display text-2xl text-deep md:text-3xl">{l.forWho}</h2>
+                      <ul className="mt-6 grid gap-4 md:grid-cols-3">
+                        {rich.forWho.map((x) => (
+                          <li key={x.fr} className="flex items-start gap-3 font-sans text-deep">
+                            <Check size={16} className="mt-1 shrink-0 text-[var(--rainbow-2)]" /> {x[lang]}
+                          </li>
+                        ))}
+                      </ul>
+                    </Reveal>
+                  </>
+                ),
+              },
+              {
+                id: "rentabilite",
+                label: l.steps[1],
+                content: (
+                  <>
+                    <Reveal className="glass rounded-[1.75rem] p-8 md:p-10">
+                      <h2 className="display text-2xl text-deep md:text-3xl">{l.profitTitle}</h2>
+                      <p className="mt-4 max-w-3xl font-sans text-lg leading-relaxed text-deep">{rich.profit[lang]}</p>
+                      {tech.description && <p className="mt-4 max-w-3xl font-sans leading-relaxed text-deep-soft">{tech.description[lang]}</p>}
+                    </Reveal>
+                  </>
+                ),
+              },
+              {
+                id: "indications",
+                label: l.steps[2],
+                content: (
+                  <>
+                    <Reveal className="glass rounded-[1.75rem] p-8 md:p-10">
+                      <h2 className="display text-2xl text-deep md:text-3xl">{l.indicationsTitle}</h2>
+                      <table className="mt-6 w-full font-sans text-sm">
+                        <thead>
+                          <tr className="data-label text-left text-deep-soft">
+                            <th className="pb-3 pr-4 font-normal">{l.indicationCol}</th>
+                            <th className="pb-3 font-normal">{l.techCol}</th>
+                          </tr>
+                        </thead>
+                        <tbody>
+                          {rich.indications.map((r) => (
+                            <tr key={r.indication.fr} className="border-t border-deep/10 align-top">
+                              <td className="py-3 pr-4 text-deep">{r.indication[lang]}</td>
+                              <td className="py-3 text-deep-soft">{loc(r.tech, lang)}</td>
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                      {machineIndications.length > 0 && (
+                        <div className="mt-6 flex flex-wrap items-center gap-2">
+                          <span className="mr-1 font-sans text-sm text-deep-soft">{l.indicationPages}</span>
+                          {machineIndications.map((k) => (
+                            <Link key={k} href={`/${lang}${indicationPath(k)}`} className="glass-soft rounded-full px-4 py-2 font-sans text-sm text-deep transition-colors hover:bg-white">
+                              {indications[k].name[lang]}
+                            </Link>
+                          ))}
+                        </div>
+                      )}
+                    </Reveal>
+                  </>
+                ),
+              },
+              {
+                id: "preuves",
+                label: l.steps[3],
+                content: (
+                  <>
+                    <Reveal className="glass rounded-[1.75rem] p-8 md:p-10">
+                      <h2 className="display text-2xl text-deep md:text-3xl">{l.proofsTitle}</h2>
+                      <div className={`mt-6 grid gap-6 ${rich.instagram ? "lg:grid-cols-[1.6fr_1fr]" : ""}`}>
+                        <div>
+                          <dl className={`grid grid-cols-2 gap-3 ${rich.instagram ? "" : "md:grid-cols-4"}`}>
+                            {[
+                              ...(tech.certifications?.length ? [[tech.certifications.join(" · "), l.certs]] : []),
+                              ...(rich.brand ? [[rich.brand, `${l.maker} · ${l.makerText}`]] : []),
+                              ["4 400+", l.equipped],
+                              [l.since, l.sinceText],
+                            ].map(([v, k]) => (
+                              <div key={k} className="rounded-[1.25rem] border border-deep/10 bg-white/50 p-5">
+                                <dt className="sr-only">{k}</dt>
+                                <dd className="display text-[clamp(1.3rem,2vw,1.8rem)] text-deep">{v}</dd>
+                                <dd className="mt-2 font-sans text-sm text-deep-soft">{k}</dd>
+                              </div>
+                            ))}
+                          </dl>
+                          {rich.proofs?.length ? (
+                            <ul className="mt-6 space-y-3">
+                              {rich.proofs.map((x) => (
+                                <li key={x.fr} className="flex items-start gap-3 font-sans text-deep">
+                                  <Check size={16} className="mt-1 shrink-0 text-[var(--rainbow-2)]" /> {x[lang]}
+                                </li>
+                              ))}
+                            </ul>
+                          ) : null}
+                        </div>
+                        {rich.instagram && (
+                          <div>
+                            <p className="data-label pb-3 text-deep-soft">{l.video}</p>
+                            <div className="mx-auto max-w-xs">
+                              <LiteInstagram url={rich.instagram} poster={tech.images?.[0] ?? "/apple-icon"} title={`${tech.name} — ${categories[tech.category][lang]}`} playLabel={l.play} />
+                            </div>
+                          </div>
+                        )}
                       </div>
-                    ))}
-                  </dl>
-                  {rich.proofs?.length ? (
-                    <ul className="mt-6 space-y-3">
-                      {rich.proofs.map((x) => (
-                        <li key={x.fr} className="flex items-start gap-3 font-sans text-deep">
-                          <Check size={16} className="mt-1 shrink-0 text-[var(--rainbow-2)]" /> {x[lang]}
-                        </li>
-                      ))}
-                    </ul>
-                  ) : null}
-                </div>
-                {rich.instagram && (
-                  <div>
-                    <p className="data-label pb-3 text-deep-soft">{l.video}</p>
-                    <div className="mx-auto max-w-xs">
-                      <LiteInstagram url={rich.instagram} poster={tech.images?.[0] ?? "/apple-icon"} title={`${tech.name} — ${categories[tech.category][lang]}`} playLabel={l.play} />
+                    </Reveal>
+                  </>
+                ),
+              },
+              {
+                id: "technique",
+                label: l.steps[4],
+                content: (
+                  <>
+                    <Reveal>
+                      <h2 className="display text-[clamp(1.6rem,2.6vw,2.5rem)] text-deep">{rich.modulesTitle?.[lang] ?? l.modules(rich.modules.length)}</h2>
+                      <div className={`mt-6 grid gap-3 sm:grid-cols-2 ${rich.modules.length === 3 ? "lg:grid-cols-3" : rich.modules.length >= 4 ? "lg:grid-cols-4" : ""}`}>
+                        {rich.modules.map((m) => (
+                          <div key={loc(m.name, "fr")} className="glass rounded-[1.5rem] p-6">
+                            <p className="data-label text-deep-soft">{loc(m.spec, lang)}</p>
+                            <h3 className="display mt-3 text-xl text-deep">{loc(m.name, lang)}</h3>
+                            <p className="mt-3 font-sans text-sm leading-relaxed text-deep-soft">{m.text[lang]}</p>
+                          </div>
+                        ))}
+                      </div>
+                    </Reveal>
+                    <div className="mt-3 grid gap-3 lg:grid-cols-2">
+                      <Reveal className="glass rounded-[1.75rem] p-8 md:p-10">
+                        <h2 className="display text-2xl text-deep md:text-3xl">{l.specsTitle}</h2>
+                        <dl className="mt-6 font-sans text-sm">
+                          {rich.specs.map(([k, v]) => (
+                            <div key={k.fr} className="grid grid-cols-[1fr_1.2fr] gap-4 border-t border-deep/10 py-3">
+                              <dt className="text-deep-soft">{k[lang]}</dt>
+                              <dd className="text-deep">{v[lang]}</dd>
+                            </div>
+                          ))}
+                        </dl>
+                      </Reveal>
+                      <Reveal className="glass rounded-[1.75rem] p-8 md:p-10">
+                        <h2 className="display text-2xl text-deep md:text-3xl">{l.protocol}</h2>
+                        <p className="mt-4 font-sans leading-relaxed text-deep-soft">{rich.protocol[lang]}</p>
+                      </Reveal>
                     </div>
-                  </div>
-                )}
-              </div>
-            </Reveal>
-
-            {/* 5. Détails techniques : modules, caractéristiques, protocoles */}
-            <Step n={5} label={l.steps[4]} />
-            <Reveal>
-              <h2 className="display text-[clamp(1.6rem,2.6vw,2.5rem)] text-deep">{rich.modulesTitle?.[lang] ?? l.modules(rich.modules.length)}</h2>
-              <div className={`mt-6 grid gap-3 sm:grid-cols-2 ${rich.modules.length === 3 ? "lg:grid-cols-3" : rich.modules.length >= 4 ? "lg:grid-cols-4" : ""}`}>
-                {rich.modules.map((m) => (
-                  <div key={loc(m.name, "fr")} className="glass rounded-[1.5rem] p-6">
-                    <p className="data-label text-deep-soft">{loc(m.spec, lang)}</p>
-                    <h3 className="display mt-3 text-xl text-deep">{loc(m.name, lang)}</h3>
-                    <p className="mt-3 font-sans text-sm leading-relaxed text-deep-soft">{m.text[lang]}</p>
-                  </div>
-                ))}
-              </div>
-            </Reveal>
-            <div className="mt-3 grid gap-3 lg:grid-cols-2">
-              <Reveal className="glass rounded-[1.75rem] p-8 md:p-10">
-                <h2 className="display text-2xl text-deep md:text-3xl">{l.specsTitle}</h2>
-                <dl className="mt-6 font-sans text-sm">
-                  {rich.specs.map(([k, v]) => (
-                    <div key={k.fr} className="grid grid-cols-[1fr_1.2fr] gap-4 border-t border-deep/10 py-3">
-                      <dt className="text-deep-soft">{k[lang]}</dt>
-                      <dd className="text-deep">{v[lang]}</dd>
-                    </div>
-                  ))}
-                </dl>
-              </Reveal>
-              <Reveal className="glass rounded-[1.75rem] p-8 md:p-10">
-                <h2 className="display text-2xl text-deep md:text-3xl">{l.protocol}</h2>
-                <p className="mt-4 font-sans leading-relaxed text-deep-soft">{rich.protocol[lang]}</p>
-              </Reveal>
-            </div>
-
-            {/* 6. Accompagnement */}
-            <Step n={6} label={l.steps[5]} />
-            <Reveal className="glass rounded-[1.75rem] p-8 md:p-10">
-              <h2 className="display text-2xl text-deep md:text-3xl">{l.includedRich(tech.name)}</h2>
-              <ol className="mt-6 grid border-t border-deep/10 md:grid-cols-2 md:gap-x-10">
-                {l.includedRichItems.map(([k, v], i) => (
-                  <li key={k} className="flex gap-4 border-b border-deep/10 py-4 font-sans text-deep">
-                    <span className="data-label pt-1 text-deep-soft">0{i + 1}</span>
-                    <span>
-                      <strong className="font-medium">{k}</strong>, {v}
-                    </span>
-                  </li>
-                ))}
-              </ol>
-              <div className="mt-6">
-                <Cta href={`/${lang}/academy`} variant="link">
-                  {l.academyLink}
-                </Cta>
-              </div>
-            </Reveal>
-
-            <Step n={7} label={l.steps[6]} />
-          </>
+                  </>
+                ),
+              },
+              {
+                id: "accompagnement",
+                label: l.steps[5],
+                content: (
+                  <>
+                    <Reveal className="glass rounded-[1.75rem] p-8 md:p-10">
+                      <h2 className="display text-2xl text-deep md:text-3xl">{l.includedRich(tech.name)}</h2>
+                      <ol className="mt-6 grid border-t border-deep/10 md:grid-cols-2 md:gap-x-10">
+                        {l.includedRichItems.map(([k, v], i) => (
+                          <li key={k} className="flex gap-4 border-b border-deep/10 py-4 font-sans text-deep">
+                            <span className="data-label pt-1 text-deep-soft">0{i + 1}</span>
+                            <span>
+                              <strong className="font-medium">{k}</strong>, {v}
+                            </span>
+                          </li>
+                        ))}
+                      </ol>
+                      <div className="mt-6">
+                        <Cta href={`/${lang}/academy`} variant="link">
+                          {l.academyLink}
+                        </Cta>
+                      </div>
+                    </Reveal>
+                  </>
+                ),
+              },
+            ]}
+          />
         )}
 
         {/* 7. Devis et démonstration (toutes les fiches) : prix jamais publié, démo en agence, devis par formulaire ou WhatsApp */}
-        <Reveal className={`glass grid gap-6 rounded-[1.75rem] p-8 md:grid-cols-[1fr_auto] md:items-center md:p-10 ${rich ? "" : "mt-3"}`}>
+        <Reveal className={`glass grid gap-6 rounded-[1.75rem] p-8 md:grid-cols-[1fr_auto] md:items-center md:p-10 ${rich ? "mt-10" : "mt-3"}`}>
           <div>
             <p className="data-label text-deep-soft">{l.price}</p>
             <h2 className="display mt-3 text-2xl text-deep md:text-3xl">{rich ? l.demoTitle(tech.name) : l.priceTitle}</h2>
