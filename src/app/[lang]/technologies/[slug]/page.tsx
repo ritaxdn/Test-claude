@@ -95,8 +95,6 @@ const t = {
     video: "En vidéo",
     play: "Lire la vidéo",
     faq: (m: string) => `Questions fréquentes sur ${m}`,
-    choose: "Je veux voir",
-    next: "Ensuite",
     steps: ["Pour qui", "Rentabilité", "Indications", "Preuves", "Technique", "Accompagnement", "Devis et démonstration"],
     proofsTitle: "Des preuves, pas seulement des promesses",
     certs: "Certifications",
@@ -151,8 +149,6 @@ const t = {
     video: "On video",
     play: "Play the video",
     faq: (m: string) => `${m}: frequently asked questions`,
-    choose: "Show me",
-    next: "Next",
     steps: ["Who it's for", "Return", "Indications", "Proof", "Technical", "Support", "Quote and demo"],
     proofsTitle: "Proof, not just promises",
     certs: "Certifications",
@@ -318,8 +314,6 @@ export default async function TechnologyDetailPage({
 
         {rich && (
           <FicheSections
-            chooseLabel={l.choose}
-            nextLabel={l.next}
             sections={[
               {
                 id: "pour-qui",
