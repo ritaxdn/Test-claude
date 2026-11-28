@@ -1,7 +1,14 @@
 import type { LocalizedText } from "./technologies";
 
 /**
- * Fiches machines enrichies (pages produit qui rankent : technologies, pour quel cabinet, protocole, FAQ, vidéo).
+ * Fiches machines enrichies. Plan de rédaction de chaque fiche (ordre d'affichage) :
+ *   1. Promesse et cible : `h1`, `hook`, `forWho`
+ *   2. Bénéfice économique : `profit`
+ *   3. Indications : `indications`
+ *   4. Preuves : `proofs` (+ certifications de la fiche, marque, vidéo, chiffres CELLULIFT)
+ *   5. Détails techniques : `modules`, `specs`, `protocol`
+ *   6. Accompagnement : installation, formation, protocoles, garantie (commun à toutes les fiches)
+ *   7. Devis / démonstration : prix sur demande, boutons (commun à toutes les fiches)
  * Uniquement des informations de la brochure LGL Expert ou validées par Cellulift.
  * Prix : toujours « sur demande » (choix Cellulift, ne pas publier de prix).
  */
@@ -33,6 +40,8 @@ export type RichSheet = {
   faq: { q: LocalizedText; a: LocalizedText }[];
   /** Vidéo Instagram de la machine (reel) */
   instagram?: string;
+  /** Preuves propres à la machine (études, références, résultats publiés), validées par Cellulift (facultatif) */
+  proofs?: LocalizedText[];
 };
 
 const t = (fr: string, en: string): LocalizedText => ({ fr, en });
