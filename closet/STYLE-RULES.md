@@ -4,7 +4,7 @@ Mises à jour à partir de ce que la propriétaire garde, modifie ou supprime. �
 
 ## Organisation
 - Les nouvelles tenues vont directement dans **Mes tenues**, sans collection.
-- Ce qu'elle supprime (une tenue ou une collection) ne doit jamais être recréé.
+- Ce qu'elle supprime (une tenue ou une collection) ne doit jamais être recréé, ni à l'identique ni presque : avant d'écrire une tenue, comparer ses pièces principales (veste, haut, bas, robe, chaussures) aux tenues supprimées et refuser si 3 pièces ou plus sont les mêmes. Ne pas non plus recopier une tenue existante en la renommant.
 - Ne rien supprimer sans son accord, sauf si elle dit « enlève » / « supprime » / « ew ».
 - Ses changements de pièces sont des leçons : regarder le diff avant de proposer d'autres tenues.
 
