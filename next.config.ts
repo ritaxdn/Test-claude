@@ -5,10 +5,10 @@ import type { NextConfig } from "next";
 const csp = [
   "default-src 'self'",
   // cdn.jsdelivr.net + cdnjs : bibliothèques chargées par le CRM (/crm), dont Supabase JS.
-  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://va.vercel-scripts.com https://*.clarity.ms https://cdn.jsdelivr.net https://cdnjs.cloudflare.com",
+  "script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://va.vercel-scripts.com https://*.clarity.ms https://cdn.jsdelivr.net https://cdnjs.cloudflare.com https://connect.facebook.net",
   // *.supabase.co : API (REST) et temps réel (WebSocket) du CRM.
-  "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://vitals.vercel-insights.com https://*.clarity.ms https://*.supabase.co wss://*.supabase.co",
-  "img-src 'self' data: blob: https://*.google-analytics.com https://www.googletagmanager.com https://*.clarity.ms https://c.bing.com",
+  "connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://www.googletagmanager.com https://vitals.vercel-insights.com https://*.clarity.ms https://*.supabase.co wss://*.supabase.co https://www.facebook.com https://connect.facebook.net",
+  "img-src 'self' data: blob: https://*.google-analytics.com https://www.googletagmanager.com https://*.clarity.ms https://c.bing.com https://www.facebook.com",
   // fonts.googleapis.com (feuille de style) + fonts.gstatic.com (fichiers de police) : polices Google du site et du CRM.
   "style-src 'self' 'unsafe-inline' https://fonts.googleapis.com",
   "font-src 'self' data: https://fonts.gstatic.com",
