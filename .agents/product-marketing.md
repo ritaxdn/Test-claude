@@ -1,6 +1,6 @@
 # Product Marketing Context — CELLULIFT
 
-**Document version:** v2
+**Document version:** v3
 **Last updated:** 2026-12-05
 
 > Brouillon rédigé à partir des textes du site cellulift.ma (repo `src/content/`). Les mentions **À COMPLÉTER** signalent ce que le site ne dit pas : à remplir par l'équipe Cellulift, sans inventer.
@@ -132,11 +132,12 @@
 ## Goals
 **Business goal:** Générer des demandes qualifiées de professionnels et les convertir en ventes d'équipements, au Maroc puis en Afrique.
 **Conversion action:** (1) Réserver une démo au showroom · (2) Parler à un expert (formulaire, WhatsApp) · (3) Télécharger le guide « 7 questions avant d'investir » (lead magnet).
-**Current channels:** bouche-à-oreille, Instagram, commerciaux et salons (pas de publicité payante). Marketing géré par une seule personne. Priorité T1 : ventes rapides.
+**Current channels:** bouche-à-oreille, Instagram, commerciaux et salons (pas de publicité payante jusqu'ici ; Meta Ads en préparation). Marketing géré par une seule personne. Priorité T1 : ventes rapides.
 **Current metrics:** **À COMPLÉTER** (leads/mois, taux démo → vente, panier moyen). Repères SEO notés dans le code : « lgl expert » 3e (oct. 2026), « où acheter appareils esthétiques Maroc » 8e (nov. 2026).
 
 ## Paid Ads (optional)
-Aucun budget publicitaire à ce jour (2026-12-05). Première dépense à tester plus tard : reciblage Meta.
+Meta Ads (Facebook + Instagram), budget 9 000 MAD / mois (plafond 10 000 MAD), lancement prévu. Plan : `marketing/meta-ads-cellulift.md`.
+**Conversion principale :** conversation WhatsApp qualifiée (professionnel + ville + technologie). Pas de pixel Meta sur le site à ce jour.
 **Agent may:** read, compare, flag, draft, recommend
 **Agent may not (without approval):** change budgets or bids, pause or launch, edit tracking, publish ads
 
@@ -149,5 +150,6 @@ Aucun budget publicitaire à ce jour (2026-12-05). Première dépense à tester 
 
 ## Changelog
 *Newest first. One line per revision: what changed and why.*
+- v3 (2026-12-05) — Section Paid Ads : budget Meta < 10 000 MAD/mois, conversion WhatsApp qualifiée, absence de pixel.
 - v2 (2026-12-05) — Ajout des canaux actuels, de l'équipe (une personne), de l'absence de budget pub et de la priorité ventes rapides, pour le plan 90 jours.
 - v1 (2026-12-05) — Initial context, rédigé à partir des textes du site cellulift.ma.
