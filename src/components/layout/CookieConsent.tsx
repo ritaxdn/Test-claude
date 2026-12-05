@@ -9,9 +9,9 @@ import type { Locale } from "@/lib/i18n/config";
 const KEY = "cellulift-consent"; // "accepted" | "refused"
 // Identifiant Google Analytics 4 de Cellulift (surchargeable par la variable NEXT_PUBLIC_GA_ID).
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-0MVP9EQYZ4";
-// Identifiant du pixel Meta (Facebook / Instagram), à renseigner dans la variable NEXT_PUBLIC_META_PIXEL_ID.
-// Vide = pixel désactivé.
-const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || "";
+// Identifiant du pixel Meta (Facebook / Instagram) de Cellulift (surchargeable par la variable NEXT_PUBLIC_META_PIXEL_ID).
+// Chargé uniquement après acceptation des cookies.
+const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || "1987456479328156";
 // Identifiant Microsoft Clarity (enregistrements anonymes des visites, cartes de clics).
 const CLARITY_ID = process.env.NEXT_PUBLIC_CLARITY_ID || "ytopy1tfoy";
 
