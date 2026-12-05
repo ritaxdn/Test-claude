@@ -5,24 +5,29 @@ import Link from "next/link";
 import Script from "next/script";
 import type { Locale } from "@/lib/i18n/config";
 
-const KEY = "cellulift-consent"; // "accepted" | "refused"
+// v2 : ajout du pixel Meta. Nouvelle clé pour redemander leur accord aux visiteurs qui avaient accepté l'ancien bandeau.
+const KEY = "cellulift-consent-v2"; // "accepted" | "refused"
 // Identifiant Google Analytics 4 de Cellulift (surchargeable par la variable NEXT_PUBLIC_GA_ID).
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-0MVP9EQYZ4";
 // Identifiant Microsoft Clarity (enregistrements anonymes des visites, cartes de clics).
 const CLARITY_ID = process.env.NEXT_PUBLIC_CLARITY_ID || "ytopy1tfoy";
+// Identifiant du pixel Meta (Facebook / Instagram Ads) de Cellulift (surchargeable par NEXT_PUBLIC_META_PIXEL_ID).
+const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || "1987456479328156";
+// Clics WhatsApp et téléphone envoyés au pixel Meta comme « Contact » (aucune donnée personnelle).
+const META_CLICK_TRACKING = `document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a||!window.fbq)return;var h=a.getAttribute('href')||'';if(/wa\\.me|whatsapp/.test(h))fbq('track','Contact',{content_name:'whatsapp'});else if(h.indexOf('tel:')===0)fbq('track','Contact',{content_name:'telephone'});},true);`;
 
 // Clics suivis dans Google Analytics : appel, e-mail, WhatsApp, prise de rendez-vous, boutons vers le formulaire.
 const CLICK_TRACKING = `document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href]');if(!a)return;var h=a.getAttribute('href')||'';var n=h.indexOf('tel:')===0?'clic_telephone':h.indexOf('mailto:')===0?'clic_email':/wa\\.me|whatsapp/.test(h)?'clic_whatsapp':/cal\\.com/.test(h)?'clic_rendez_vous':/[?&]sujet=/.test(h)?'clic_bouton_contact':null;if(n)gtag('event',n,{lien:h,page:location.pathname});},true);`;
 
 const t = {
   fr: {
-    text: "Nous utilisons des cookies de mesure d'audience pour améliorer le site, uniquement avec votre accord.",
+    text: "Nous utilisons des cookies de mesure d'audience et de publicité (Google, Meta) pour améliorer le site et nos annonces, uniquement avec votre accord.",
     accept: "Accepter",
     refuse: "Refuser",
     more: "En savoir plus",
   },
   en: {
-    text: "We use analytics cookies to improve the website, only with your consent.",
+    text: "We use analytics and advertising cookies (Google, Meta) to improve the website and our ads, only with your consent.",
     accept: "Accept",
     refuse: "Decline",
     more: "Learn more",
@@ -46,7 +51,7 @@ function readChoice() {
 }
 
 /**
- * Bandeau de consentement aux cookies. Google Analytics (si NEXT_PUBLIC_GA_ID est défini) ne se charge
+ * Bandeau de consentement aux cookies. Google Analytics, Clarity et le pixel Meta ne se chargent
  * qu'après acceptation. Le lien « Cookies » du pied de page rouvre le bandeau (événement « open-cookie-consent »).
  */
 export function CookieConsent({ locale }: { locale: Locale }) {
@@ -84,6 +89,11 @@ export function CookieConsent({ locale }: { locale: Locale }) {
       {CLARITY_ID && choice === "accepted" && (
         <Script id="clarity" strategy="afterInteractive">
           {`(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window,document,"clarity","script","${CLARITY_ID}");`}
+        </Script>
+      )}
+      {META_PIXEL_ID && choice === "accepted" && (
+        <Script id="meta-pixel" strategy="afterInteractive">
+          {`!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${META_PIXEL_ID}');fbq('track','PageView');${META_CLICK_TRACKING}`}
         </Script>
       )}
       {choice === null && (

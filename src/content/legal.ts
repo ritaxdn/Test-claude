@@ -20,7 +20,7 @@ export const privacy: Record<"fr" | "en", Doc> = {
         p: [
           "Formulaire de contact : nom, adresse e-mail, téléphone, activité, objet et contenu de votre message.",
           "Mesure d'audience : statistiques de visite anonymes (pages vues, type d'appareil, pays), sans cookie publicitaire.",
-          "Cookies de mesure d'audience détaillée (Google Analytics, Microsoft Clarity) : uniquement si vous les acceptez dans le bandeau cookies. Clarity enregistre de façon anonyme la navigation (clics, défilement) pour améliorer le site ; les champs des formulaires sont masqués.",
+          "Cookies de mesure d'audience détaillée (Google Analytics, Microsoft Clarity) et cookie publicitaire du pixel Meta (Facebook, Instagram) : uniquement si vous les acceptez dans le bandeau cookies. Clarity enregistre de façon anonyme la navigation (clics, défilement) pour améliorer le site ; les champs des formulaires sont masqués. Le pixel Meta mesure les visites et les demandes venues de nos annonces et permet de vous montrer nos annonces sur Facebook et Instagram ; il ne reçoit ni votre nom, ni votre e-mail, ni votre téléphone.",
         ],
       },
       {
@@ -71,7 +71,7 @@ export const privacy: Record<"fr" | "en", Doc> = {
         p: [
           "Contact form: name, email address, phone, activity, subject and message.",
           "Audience measurement: anonymous visit statistics (pages viewed, device type, country), without advertising cookies.",
-          "Detailed analytics cookies (Google Analytics, Microsoft Clarity): only if you accept them in the cookie banner. Clarity anonymously records browsing (clicks, scrolling) to improve the website; form fields are masked.",
+          "Detailed analytics cookies (Google Analytics, Microsoft Clarity) and the Meta pixel advertising cookie (Facebook, Instagram): only if you accept them in the cookie banner. Clarity anonymously records browsing (clicks, scrolling) to improve the website; form fields are masked. The Meta pixel measures visits and requests coming from our ads and lets us show you our ads on Facebook and Instagram; it never receives your name, email or phone number.",
         ],
       },
       {
