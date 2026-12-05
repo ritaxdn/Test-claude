@@ -1,7 +1,14 @@
 import type { LocalizedText } from "./technologies";
 
 /**
- * Fiches machines enrichies (pages produit qui rankent : technologies, pour quel cabinet, protocole, FAQ, vidéo).
+ * Fiches machines enrichies. Plan de rédaction de chaque fiche (ordre d'affichage) :
+ *   1. Promesse et cible : `h1`, `hook`, `forWho`
+ *   2. Bénéfice économique : `profit`
+ *   3. Indications : `indications`
+ *   4. Preuves : `proofs` (+ certifications de la fiche, marque, vidéo, chiffres CELLULIFT)
+ *   5. Détails techniques : `modules`, `specs`, `protocol`
+ *   6. Accompagnement : installation, formation, protocoles, garantie (commun à toutes les fiches)
+ *   7. Devis / démonstration : prix sur demande, boutons (commun à toutes les fiches)
  * Uniquement des informations de la brochure LGL Expert ou validées par Cellulift.
  * Prix : toujours « sur demande » (choix Cellulift, ne pas publier de prix).
  */
@@ -28,9 +35,13 @@ export type RichSheet = {
   specs: [LocalizedText, LocalizedText][];
   /** Maillage : fiches proches */
   related: string[];
+  /** Pages du site à ajouter dans « Pour aller plus loin » : [libellé, chemin sans langue] (facultatif) */
+  seeAlso?: [LocalizedText, string][];
   faq: { q: LocalizedText; a: LocalizedText }[];
   /** Vidéo Instagram de la machine (reel) */
   instagram?: string;
+  /** Preuves propres à la machine (études, références, résultats publiés), validées par Cellulift (facultatif) */
+  proofs?: LocalizedText[];
 };
 
 const t = (fr: string, en: string): LocalizedText => ({ fr, en });
@@ -747,6 +758,7 @@ export const richSheets: Record<string, RichSheet> = {
       [t("Fabricant", "Manufacturer"), t("LGL Expert", "LGL Expert")],
     ],
     related: ["hot-power", "longishape"],
+    seeAlso: [[t("Machine de sculpture musculaire au Maroc", "Muscle sculpting machine in Morocco"), "/machine-sculpture-musculaire"]],
     faq: [
       {
         q: t("Comment fonctionne Steel Muscle ?", "How does Steel Muscle work?"),

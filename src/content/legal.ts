@@ -20,7 +20,7 @@ export const privacy: Record<"fr" | "en", Doc> = {
         p: [
           "Formulaire de contact : nom, adresse e-mail, téléphone, activité, objet et contenu de votre message.",
           "Mesure d'audience : statistiques de visite anonymes (pages vues, type d'appareil, pays), sans cookie publicitaire.",
-          "Cookies de mesure d'audience détaillée (Google Analytics, Microsoft Clarity) : uniquement si vous les acceptez dans le bandeau cookies. Clarity enregistre de façon anonyme la navigation (clics, défilement) pour améliorer le site ; les champs des formulaires sont masqués.",
+          "Cookies de mesure d'audience et de publicité (Google Analytics, Microsoft Clarity, pixel Meta) : uniquement si vous les acceptez dans le bandeau cookies. Clarity enregistre de façon anonyme la navigation (clics, défilement) pour améliorer le site ; les champs des formulaires sont masqués. Le pixel Meta mesure les visites et les demandes venant de nos publicités Facebook et Instagram, et permet de montrer nos publicités aux personnes qui ont visité le site ; il ne reçoit ni votre nom, ni votre e-mail, ni votre téléphone.",
         ],
       },
       {
@@ -28,6 +28,7 @@ export const privacy: Record<"fr" | "en", Doc> = {
         p: [
           "Répondre à vos demandes (information, devis, démonstration, formation, support).",
           "Améliorer le site et comprendre comment il est utilisé.",
+          "Si vous l'acceptez : mesurer l'efficacité de nos publicités (Google, Meta) et les montrer aux personnes qui ont visité le site.",
           "Aucune donnée n'est vendue ni cédée à des tiers à des fins commerciales.",
         ],
       },
@@ -36,6 +37,7 @@ export const privacy: Record<"fr" | "en", Doc> = {
         p: [
           "Les équipes Cellulift et Cellulift Academy concernées par votre demande.",
           "Nos prestataires techniques, uniquement pour faire fonctionner le site : hébergement (Vercel) et envoi des e-mails du formulaire (Resend).",
+          "Si vous acceptez les cookies : Google (Analytics), Microsoft (Clarity) et Meta (pixel Facebook / Instagram), pour la mesure d'audience et la publicité.",
         ],
       },
       {
@@ -71,7 +73,7 @@ export const privacy: Record<"fr" | "en", Doc> = {
         p: [
           "Contact form: name, email address, phone, activity, subject and message.",
           "Audience measurement: anonymous visit statistics (pages viewed, device type, country), without advertising cookies.",
-          "Detailed analytics cookies (Google Analytics, Microsoft Clarity): only if you accept them in the cookie banner. Clarity anonymously records browsing (clicks, scrolling) to improve the website; form fields are masked.",
+          "Analytics and advertising cookies (Google Analytics, Microsoft Clarity, Meta pixel): only if you accept them in the cookie banner. Clarity anonymously records browsing (clicks, scrolling) to improve the website; form fields are masked. The Meta pixel measures visits and requests coming from our Facebook and Instagram ads, and lets us show our ads to people who visited the website; it never receives your name, email or phone number.",
         ],
       },
       {
@@ -79,6 +81,7 @@ export const privacy: Record<"fr" | "en", Doc> = {
         p: [
           "Answering your requests (information, quote, demonstration, training, support).",
           "Improving the website and understanding how it is used.",
+          "If you accept: measuring the effectiveness of our ads (Google, Meta) and showing them to people who visited the website.",
           "No data is sold or transferred to third parties for commercial purposes.",
         ],
       },
@@ -87,6 +90,7 @@ export const privacy: Record<"fr" | "en", Doc> = {
         p: [
           "The Cellulift and Cellulift Academy teams concerned by your request.",
           "Our technical providers, only to run the website: hosting (Vercel) and delivery of contact form emails (Resend).",
+          "If you accept cookies: Google (Analytics), Microsoft (Clarity) and Meta (Facebook / Instagram pixel), for analytics and advertising.",
         ],
       },
       {

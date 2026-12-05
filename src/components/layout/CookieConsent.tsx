@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import { usePathname } from "next/navigation";
 import Link from "next/link";
 import Script from "next/script";
 import type { Locale } from "@/lib/i18n/config";
@@ -8,6 +9,9 @@ import type { Locale } from "@/lib/i18n/config";
 const KEY = "cellulift-consent"; // "accepted" | "refused"
 // Identifiant Google Analytics 4 de Cellulift (surchargeable par la variable NEXT_PUBLIC_GA_ID).
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "G-0MVP9EQYZ4";
+// Identifiant du pixel Meta (Facebook / Instagram) de Cellulift (surchargeable par la variable NEXT_PUBLIC_META_PIXEL_ID).
+// Chargé uniquement après acceptation des cookies.
+const META_PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || "1987456479328156";
 // Identifiant Microsoft Clarity (enregistrements anonymes des visites, cartes de clics).
 const CLARITY_ID = process.env.NEXT_PUBLIC_CLARITY_ID || "ytopy1tfoy";
 
@@ -16,13 +20,13 @@ const CLICK_TRACKING = `document.addEventListener('click',function(e){var a=e.ta
 
 const t = {
   fr: {
-    text: "Nous utilisons des cookies de mesure d'audience pour améliorer le site, uniquement avec votre accord.",
+    text: "Nous utilisons des cookies de mesure d'audience et de publicité (Google, Meta, Microsoft), uniquement avec votre accord.",
     accept: "Accepter",
     refuse: "Refuser",
     more: "En savoir plus",
   },
   en: {
-    text: "We use analytics cookies to improve the website, only with your consent.",
+    text: "We use analytics and advertising cookies (Google, Meta, Microsoft), only with your consent.",
     accept: "Accept",
     refuse: "Decline",
     more: "Learn more",
@@ -46,7 +50,7 @@ function readChoice() {
 }
 
 /**
- * Bandeau de consentement aux cookies. Google Analytics (si NEXT_PUBLIC_GA_ID est défini) ne se charge
+ * Bandeau de consentement aux cookies. Google Analytics, Microsoft Clarity et le pixel Meta ne se chargent
  * qu'après acceptation. Le lien « Cookies » du pied de page rouvre le bandeau (événement « open-cookie-consent »).
  */
 export function CookieConsent({ locale }: { locale: Locale }) {
@@ -62,6 +66,18 @@ export function CookieConsent({ locale }: { locale: Locale }) {
     window.addEventListener("open-cookie-consent", reopen);
     return () => window.removeEventListener("open-cookie-consent", reopen);
   }, []);
+
+  // Pixel Meta : une page vue à chaque changement de page (navigation sans rechargement de Next.js).
+  // La première page vue est envoyée par le script d'initialisation.
+  const pathname = usePathname();
+  const firstPath = useRef(true);
+  useEffect(() => {
+    if (firstPath.current) {
+      firstPath.current = false;
+      return;
+    }
+    (window as unknown as { fbq?: (c: string, e: string) => void }).fbq?.("track", "PageView");
+  }, [pathname]);
 
   const decide = (value: "accepted" | "refused") => {
     try {
@@ -80,6 +96,11 @@ export function CookieConsent({ locale }: { locale: Locale }) {
             {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','${GA_ID}',{anonymize_ip:true});${CLICK_TRACKING}`}
           </Script>
         </>
+      )}
+      {META_PIXEL_ID && choice === "accepted" && (
+        <Script id="meta-pixel" strategy="afterInteractive">
+          {`!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${META_PIXEL_ID}');fbq('track','PageView');`}
+        </Script>
       )}
       {CLARITY_ID && choice === "accepted" && (
         <Script id="clarity" strategy="afterInteractive">
@@ -103,14 +124,14 @@ export function CookieConsent({ locale }: { locale: Locale }) {
             <button
               type="button"
               onClick={() => decide("accepted")}
-              className="glass-strong relative rounded-full px-5 py-2 font-sans text-sm font-medium text-deep transition-colors hover:bg-white"
+              className="btn btn-primary btn-sm"
             >
               {c.accept}
             </button>
             <button
               type="button"
               onClick={() => decide("refused")}
-              className="rounded-full border border-deep/20 px-5 py-2 font-sans text-sm text-deep transition-colors hover:bg-white/70"
+              className="btn btn-secondary btn-sm"
             >
               {c.refuse}
             </button>
