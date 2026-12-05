@@ -1,0 +1,243 @@
+<title>Le Dressing</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,500;0,6..96,700;1,6..96,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday, a fashion magazine you live in
+   IDEA a lookbook: every outfit shown as a flat-lay, the wardrobe as a colour spectrum
+   PICTURE today's outfit laid out flat on the page, pieces sized by their role
+   COLOUR pure white ground, black ink, chocolate #4a2a1c, fuchsia #d6337a accent
+   TYPE Bodoni Moda (magazine titles) + Inter
+   LAYOUT laptop: flat-lay left, story right, spectrum band below; phone: flat-lay, story, bottom tab bar */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#121010);--ink:light-dark(#161211,#f3eeea);--soft:light-dark(#f6f3f1,#1d1918);--line:light-dark(#e7e1dd,#2f2927);--mute:light-dark(#6f6560,#a99e98);--choc:light-dark(#4a2a1c,#d9b8a4);--pink:light-dark(#c2185b,#ff6fa5);--tile:light-dark(#fff,#f4f0ed)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Bodoni Moda",Didot,Georgia,serif;font-weight:500;letter-spacing:-.02em;line-height:1.05;margin:0}
+button,input{font:inherit;color:inherit}
+.wrap{max-width:1240px;margin:0 auto;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:20px;padding-block:14px}
+.logo{font-family:"Bodoni Moda",serif;font-size:28px;font-weight:700;letter-spacing:-.01em;white-space:nowrap}
+nav.top{display:flex;gap:4px;margin-left:auto}
+nav button,.tabbar button{border:0;background:none;padding:8px 14px;border-radius:999px;cursor:pointer;font-weight:500}
+nav button[aria-current=true]{background:var(--ink);color:var(--bg)}
+.search{flex:0 1 280px;border:1px solid var(--line);border-radius:999px;padding:9px 16px;background:var(--soft)}
+.tabbar{display:none}
+main{padding-block:28px 60px}
+.view[hidden]{display:none}
+/* flat-lay */
+.flat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-auto-rows:1fr;grid-auto-flow:dense;gap:10px;background:var(--soft);border-radius:18px;padding:14px;aspect-ratio:1}
+.flat .p{background:var(--tile);border-radius:12px;display:grid;place-items:center;overflow:hidden;position:relative}
+.flat .p img{width:88%;height:88%;object-fit:contain}
+.flat .tall{grid-row:span 2}.flat .wide{grid-column:span 2}
+.flat .p span{position:absolute;left:8px;bottom:6px;font-size:11px;color:#6f6560;max-width:90%;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.flat.mini{gap:5px;padding:7px;border-radius:12px}.flat.mini .p{border-radius:7px}.flat.mini .p span{display:none}
+/* today */
+.today{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:center}
+.story .kicker{color:var(--pink);font-weight:600;font-size:14px;margin:0 0 10px}
+.story h1{font-size:clamp(34px,4.4vw,52px)}
+.story .note{font-size:17px;color:var(--mute);margin:16px 0 20px;max-width:52ch}
+.pieces{list-style:none;margin:0 0 22px;padding:0;border-top:1px solid var(--line)}
+.pieces li{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--line);font-size:15px}
+.pieces li small{color:var(--mute);white-space:nowrap}
+.btn{border:1px solid var(--ink);background:var(--ink);color:var(--bg);border-radius:999px;padding:11px 20px;cursor:pointer;font-weight:500}
+.btn.ghost{background:none;color:var(--ink)}
+.btn:hover{opacity:.85}
+.row{display:flex;gap:10px;flex-wrap:wrap}
+/* spectrum */
+.band{margin-top:56px;padding-top:28px;border-top:1px solid var(--line)}
+.band h2{font-size:clamp(26px,3vw,34px);margin-bottom:6px}
+.band p.sub{color:var(--mute);margin:0 0 18px}
+.spectrum{display:flex;height:76px;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+.spectrum button{border:0;padding:0;cursor:pointer;position:relative;transition:flex .3s}
+.spectrum button:hover{filter:brightness(1.08)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:12px;font-size:14px;color:var(--mute)}
+.legend b{color:var(--ink);font-weight:600}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:16px;margin-top:28px}
+.stats div{border-top:2px solid var(--ink);padding-top:10px}
+.stats strong{display:block;font-family:"Bodoni Moda",serif;font-size:40px;font-weight:500;line-height:1}
+.stats span{color:var(--mute);font-size:14px}
+/* filters & grids */
+.bar{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding-bottom:4px;margin-bottom:12px}
+.bar::-webkit-scrollbar{display:none}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:7px 14px;white-space:nowrap;cursor:pointer;font-size:14px;display:inline-flex;align-items:center;gap:7px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.dot{width:12px;height:12px;border-radius:50%;border:1px solid rgba(0,0,0,.15);flex:none}
+.count{color:var(--mute);font-size:14px;margin:6px 0 16px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:18px 14px}
+.card{border:0;background:none;padding:0;text-align:left;cursor:pointer}
+.card .ph{background:var(--soft);border-radius:14px;aspect-ratio:1;display:grid;place-items:center}
+.card .ph img{width:86%;height:86%;object-fit:contain}
+.card b{display:block;font-weight:500;font-size:14px;margin-top:8px;line-height:1.3}
+.card small{color:var(--mute);font-size:13px}
+.lgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:26px 18px}
+.look{border:0;background:none;padding:0;text-align:left;cursor:pointer}
+.look h3{font-size:20px;margin-top:10px}
+.look p{color:var(--mute);font-size:14px;margin:4px 0 0;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tag{display:inline-block;font-size:12px;font-weight:600;color:var(--pink);margin-top:6px}
+/* sheet */
+dialog{border:0;border-radius:22px;padding:0;width:min(880px,94vw);max-height:90vh;background:var(--bg);color:var(--ink)}
+dialog::backdrop{background:rgba(20,14,12,.5)}
+.sheet{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;padding:28px}
+.sheet h2{font-size:clamp(28px,3.4vw,38px)}
+.sheet .big{background:var(--soft);border-radius:16px;aspect-ratio:1;display:grid;place-items:center}
+.sheet .big img{width:86%;height:86%;object-fit:contain}
+.close{position:sticky;top:12px;float:right;margin:12px 12px 0 0;border:0;background:var(--soft);width:40px;height:40px;border-radius:50%;cursor:pointer;font-size:20px;z-index:2}
+.meta{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:16px 0;font-size:15px}
+.meta dt{color:var(--mute)}.meta dd{margin:0}
+.minis{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.minis button{border:0;background:none;padding:0;cursor:pointer;text-align:left;font-size:12px;color:var(--mute)}
+.foot{color:var(--mute);font-size:13px;margin-top:48px}
+#load{padding:60px 0;color:var(--mute)}
+@media(max-width:860px){.today{grid-template-columns:1fr}.sheet{grid-template-columns:1fr;padding:20px}}
+@media(max-width:640px){
+ nav.top{display:none}.search{flex:1}
+ .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--line);padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px))}
+ .tabbar button{flex:1;font-size:13px;padding:10px 4px;border-radius:12px}
+ .tabbar button[aria-current=true]{background:var(--soft);font-weight:600}
+ main{padding-bottom:110px}
+ .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.lgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 12px}
+ .look h3{font-size:16px}.look p{display:none}
+ .logo{font-size:24px}.spectrum{height:56px}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<header><div class="wrap">
+  <div class="logo">Le Dressing</div>
+  <input id="q" class="search" type="search" placeholder="Chercher : python, satin, Napoléon…" aria-label="Chercher">
+  <nav class="top" aria-label="Sections"><button data-v="today">Aujourd'hui</button><button data-v="closet">Dressing</button><button data-v="looks">Tenues</button></nav>
+</div></header>
+
+<main class="wrap">
+  <p id="load">Chargement de ta garde-robe…</p>
+  <section class="view" id="v-today" hidden>
+    <div class="today">
+      <div id="flatToday"></div>
+      <div class="story">
+        <p class="kicker" id="tKick"></p>
+        <h1 id="tName"></h1>
+        <p class="note" id="tNote"></p>
+        <ul class="pieces" id="tPieces"></ul>
+        <div class="row"><button class="btn" id="tNext">Une autre tenue</button><button class="btn ghost" data-v="looks">Toutes mes tenues</button></div>
+      </div>
+    </div>
+    <div class="band">
+      <h2>Ta garde-robe en couleurs</h2>
+      <p class="sub">Chaque bande a la largeur du nombre de pièces de cette couleur. Touche une couleur pour voir les pièces.</p>
+      <div class="spectrum" id="spectrum"></div>
+      <div class="legend" id="legend"></div>
+      <div class="stats" id="stats"></div>
+    </div>
+  </section>
+  <section class="view" id="v-closet" hidden>
+    <div class="bar" id="groupBar"></div>
+    <div class="bar" id="colorBar"></div>
+    <p class="count" id="cCount"></p>
+    <div class="grid" id="cGrid"></div>
+  </section>
+  <section class="view" id="v-looks" hidden>
+    <div class="bar" id="collBar"></div>
+    <p class="count" id="lCount"></p>
+    <div class="lgrid" id="lGrid"></div>
+  </section>
+  <p class="foot">Proposition de nouvelle interface, construite avec tes pièces et tes tenues du 5 décembre. Elle est en lecture seule : rien n'est modifié dans ton dressing.</p>
+</main>
+<nav class="tabbar" aria-label="Sections"><button data-v="today">Aujourd'hui</button><button data-v="closet">Dressing</button><button data-v="looks">Tenues</button></nav>
+<dialog id="sheet"><button class="close" id="sheetX" aria-label="Fermer">×</button><div id="sheetBody"></div></dialog>
+
+<script>
+{
+const COLORS={"Noir":"#111","Blanc":"#fafafa","Beige":"#e3d3bd","Marron":"#7a4b2b","Doré":"#c9a646","Argenté":"#c5c7cb","Gris":"#8a8d91","Rose":"#d6337a","Rouge":"#c0272d","Orange":"#e8890c","Jaune":"#f2d230","Bleu":"#2446b5","Vert":"#5f9a4b","Violet":"#8d4bc4","Multicolore":"conic-gradient(#d6337a,#c9a646,#5f9a4b,#2446b5,#d6337a)"};
+const GROUPS=[["Hauts",["T-shirts","Débardeurs","Crop tops","Bodies","Blouses & tops","Chemises","Pulls & gilets"]],["Bas",["Jeans","Pantalons","Jupes","Leggings"]],["Robes & combis",["Robes","Combinaisons"]],["Vestes & manteaux",["Vestes","Manteaux","Trenchs","Fourrures"]],["Chaussures",["Talons","Plats","Sneakers","Bottes","Mules & sandales"]],["Sacs",["Sacs"]],["Accessoires",["Accessoires"]]];
+const ROLE={jacket:"Veste",layer:"Par-dessus",top:"Haut",dress:"Robe",bottom:"Bas",shoes:"Chaussures",bag:"Sac",acc:"Accessoire"};
+const ORDER=["jacket","layer","top","dress","bottom","shoes","bag","acc"];
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const norm=s=>String(s||"").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+let D={items:[],looks:[],colls:[]},byId={},view="today",grp="",col="",coll="",todayIdx=0,pool=[];
+const ids=v=>Array.isArray(v)?v.filter(Boolean):(v?[v]:[]);
+const pieces=l=>ORDER.flatMap(k=>ids(l.it?.[k]).map(id=>({k,i:byId[id]}))).filter(x=>x.i);
+const img=i=>i.t?`<img src="${i.t}" alt="${esc(i.n)}" loading="lazy">`:`<small>${esc(i.n)}</small>`;
+function flat(l,mini){
+  const ps=pieces(l);if(!ps.length)return '<div class="flat mini"></div>';
+  return `<div class="flat${mini?" mini":""}">`+ps.slice(0,mini?6:9).map(({k,i})=>{
+    const cls=(k==="jacket"||k==="dress"||k==="bottom")&&ps.length>3?"tall":"";
+    return `<div class="p ${cls}">${img(i)}<span>${esc(ROLE[k])}</span></div>`}).join("")+`</div>`;
+}
+function setView(v){view=v;try{localStorage.setItem("dr.view",v)}catch(_){}
+  document.querySelectorAll("[data-v]").forEach(b=>b.setAttribute("aria-current",b.dataset.v===v));
+  ["today","closet","looks"].forEach(x=>$("#v-"+x).hidden=x!==v);render();window.scrollTo(0,0)}
+function renderToday(){
+  if(!pool.length)return;const l=pool[todayIdx%pool.length];
+  $("#flatToday").innerHTML=flat(l);
+  $("#tKick").textContent=l.w?`Portée ${l.w} fois`:"Jamais portée";
+  $("#tName").textContent=l.n.replace(/^[^·]*·\s*/,"")||l.n;
+  $("#tNote").textContent=l.note||"Une tenue de ta collection.";
+  $("#tPieces").innerHTML=pieces(l).map(({k,i})=>`<li><span>${esc(i.n)}</span><small>${esc(ROLE[k])}</small></li>`).join("");
+}
+function renderSpectrum(){
+  const m={};D.items.forEach(i=>{const c=i.col||"Autre";m[c]=(m[c]||0)+1});
+  const e=Object.entries(m).sort((a,b)=>b[1]-a[1]),tot=D.items.length;
+  $("#spectrum").innerHTML=e.map(([c,n])=>`<button style="flex:${n};background:${COLORS[c]||"#ccc"}" data-col="${esc(c)}" title="${esc(c)} · ${n}" aria-label="${esc(c)}, ${n} pièces"></button>`).join("");
+  $("#legend").innerHTML=e.map(([c,n])=>`<span><b>${esc(c)}</b> ${Math.round(n/tot*100)} %</span>`).join("");
+  const never=D.looks.filter(l=>!l.w).length,worn=D.looks.length-never;
+  const used=new Set(D.looks.flatMap(l=>ORDER.flatMap(k=>ids(l.it?.[k]))));
+  const orphan=D.items.filter(i=>!used.has(i.id)).length;
+  $("#stats").innerHTML=[[tot,"pièces"],[D.looks.length,"tenues"],[worn,"tenues déjà portées"],[orphan,"pièces dans aucune tenue"]].map(([n,t])=>`<div><strong>${n}</strong><span>${t}</span></div>`).join("");
+}
+function itemMatch(i){const q=norm($("#q").value);
+  const g=GROUPS.find(x=>x[0]===grp);
+  return (!g||g[1].includes(i.c))&&(!col||i.col===col)&&(!q||norm([i.n,i.b,i.c,i.col].join(" ")).includes(q))}
+function renderCloset(){
+  $("#groupBar").innerHTML=[["",""],...GROUPS].map(([g])=>`<button class="chip" data-grp="${esc(g)}" aria-pressed="${grp===g}">${g?esc(g):"Tout"}</button>`).join("");
+  const cs=[...new Set(D.items.map(i=>i.col).filter(Boolean))].sort();
+  $("#colorBar").innerHTML=`<button class="chip" data-col="" aria-pressed="${!col}">Toutes les couleurs</button>`+cs.map(c=>`<button class="chip" data-col="${esc(c)}" aria-pressed="${col===c}"><i class="dot" style="background:${COLORS[c]||"#ccc"}"></i>${esc(c)}</button>`).join("");
+  const v=D.items.filter(itemMatch);
+  $("#cCount").textContent=`${v.length} pièce${v.length>1?"s":""}`;
+  $("#cGrid").innerHTML=v.map(i=>`<button class="card" data-item="${esc(i.id)}"><div class="ph">${img(i)}</div><b>${esc(i.n)}</b><small>${esc(i.b||i.c)}</small></button>`).join("");
+}
+function renderLooks(){
+  $("#collBar").innerHTML=`<button class="chip" data-coll="" aria-pressed="${!coll}">Toutes</button><button class="chip" data-coll="__new" aria-pressed="${coll==="__new"}">Jamais portées</button>`+D.colls.map(c=>`<button class="chip" data-coll="${esc(c.id)}" aria-pressed="${coll===c.id}">${esc(c.n)}</button>`).join("");
+  const q=norm($("#q").value),c=D.colls.find(x=>x.id===coll);
+  const v=D.looks.filter(l=>(!c||c.l.includes(l.id))&&(coll!=="__new"||!l.w)&&(!q||norm([l.n,l.note,...pieces(l).map(p=>p.i.n)].join(" ")).includes(q))).sort((a,b)=>(b.ca||0)-(a.ca||0));
+  $("#lCount").textContent=`${v.length} tenue${v.length>1?"s":""}`;
+  $("#lGrid").innerHTML=v.slice(0,240).map(l=>`<button class="look" data-look="${esc(l.id)}">${flat(l,true)}<h3>${esc(l.n)}</h3>${l.w?`<span class="tag">Portée ${l.w}×</span>`:""}<p>${esc(l.note)}</p></button>`).join("");
+}
+function render(){if(view==="today"){renderToday();renderSpectrum()}if(view==="closet")renderCloset();if(view==="looks")renderLooks()}
+function openItem(id){const i=byId[id];if(!i)return;
+  const ls=D.looks.filter(l=>pieces(l).some(p=>p.i.id===id));
+  $("#sheetBody").innerHTML=`<div class="sheet"><div class="big">${img(i)}</div><div><h2>${esc(i.n)}</h2><dl class="meta"><dt>Catégorie</dt><dd>${esc(i.c)}</dd><dt>Couleur</dt><dd>${esc(i.col||"–")}</dd>${i.b?`<dt>Marque</dt><dd>${esc(i.b)}</dd>`:""}<dt>Saison</dt><dd>${esc(i.s||"–")}</dd><dt>Dans</dt><dd>${ls.length} tenue${ls.length>1?"s":""}</dd></dl>
+  <div class="minis">${ls.slice(0,9).map(l=>`<button data-look="${esc(l.id)}">${flat(l,true)}${esc(l.n)}</button>`).join("")||'<p class="count">Aucune tenue avec cette pièce pour l\'instant.</p>'}</div></div></div>`;
+  if(!$("#sheet").open)$("#sheet").showModal();$("#sheet").scrollTop=0}
+function openLook(id){const l=D.looks.find(x=>x.id===id);if(!l)return;
+  $("#sheetBody").innerHTML=`<div class="sheet"><div>${flat(l)}</div><div><h2>${esc(l.n)}</h2><p class="note" style="color:var(--mute);margin:14px 0">${esc(l.note)}</p><ul class="pieces">${pieces(l).map(({k,i})=>`<li><button class="card" data-item="${esc(i.id)}" style="font-size:15px">${esc(i.n)}</button><small>${esc(ROLE[k])}</small></li>`).join("")}</ul>${l.w?`<p class="tag">Portée ${l.w} fois</p>`:""}</div></div>`;
+  if(!$("#sheet").open)$("#sheet").showModal();$("#sheet").scrollTop=0}
+document.addEventListener("click",e=>{
+  const v=e.target.closest("[data-v]");if(v){setView(v.dataset.v);return}
+  const it=e.target.closest("[data-item]");if(it){openItem(it.dataset.item);return}
+  const lk=e.target.closest("[data-look]");if(lk){openLook(lk.dataset.look);return}
+  const g=e.target.closest("[data-grp]");if(g){grp=g.dataset.grp;renderCloset();return}
+  const c=e.target.closest("[data-col]");if(c){col=c.dataset.col;if(view!=="closet")setView("closet");else renderCloset();return}
+  const cl=e.target.closest("[data-coll]");if(cl){coll=cl.dataset.coll;renderLooks();return}
+});
+$("#tNext").onclick=()=>{todayIdx++;renderToday()};
+$("#sheetX").onclick=()=>$("#sheet").close();
+$("#sheet").addEventListener("click",e=>{if(e.target===$("#sheet"))$("#sheet").close()});
+$("#q").addEventListener("input",()=>{if(view==="today")setView("closet");else render()});
+(async()=>{
+  try{
+    const r=await fetch("data.json");const rd=r.body.getReader();let got=0,chunks=[];
+    for(;;){const {done,value}=await rd.read();if(done)break;chunks.push(value);got+=value.length;$("#load").textContent=`Chargement de ta garde-robe… ${(got/1048576).toFixed(1)} Mo`}
+    D=JSON.parse(new TextDecoder().decode(await new Blob(chunks).arrayBuffer()));
+  }catch(err){$("#load").textContent="Impossible de charger les données.";return}
+  D.items.forEach(i=>byId[i.id]=i);
+  pool=D.looks.filter(l=>pieces(l).length>=4).sort((a,b)=>(a.w-b.w)||((b.ca||0)-(a.ca||0)));
+  todayIdx=Math.floor(Math.random()*Math.min(40,pool.length));
+  $("#load").hidden=true;
+  let v="today";try{v=localStorage.getItem("dr.view")||"today"}catch(_){}
+  setView(["today","closet","looks"].includes(v)?v:"today");
+})();
+}
+</script>
