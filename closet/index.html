@@ -276,6 +276,7 @@ details.dsec summary{cursor:pointer;list-style:none}
 .dstack img{width:100%;aspect-ratio:1;object-fit:contain;mix-blend-mode:multiply;background:var(--soft);border-radius:8px}
 .dstack figcaption{font-size:10px;color:var(--muted);line-height:1.2}
 .lk .stack[data-ldet]{cursor:pointer}
+.lkhint{display:none;font-size:10.5px;color:var(--muted)}
 .dplan{display:inline-flex;align-items:center;gap:6px;white-space:nowrap;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:12px;background:var(--card);color:var(--ink)}
 .dplan input{font:inherit;font-size:12px;border:0;background:transparent;color:inherit;padding:0;min-width:0;color-scheme:light dark}
 .pkq{border:1px solid var(--line);border-radius:999px;padding:10px 14px;font-size:16px;background:var(--soft);color:var(--ink);width:100%}
@@ -378,7 +379,11 @@ body[data-tab="closet"] .tile.sel{background:none}
   .tile b{font-size:11px;line-height:1.2;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
   .tile small{font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
   .tile .info{display:none}
-  .looks{grid-template-columns:1fr!important;gap:14px!important}
+  .looks{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px 8px!important}
+  .looks .lk .row,.looks .lk .cpick,.looks .lk .refnote,.looks .lk .ref{display:none!important}
+  .looks .lk .stack{grid-template-columns:repeat(2,1fr)!important;gap:4px!important}
+  .looks .lk b{font-size:12.5px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .looks .lk .lkhint{display:block}
   .lk{padding:8px;gap:6px;border-radius:12px}
   .lk .stack{gap:6px;grid-template-columns:repeat(4,1fr)!important}
   .lk .stack>*{border-radius:8px}
@@ -562,7 +567,7 @@ function toast(t){const el=$("#toast");el.textContent=t;el.hidden=false;clearTim
 const fmtDate=d=>d?new Date(d).toLocaleDateString("fr-FR",{day:"numeric",month:"short"}):"—";
 const inSlot=k=>items.filter(i=>SLOTS.find(s=>s.key===k).cats.includes(i.category)).sort((a,b)=>(b.createdAt||0)-(a.createdAt||0));
 const byId=id=>items.find(i=>i.id===id);
-const src=i=>i?.thumb||i?.img||"";
+const src=i=>i?.tu||i?.thumb||i?.img||"";   // tu = miniature stockée comme fichier (rapide), thumb = ancienne miniature dans la base
 function makeThumb(file){return new Promise((ok,ko)=>{const im=new Image();im.onload=()=>{const m=560,k=Math.min(1,m/Math.max(im.width,im.height)),c=document.createElement("canvas");
   c.width=Math.round(im.width*k);c.height=Math.round(im.height*k);const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,c.width,c.height);x.drawImage(im,0,0,c.width,c.height);
   URL.revokeObjectURL(im.src);ok(c.toDataURL("image/jpeg",.78))};im.onerror=ko;im.src=URL.createObjectURL(file)})}
@@ -670,7 +675,7 @@ function renderLooks(coll){
     const ims=lookIds(l.items).map(byId).filter(Boolean);
     const done=!!l.worn;
     return `<div class="lk${done?" done":""}${picked.has(l.id)?" pick":""}" data-lk="${l.id}">${selMode?`<button class="lkchk" data-pk="${l.id}" aria-pressed="${picked.has(l.id)}" aria-label="Sélectionner ${esc(l.name)}">${picked.has(l.id)?"✓":""}</button>`:""}${done?`<span class="worn">✓ Déjà portée${l.worn>1?` ${l.worn}×`:""} · ${fmt(l.lastWorn)}</span>`:'<span class="fresh">Pas encore portée</span>'}<div class="stack" data-ldet="${l.id}" title="Voir avec quoi elle va">${ims.map(i=>src(i)?`<img src="${esc(src(i))}" alt="${esc(i.name)}">`:`<small class="note">${esc(i.name)}</small>`).join("")}</div>
-      <b>${esc(l.name)}</b>${l.refNote?`<small class="refnote">${esc(l.refNote)}</small>`:""}${/^https:\/\//.test(l.ref||"")?`<a class="ref" href="${esc(l.ref)}" target="_blank" rel="noopener">Voir le défilé ↗</a>`:""}${editing===l.id?'<span class="fresh">En cours de modification</span>':""}
+      <b data-ldet="${l.id}">${esc(l.name)}</b><small class="lkhint" data-ldet="${l.id}">Touche pour voir et agir</small>${l.refNote?`<small class="refnote">${esc(l.refNote)}</small>`:""}${/^https:\/\//.test(l.ref||"")?`<a class="ref" href="${esc(l.ref)}" target="_blank" rel="noopener">Voir le défilé ↗</a>`:""}${editing===l.id?'<span class="fresh">En cours de modification</span>':""}
       <div class="row"><button class="btn wearbtn${done?" undo":""}" data-done="${l.id}">${done?"Annuler « portée »":"Je l'ai portée aujourd'hui"}</button><button class="btn" data-ldet="${l.id}">Avec quoi ?</button><button class="btn" data-wear="${l.id}">Essayer</button>${coll?`<button class="btn ghost" data-cout="${l.id}">Supprimer la tenue</button>`:`<button class="btn ghost" data-dl="${l.id}">Retirer</button>`}</div>${cpick(l)}</div>`}).join("");
   if(coll){e.hidden=!!list.length;if(!list.length)e.innerHTML='<h3>Collection vide</h3><p>Va dans « Mes tenues » et choisis cette collection dans le menu « + Collection » d\'une tenue.</p>';return}
   e.hidden=!!looks.length;
@@ -1051,7 +1056,7 @@ function openSheet(id){
     ev.preventDefault();const b=$("#save");b.disabled=true;
     const fdata=new FormData(ev.target);const fd=Object.fromEntries(fdata);fd.tags=fdata.getAll("tags");const wantC=fdata.getAll("colls");delete fd.colls;if(fd.price==="")fd.price=null;else fd.price=Math.max(0,+fd.price||0);
     try{
-      if(pendingFile){b.textContent="Envoi de la photo…";fd.thumb=await makeThumb(pendingFile);try{const a=await assets.upload(pendingFile);fd.img=a.url;fd.assetId=a.id}catch(e){}}
+      if(pendingFile){b.textContent="Envoi de la photo…";const th=await makeThumb(pendingFile);try{const a=await assets.upload(pendingFile);fd.img=a.url;fd.assetId=a.id;const t=await assets.upload(await (await fetch(th)).blob());fd.tu=t.url;fd.thumb=null}catch(e){fd.thumb=th}}
       if(id){await col.doc(id).update(fd);
         toast("Enregistré")}
       else{fd.createdAt=Date.now();fd.wears=0;fd.favorite=false;await col.add(fd);toast("Ajoutée au dressing")}
@@ -1097,6 +1102,7 @@ function renderLookDetail(){
   $("#drawer").innerHTML=`<div class="dhead"><small>Avec quoi ?</small><button class="x" id="close" aria-label="Fermer">×</button></div>
     <h2 id="dTitle">${esc(l.name)}${changed?" · variante":""}</h2>
     <div class="dstack">${SLOTS.flatMap(s=>ids(o[s.key]).map(id=>{const i=byId(id);return i?`<figure>${src(i)?`<img src="${esc(src(i))}" alt="">`:""}<figcaption>${esc(i.name)}</figcaption></figure>`:""})).join("")}</div>
+    <div class="row"><button class="btn wearbtn" id="dworn">${l.worn&&l.lastWorn&&dayKey(l.lastWorn)===todayKey()?"Portée aujourd'hui ✓":"Je l'ai portée aujourd'hui"}</button><button class="btn ghost" id="ddel">Supprimer la tenue</button></div>
     <p class="note">🎨 ${esc(colorNote)}</p>
     ${keys.map(k=>{const sl=SLOTS.find(s=>s.key===k),cur=ids(o[k]).map(byId).filter(Boolean),sug=detSuggest(k);if(!cur.length&&!sug.length)return"";
       return `<section class="dsec"><h4>${esc(sl.label)}${cur.length?"":` <span class="note">· à ajouter ?</span>`}</h4><div class="vrail">${cur.map(i=>tile(i,true,k)).join("")}${sug.map(z=>tile(z.i,false,k)).join("")}</div></section>`}).join("")}
@@ -1112,6 +1118,12 @@ function renderLookDetail(){
       else o[k]=id;
       renderLookDetail();return}
     const g=e.target.closest("[data-dgo]");if(g){openLookDetail(g.dataset.dgo);return}
+    if(e.target.id==="dworn"&&lcol){if(l.worn&&l.lastWorn&&dayKey(l.lastWorn)===todayKey()){toast("Déjà notée pour aujourd'hui");return}
+      e.target.disabled=true;const now=new Date().toISOString();
+      try{await lcol.doc(l.id).update({worn:(l.worn||0)+1,lastWorn:now});for(const id of lookIds(l.items).filter(id=>byId(id))){const it=byId(id);await col.doc(id).update({wears:(it.wears||0)+1,lastWorn:now})}
+        e.target.textContent="Portée aujourd'hui ✓";toast("Noté ! Tenue marquée comme portée")}catch(err){e.target.disabled=false;toast("Échec : "+(err.message||err.code))}return}
+    if(e.target.id==="ddel"&&lcol){if(!e.target.dataset.sure){e.target.dataset.sure="1";e.target.textContent="Confirmer la suppression";return}
+      try{await lcol.doc(l.id).delete();toast("Tenue supprimée");closeSheet()}catch(err){toast("Échec : "+(err.message||err.code))}return}
     if(e.target.id==="dreset"){det.o=JSON.parse(det.orig);renderLookDetail();return}
     if(e.target.id==="dtry"){closeSheet();loadIntoLook(det.o,null);return}
     if(e.target.id==="dsave"&&lcol){const dup=looks.find(x=>lookKey(x.items)===lookKey(det.o));if(dup){toast(`Cette tenue existe déjà : « ${dup.name} »`);return}
