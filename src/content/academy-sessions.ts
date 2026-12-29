@@ -17,6 +17,15 @@ export const academyCalendarUrl = "https://cal.com/celluliftacademy";
 
 export const academySessions: AcademySession[] = [
   {
+    // Affiche Instagram de la masterclass (déc. 2026). Inscription par le formulaire de contact (session présélectionnée).
+    start: "2027-01-09",
+    date: { fr: "Samedi 9 janvier 2027", en: "Saturday, January 9, 2027" },
+    title: "Masterclass : cicatrices périnéales et CO₂ fractionné en gynécologie",
+    subtitle: "Dr Ghita Sabra Essouiti, gynécologue-obstétricienne et médecin esthétique · Places limitées",
+    place: "Cellulift, 02 rue Savoie, Quartier des Hôpitaux, Casablanca",
+    time: { fr: "À partir de 14h", en: "From 2 pm" },
+  },
+  {
     start: "2026-10-03",
     date: { fr: "Samedi 3 octobre 2026", en: "Saturday, October 3, 2026" },
     title: "Biofiller vs Acide hyaluronique : volumisation ou régénération tissulaire ?",
