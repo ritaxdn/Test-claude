@@ -3,7 +3,8 @@
 const KEY = "cl_attribution";
 const PARAMS = ["utm_source", "utm_medium", "utm_campaign", "utm_content", "utm_term", "gclid", "fbclid"] as const;
 
-export function captureAttribution() {
+/** `defaults` : origine à retenir quand l'adresse n'a aucun paramètre (ex. page /bio, ouverte depuis Instagram). */
+export function captureAttribution(defaults?: Record<string, string>) {
   try {
     const url = new URL(window.location.href);
     const found: Record<string, string> = {};
@@ -11,6 +12,7 @@ export function captureAttribution() {
       const v = url.searchParams.get(p);
       if (v) found[p] = v.slice(0, 200);
     }
+    if (defaults && !Object.keys(found).length) Object.assign(found, defaults);
     const stored = sessionStorage.getItem(KEY);
     // Une nouvelle campagne remplace l'ancienne ; sinon on garde la première arrivée de la session.
     if (stored && !Object.keys(found).length) return;
