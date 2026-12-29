@@ -32,6 +32,14 @@ export const academySessions: AcademySession[] = [
     subtitle: "Dr Dadoun × Dr Kahak",
     link: "https://cal.com/endolifting-jusqu-ou-peut-aller-le-tightening-sans-chirurgie",
   },
+  {
+    start: "2027-01-09",
+    date: { fr: "Samedi 9 janvier 2027", en: "Saturday, January 9, 2027" },
+    title: "Cicatrices périnéales et CO₂ fractionné en gynécologie",
+    subtitle: "Dr Ghita Sabra Essouiti",
+    place: "Cellulift, Casablanca",
+    time: { fr: "14h", en: "2 pm" },
+  },
 ];
 
 export const upcomingSessions = () => {
