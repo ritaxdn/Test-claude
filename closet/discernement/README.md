@@ -5,16 +5,16 @@ Modules versionnés, indépendants de la conversation. À relire au début de ch
 | Module | Contenu | Statut |
 |---|---|---|
 | `00_AUDIT_SYSTEME_EXISTANT.md` | Diagnostic de la méthode actuelle, biais, ressources, obstacles | V1.1, orientation validée |
-| `01_CONSTITUTION_ESTHETIQUE.md` | Cadre de jugement permanent | V1.2 (V1.1 validée ; art. 12 « pas de nouveaux automatismes » à valider) |
-| `02_GRAMMAIRE_STYLISTIQUE.md` | Grammaire générative : A architecture de la silhouette, B composition, C matérialité | V0.2 : module A révisé (génératif), module B rédigé, à valider ; module C à faire |
-| `03_BIBLIOTHEQUE_ESTHETIQUE/` | Références annotées (liens, pas d'images protégées) | À faire (phase 1.3, pilote de 10) |
+| `01_CONSTITUTION_ESTHETIQUE.md` | Cadre de jugement permanent | V1.3 (V1.2 validée provisoirement ; art. 1 révisé sur la cohérence) |
+| `02_GRAMMAIRE_STYLISTIQUE.md` | Grammaire générative : A architecture de la silhouette, B composition, C matérialité | V0.3 : A et B validés provisoirement ; B7 révisé ; module C rédigé, à valider |
+| `03_BIBLIOTHEQUE/` | Corpus pilote de 10 références **vues** (observation avant notice), exercices de transfert et planches | V0.1, à valider |
 | `04_PROTOCOLE_CALIBRATION.md` | Tests et méthode d'évaluation | À faire (phase 1.4) |
-| `05_JOURNAL_ERREURS_ET_CORRECTIONS.md` | Erreurs signalées ou découvertes, mécanismes ratés | Ouvert, 15 entrées |
+| `05_JOURNAL_ERREURS_ET_CORRECTIONS.md` | Erreurs signalées ou découvertes, mécanismes ratés | Ouvert, 21 entrées |
 | `06_INTEGRATION_MOTEUR_OUTFITS.md` | Architecture de la boucle de création | À faire, après validation des phases 1.1 à 1.4 |
 | `07_REPRESENTATION_PHYSIQUE.md` | Données physiques des pièces : observé / inféré / inconnu, enrichissement progressif | V1.1, validé |
 | `08_TAXONOMIE_INTENTIONS.md` | Taxonomie ouverte des intentions, plusieurs voies par intention, stéréotypes à éviter | V0.1, à valider |
 | `physique/` | Données physiques déduites, par attribut : valeur, provenance, confiance, statut, alternatives, vérification ; questions prioritaires | V1 |
-| `benchmark/` | 30 tenues historiques gelées + 12 demandes prospectives à l'aveugle (`prospectif_v1.md`) | V1, protocole validé dans son principe |
+| `benchmark/` | 30 tenues historiques gelées + 12 demandes prospectives à l'aveugle (`prospectif_v1.md`) | V1 ; pilote de 3 demandes produit (`benchmark/pilote/`), en attente du jugement de Rita ; 9 demandes réservées |
 
 Règles de travail :
 

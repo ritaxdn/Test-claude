@@ -1,6 +1,6 @@
 # 01 — Constitution esthétique
 
-Version : V1.2 · Date : 30 décembre 2026 · Statut : V1.1 validée ; corrections V1.2 intégrées, à valider
+Version : V1.3 · Date : 30 décembre 2026 · Statut : V1.2 validée provisoirement ; correction V1.3 (art. 1, cohérence) à valider
 
 Changements V1 → V1.1 : ajout de l'article 0 (trois catégories de connaissances) et de l'article 10 (répétition), réécriture de l'article 9 (critique qui modifie la tenue, pas de bureaucratie), hypothèse de la logique « silhouette d'abord » (article 11).
 
@@ -40,7 +40,7 @@ Quatre conditions, toutes nécessaires :
 
 1. **Intention.** On peut dire en une phrase ce que la tenue cherche à produire (une sensation, une attitude, une référence, une fonction). Si l'intention n'est formulable qu'après coup, c'est un signal d'alerte.
 2. **Cohérence des moyens.** Les proportions, les matières, les couleurs, les accessoires et les références vont dans le sens de l'intention, ou s'y opposent *volontairement* (Article 4).
-3. **Organisation du regard.** Le regard a un **parcours** ou un **principe** : un point focal, plusieurs points reliés, une tension, un champ uniforme ou une accumulation tenue par un principe (grammaire, module B). Ce qui échoue, c'est l'absence de relation entre les éléments forts, pas leur nombre.
+3. **Organisation du regard.** Le regard a un **parcours** ou un **principe** : un point focal, plusieurs points reliés, une tension, un champ uniforme ou une accumulation tenue par un principe (grammaire, module B). Le nombre d'éléments forts ne décide rien. Une relation visible, une tension franche ou une juxtaposition expérimentale déclarée peuvent toutes réussir ; seule l'incohérence **accidentelle** est un échec, et elle se juge à l'œil, pas par l'argument (grammaire, B7).
 4. **Pertinence.** La tenue est juste pour son usage (marcher, dîner, voyager, travailler, célébrer), son lieu, son climat, et pour la personne qui la porte, son corps, ses habitudes et son identité.
 
 Une tenue peut remplir ces conditions dans n'importe quel registre : un jean et un t-shirt blanc parfaitement proportionnés autant qu'une silhouette de défilé.

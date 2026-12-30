@@ -1,6 +1,6 @@
 # 02 — Grammaire stylistique
 
-Version : V0.2 · Date : 30 décembre 2026 · Statut : module A révisé, module B rédigé, à valider. Module C (matérialité) à venir.
+Version : V0.3 · Date : 30 décembre 2026 · Statut : A et B validés provisoirement ; B7 révisé (cohérence) ; module C rédigé, à valider.
 
 ## Changements V0.1 → V0.2 (correction demandée par Rita)
 
@@ -244,22 +244,25 @@ Le choix le plus structurant du module B. Le moteur choisit un régime, au lieu 
 5. **Contre-productif quand** plusieurs niveaux de saturation se mélangent sans hiérarchie (une couleur vive, une moyenne, une grisée, sans logique). Effet « sale », sauf intention à la Prada 1996, où le désaccord est le sujet [Extrait].
 6. **Alternatives.** Tout vif, tout grisé, ou une couleur vive isolée.
 
-## B7. Complexité maîtrisée et différence entre richesse et bruit
+## B7. Cohérence, tension et bruit (révisé V0.3)
 
-**Définition opérationnelle** (Interp, à tester) : une tenue complexe est **riche** quand chaque élément fort a **au moins une relation** perceptible avec un autre (couleur, matière, forme, motif, code, époque), ou quand un principe global les tient. Elle est **bruyante** quand certains éléments forts n'ont **aucune** relation et qu'aucun principe ne les tient.
+La V0.2 proposait une définition opérationnelle : « riche = éléments forts reliés, bruyant = éléments sans relation ». **Elle est retirée comme règle** (E016). Une juxtaposition inattendue, une dissonance ou une contradiction peuvent être la proposition elle-même. Distinguer :
 
-| Signe de richesse | Signe de bruit |
-|---|---|
-| On peut dire ce qui relie chaque pièce forte à une autre | Une pièce forte « flotte », sans écho |
-| Le regard circule (rythme) | Le regard saute sans parcours |
-| Retirer une pièce appauvrit la tenue | Retirer une pièce la clarifie, sans rien perdre |
-| L'intention se formule même si elle est complexe (« un bazar baroque doré ») | L'intention ne se formule pas |
+| Type | Ce qu'on observe | Exemple | Risque d'interprétation |
+|---|---|---|---|
+| **Cohérence explicite** | La relation se voit : même couleur, même matière, même motif | Camaïeu brun et or | Monotonie |
+| **Cohérence implicite** | La relation existe, mais elle demande une culture ou un second regard : une même époque, une même qualité de surface | R04 : le vêtement comme toile, dans la tradition du kimono [Vu + notice] | Je peux la **projeter** là où elle n'existe pas |
+| **Cohérence narrative** | Une histoire ou un personnage relie les pièces | Tenue « rock et bohème des années 1970 » | **Une histoire convaincante ne prouve rien visuellement** : je peux en inventer une pour n'importe quelle tenue |
+| **Cohérence formelle** | Une relation de forme, d'échelle ou de rythme, indépendante des couleurs | Volumes ronds répétés | Peu de risque, mais peu repérable sur une planche à plat |
+| **Tension productive** | Deux éléments s'opposent, et l'opposition se perçoit comme voulue (franche, isolée, soutenue par le reste) | Bleu de travail sous un manteau et des perles (T09) | Une tension timide se lit comme une erreur |
+| **Juxtaposition expérimentale** | Des éléments sans relation, mis ensemble **pour voir** ce qu'ils produisent | Prada printemps-été 1996 : désaccords voulus [Extrait] | Ne peut être jugée qu'**à l'œil**, pas par l'argument |
+| **Incohérence accidentelle** | Des éléments sans relation et sans intention : l'œil ne trouve ni lien ni opposition franche | B15 (supprimée par Rita) | Je la confonds avec la juxtaposition expérimentale si j'en écris la justification après coup |
 
-- **Ce n'est pas le nombre d'éléments qui fait le bruit.** Une tenue à deux pièces peut être bruyante, une tenue à douze pièces peut être riche.
-- **Application à B15** (reconstituée, supprimée par Rita) : mohair orange, carreaux prince-de-galles, sac olive, bonnet à paillettes. Aucune relation entre ces quatre éléments forts. Retirer le bonnet clarifie la tenue sans rien lui faire perdre. C'est du bruit, et cela reste vrai même pour une intention maximaliste.
-- **Application à B11** (gardée par Rita) : léopard, sequins champagne, jean, bottes à franges, ceinture cloutée. Relation possible : registre « rock et bohème des années 1970 », tons fauves et dorés. [Hyp] Elle tiendrait par un principe de code plutôt que par la hiérarchie. Si c'est le cas, la grammaire V0.1 l'aurait jugée à tort trop chargée.
-
-- **Ce que ça ouvre.** Le moteur peut **augmenter** la complexité tant qu'il sait nommer les relations. La critique cherche les éléments sans relation, pas les éléments en trop.
+**Règles de méthode** (sur la manière de juger, pas sur les tenues) :
+- **Je n'invente pas d'histoire** pour justifier une association. Si la relation n'est pas visible, je le dis (« juxtaposition, à juger à l'œil »).
+- **Une explication convaincante n'est pas une preuve** : la qualité visuelle se juge sur la planche, et finalement portée.
+- La distinction entre juxtaposition expérimentale et incohérence accidentelle **ne peut pas se décider par l'analyse seule**. Elle se décide par l'**intention déclarée avant** la composition, puis par le jugement visuel (Rita, benchmark).
+- **Ce que ça ouvre** : le moteur peut proposer, en connaissance de cause, une **variante de juxtaposition** non justifiée, présentée comme telle.
 
 ## B8. Accumulation intentionnelle
 
@@ -289,12 +292,100 @@ Les accessoires ne sont pas des compléments neutres. Ils peuvent jouer **six r�
 
 ---
 
+# Module C — Matérialité
+
+**Principe** : le nom d'une matière ne détermine pas son comportement. « Satin » désigne une **armure** (un mode de tissage brillant), pas une fibre. Un satin de polyester fin et un satin de soie lourd tombent de façons opposées. « Velours » peut être ras, côtelé, frappé ; « jean » va du denim souple de 8 onces au brut rigide de 14 onces. **[Tech]**
+
+Chaque mécanisme distingue la **connaissance générale** de ce qui est **disponible dans le dressing de Rita** (`physique/pieces_phys.json`). Dans ce fichier, au 30/12/2026, le tombé et le mouvement sont **inconnus pour 100 % des pièces** ; l'épaisseur et la structure sont inconnues pour la très grande majorité.
+
+## C1. Matière et texture de surface
+- **Mécanisme.** La surface (lisse, grenue, poilue, côtelée, ajourée, froissée) agit sur l'œil et sur le toucher imaginé.
+- **Effets.** Lisse : précision, froideur ou luxe. Texturé : chaleur, rusticité, profondeur. Poilu : douceur, sensualité, humour.
+- **Intentions.** Sensualité (appel au toucher), austérité (lisse et mat), romantisme (froissé, ajouré).
+- **Pertinent / contre-productif.** Pertinent quand la texture sert l'intention. Contre-productif quand elle est lue de loin comme une autre chose : une maille bouclée peut se lire « peluche » au lieu de « luxe ».
+- **Dans le dressing.** La texture est **visible** sur beaucoup de vignettes (poils, mohair, tweed, sequins), donc observable à plat, mais avec une échelle incertaine.
+- **Ce que ça ouvre.** Des tenues construites sur la **texture** plutôt que sur la couleur (camaïeu de textures, R08).
+
+## C2. Poids et épaisseur
+- **Mécanisme.** Le poids détermine la façon dont un vêtement pèse sur le corps et sur les autres couches.
+- **Effets.** Lourd : ancrage, gravité, chaleur. Léger : flottement, fragilité.
+- **Contre-productif quand** les poids s'opposent par accident (STYLE-RULES : chemise en denim épais avec un bas trop léger). **Pertinent quand** l'écart est voulu et franc (manteau très lourd sur robe légère : contraste de saison).
+- **Dans le dressing.** Épaisseur **inconnue** pour la plupart des pièces. Rita a déclaré une seule épaisseur (le haut olive est fin). Les mots « mohair », « sherpa » ou « fourrure » ne disent pas l'épaisseur réelle.
+- **Ce que ça ouvre.** Une variable « poids » par zone (lourd en bas, léger en haut, ou l'inverse), à utiliser seulement quand elle est connue ou déclarée.
+
+## C3. Structure, rigidité et fluidité
+- **Mécanisme.** Une matière rigide tient sa forme ; une matière fluide prend celle du corps et de la gravité. La rigidité vient de la fibre, de l'armure, du grammage **et** des renforts cachés (entoilage, calicot amidonné, baleines). **[Vu + notice : R03, le col de Balenciaga est tenu par un calicot amidonné caché.]**
+- **Effets.** Rigide : architecture, autorité, abstraction. Fluide : sensualité, mouvement, abandon.
+- **Stratégies.** Contraste structure / fluidité (blazer sur satin) ; tout rigide (volume sculptural) ; tout fluide (équilibre par le mouvement, A2).
+- **Dans le dressing.** Structure **inférée** seulement par convention de catégorie (blazer = structuré, avec une confiance faible). Je ne peux pas savoir si le blazer en faux cuir tient aux épaules.
+- **Ce que ça ouvre.** Une option de génération « contraste de tenue » : une pièce qui tient, une pièce qui tombe.
+
+## C4. Tombé
+- **Mécanisme.** La façon dont le tissu pend : en plis amples ou serrés, en cassures nettes ou en ondulations. Il dépend du poids, de la souplesse, du sens du droit-fil (la coupe en biais fait suivre au tissu les courbes du corps [Extrait : Met, FIT]) et de la coupe.
+- **Effets.** Tombé lourd et fluide : luxe, dignité. Tombé raide : graphisme. Tombé mou : relâchement, parfois négligence.
+- **Dans le dressing.** **Inconnu pour toutes les pièces.** Une vignette à plat ne montre pas le tombé. Le nom « fluide » (pantalon rose framboise) est une indication de vendeur, pas une observation.
+- **Ce que ça ouvre.** Rien de fiable pour l'instant. Toute décision qui dépend du tombé se formule comme une hypothèse ou passe par une question à Rita.
+
+## C5. Mouvement et transformation une fois porté
+- **Mécanisme.** Un vêtement change de forme quand on le porte, quand on marche, quand on s'assoit : les plis s'ouvrent, la jupe tourne, la veste ouverte bat, les franges bougent. **[Vu + notice : R02, Miyake, un rectangle à plat qui devient une forme en trois dimensions portée et « bouge avec la personne ».]**
+- **Effets.** Vie, sensualité, surprise. Le mouvement peut **révéler** (fente, doublure contrastée) ou **cacher**.
+- **Contre-productif quand** il nuit à l'usage (une jupe qui remonte, un satin qui marque, un pantalon qui traîne quand on marche toute la journée).
+- **Dans le dressing.** **Inconnu.** Seule Rita peut le dire, ou une photo portée.
+- **Ce que ça ouvre.** La **manière de porter** et le contexte (marche, assise, vent) deviennent des données. Une tenue « qui marche en mouvement » est une stratégie (A2), mais **invérifiable** sur planche.
+
+## C6. Texture visible et comportement physique réel
+- **Mécanisme.** L'aspect d'une surface ne dit pas comment elle se comporte : un faux cuir peut être souple ou cartonneux ; un « satin » peut être lourd ou presque transparent ; une maille « épaisse » sur la photo peut être aérée.
+- **Conséquence de méthode.** Les vignettes donnent des **indices de surface**. Elles ne donnent **pas** le poids, la rigidité, le tombé ni l'opacité. Les photos de musée sont soumises aux mêmes limites (R03 : couleur mal lue, structure cachée).
+- **Dans le dressing.** Je sépare donc systématiquement `surface` (souvent observable) et `comportement` (presque toujours inconnu).
+- **Ce que ça ouvre.** Des questions ciblées utiles : « ce satin est-il opaque ? », « ce faux cuir tient-il seul ? ».
+
+## C7. Contrastes de matières
+- **Mécanisme.** L'opposition de deux surfaces ou comportements : mat / brillant, lisse / poilu, rigide / fluide, technique / précieux, rustique / raffiné.
+- **Effets.** Fort contraste : énergie, modernité, tension (B2). Faible : sophistication tonale (camaïeu de textures, R08).
+- **Intentions.** Désinvolture (précieux et rustique), sensualité (lisse et poilu), sophistication (contrastes faibles et nombreux).
+- **Contre-productif quand** le contraste résulte d'une erreur de poids (C2), ou quand trop de contrastes forts n'ont pas d'intention (sous réserve de B7).
+- **Dans le dressing.** **Surface observable** sur les vignettes, donc ce mécanisme est l'un des plus **utilisables** dès maintenant.
+- **Ce que ça ouvre.** Des variantes construites sur un contraste de matières dans une même couleur.
+
+## C8. Superpositions et interactions physiques
+- **Mécanisme.** Superposer suppose que la couche du dessous passe sous celle du dessus : épaisseur, largeur des manches, emmanchure, col, longueur. Les matières interagissent : la maille peluche sous un cuir, le satin glisse, le velours accroche, la fourrure écrase.
+- **Effets.** Profondeur, strates, vécu ; ou gêne, bourrelets, manches coincées.
+- **Contre-productif quand** la superposition est physiquement impossible ou inconfortable (une manche ballon sous un blazer cintré, un gros mohair sous un trench ajusté).
+- **Dans le dressing.** Compatibilité **inconnue** pour toutes les paires. Les indices partiels sont les mots « ballon », « oversize », « ajusté ».
+- **Ce que ça ouvre.** Un **test de compatibilité physique** avant de valider une superposition. Si une donnée manque : proposer une alternative sans superposition, ou poser la question.
+
+## C9. Lumière et réflexion
+- **Mécanisme.** Brillant (satin, lamé, sequins, cuir verni, métallisé) ou mat. La brillance avance visuellement, la matité recule. Les surfaces iridescentes changent de couleur avec l'angle (R06, lurex). Les sequins fragmentent la lumière en points.
+- **Effets.** Brillance : fête, présence, point focal ; ou, en champ uniforme, armure, irréalité (R06). Matité : retenue, profondeur.
+- **Stratégies.** Brillance concentrée (un seul point brillant) ; brillance distribuée en écho ; champ uniforme brillant ; brillance mate (satin de jour, sans éclat).
+- **Contre-productif quand** plusieurs **types** de brillance se concurrencent sans relation (sequins, vernis, lamé et strass ensemble), sauf intention d'accumulation.
+- **Dans le dressing.** La brillance est souvent **observable** sur les vignettes, mais elle dépend de l'éclairage de la photo.
+- **Ce que ça ouvre.** Le **type de lumière** devient un paramètre (mat, satiné, brillant, scintillant, iridescent), utile en particulier pour le goût de Rita pour le métallisé.
+
+## C10. Densité visuelle des textures
+- **Mécanisme.** Certaines textures portent beaucoup d'information (bouclé, mohair rayé, sequins, broderie, poils longs). Elles comptent comme des **motifs** dans la densité visuelle (B5).
+- **Effets.** Une texture dense peut tenir le rôle de point focal sans couleur forte.
+- **Ce que ça ouvre.** Des tenues **sans motif imprimé** mais denses (textures superposées en camaïeu), ou des motifs remplacés par des textures.
+
+## C11. Matière, coupe et silhouette
+- **Mécanisme.** La même coupe donne une silhouette différente selon la matière : un pantalon large en satin fluide tombe en colonne ; en velours épais, il fait un volume ; en denim rigide, il garde une forme de tube. **[Tech]**
+- **Conséquence.** Les stratégies de volume (A2) **dépendent** de la matière : on ne peut pas choisir une stratégie seulement à partir du mot « large ».
+- **Dans le dressing.** Coupe **inférée** du nom (44 % des vêtements) ; matière inférée (56 %) ; comportement inconnu.
+- **Ce que ça ouvre.** Une question à poser avant toute stratégie sculpturale ou de mouvement : *cette matière peut-elle la produire ?*
+
+## Sources du module C
+- Notices V&A (R02 Miyake ; R03 Balenciaga ; R06 Nao Serati ; R07 Thomas-Fahm) et image correspondante **[Vu]** : `03_BIBLIOTHEQUE/references_pilote.md`.
+- Met, *Twentieth-Century Silhouette and Support* ; FIT, *The Bias Cut* **[Extrait]** : coupe en biais.
+- Connaissances techniques générales sur les armures et les grammages **[Tech, non sourcé ici]** : à adosser en phase 1.3 à un ouvrage de textile identifiable et réellement consulté.
+
+---
+
 ## Séquence de génération (version de travail, non en production)
 
 1. Intention, choisie dans la taxonomie (`08`) ou formulée librement.
 2. **Exploration** : 2 ou 3 combinaisons de stratégie de volume (A2) × régime de hiérarchie (B1), **différentes entre elles**.
 3. Pour chaque combinaison : pièces, puis manière de porter, puis rôles des accessoires.
-4. Vérification relative à l'intention : ce qui reste visible (A3) ; relations entre éléments forts (B7) ; données inconnues signalées.
+4. Vérification relative à l'intention : ce qui reste visible (A3) ; type de cohérence ou de tension visé (B7) ; interactions physiques (module C) ; données inconnues signalées.
 5. Critique (constitution, art. 9) : elle peut faire abandonner une variante, mais **jamais au nom d'une règle générale non reliée à l'intention**.
 6. Sélection, ou présentation de deux variantes quand elles servent des intentions différentes.
 
