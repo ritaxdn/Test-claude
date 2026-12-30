@@ -17,7 +17,7 @@ Contenu complet des deux méthodes : `resultats_reveles.json`.
 - Pièces : manteau long croisé ceinturé gris anthracite, le même haut métallisé, pantalon en velours baggy noir, bottes western noires à tirettes python, sac Versace Jeans Couture noir, créoles à perle.
 - Intention : faire monter le soir par le haut, sur une base faite pour marcher ; point focal unique (argent) sur une colonne sombre.
 - Façon de porter : haut rentré dans le velours ; manteau ouvert, ceinture nouée lâche dans le dos ; l'ourlet large du velours tombe sur les bottes.
-- **Erreur factuelle de B.** Sa note affirme « [Contrainte] Bottes plates confortables, sans talons ». Or la fiche de la pièce dit : « **talon bottier moyen** ». La contrainte « pas de talons pour marcher toute la journée » n'est donc pas respectée, ou elle l'est seulement si un talon bottier compte comme acceptable, ce que Rita n'a jamais dit. ChatGPT ne pouvait pas le voir sur la planche. **A respecte la contrainte, B non.**
+- **Conformité fausse, mais causée en amont.** La note de B affirme « bottes plates, sans talons ». La fiche de la pièce dit « talon bottier moyen ». B a repris une ligne de STYLE-RULES que j'avais écrite moi-même, sans source (« seules bottes plates noires »). L'erreur vient donc de mes données, pas seulement de B (E022, corrigé le 30/12). B n'a pas croisé cette ligne avec la fiche ; A a choisi des chaussures sans talon.
 
 ## D2 — Pantalon en velours bronze, déjeuner du dimanche
 
@@ -59,7 +59,7 @@ J'ai tenté d'interroger après coup les deux agents sur leurs variantes écart�
 4. **Budgets inégaux** : B a lu environ 65 Ko de méthode et fait 24 actions, contre 13 pour A. Un avantage de B peut venir de l'effort et non de la méthode.
 5. **Même modèle de base** pour A, B et pour moi qui ai conçu les deux consignes. La méthode A est une reconstitution.
 6. **Vignettes à plat** : ni la silhouette, ni le tombé, ni la façon de porter ne sont évalués. C'est justement ce qu'ajoute B, qui n'a donc pas été jugé sur cet apport.
-7. **Le critère le plus factuel penche vers A.** Sur D1, la seule contrainte vérifiable (le confort après une journée de marche) est respectée par A et violée par B. Les notes de goût ne captent pas ce type d'erreur.
+7. **Sur D1, la contrainte vérifiable (pas de talon) est respectée par A et non vérifiée par B**, à cause d'une donnée fausse que j'avais introduite moi-même. Les notes de goût ne captent pas ce type d'erreur.
 8. **Le jugement aveugle de Rita n'est plus possible** sur ces 3 demandes, puisque la correspondance est révélée. Ses avis restent utiles, mais ils ne seront plus aveugles. Ils seront enregistrés comme tels, séparément.
 
 ## Ce que le pilote teste réellement (le protocole, pas les méthodes)

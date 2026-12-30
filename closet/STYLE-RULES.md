@@ -48,7 +48,7 @@ Répétition qu'elle signale comme subie (constitution, art. 10). Pour les autre
 ## Données du vestiaire [Contrainte]
 - Le « pull » olive n'est pas un pull : c'est un haut en tissu fin.
 - La robe Mandala est en dentelle transparente.
-- Les bottes noires python sont les seules bottes plates noires du vestiaire : leur fréquence peut être fonctionnelle.
+- Bottes noires python : la fiche de la pièce indique un « talon bottier moyen ». Une ancienne version de ce fichier les disait « plates » sans source (erreur, E022). Hauteur à confirmer par Rita. En attendant, elles ne comptent **pas** comme chaussures sans talon.
 
 ## Contexte [Contrainte]
 - Voyage Vienne, Budapest, Prague en famille, avec une valise cabine seulement : capsule courte, et les pièces lourdes portées dans l'avion.
