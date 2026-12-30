@@ -1,6 +1,6 @@
 # 00 — Audit du système existant
 
-Version : V1 · Date : 30 décembre 2026 · Statut : à valider
+Version : V1.1 · Date : 30 décembre 2026 · Statut : orientation validée, corrections V1.1 intégrées (répétition requalifiée §4)
 
 ## 0. Périmètre et sources de l'audit
 
@@ -69,6 +69,11 @@ Je les déduis du vocabulaire des 343 notes et des pièces choisies :
 - **Lunettes ovales noires : 59 tenues**, alors qu'elles sont signalées comme surutilisées. Viennent ensuite la pochette Jimmy Choo (50), le sac baguette Versace (47), les sandales dorées à boucle aigle (45), les babies zébrées (44).
 - **Chaussures :** 7 paires couvrent 64 % des tenues (248 sur 385).
 - 229 pièces différentes utilisées sur environ 240 : l'inventaire est bien couvert, mais **de façon très inégale**.
+
+**Ces chiffres ne sont pas un verdict.** (Correction V1.1.) Une pièce fréquente n'est pas forcément un biais. Elle peut être la seule de sa fonction dans le vestiaire, une signature voulue, ou la meilleure dans son contexte (voir Constitution, art. 10). Exemples à qualifier :
+- Babies zébrées (44) : peut-être *fonctionnelle*, puisque ce sont des chaussures plates habillées dans un vestiaire qui en compte peu.
+- Pochette Jimmy Choo (50) : Rita l'a explicitement gardée. Elle est peut-être *signature*.
+- Lunettes ovales (59) : signalées comme surutilisées par Rita, donc probablement *subie*.
 
 **Formules récurrentes :**
 

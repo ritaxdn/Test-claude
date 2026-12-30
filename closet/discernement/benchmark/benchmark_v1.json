@@ -1,0 +1,675 @@
+{
+ "date_gel": "2026-12-30",
+ "source": "base looks de l'artefact Dressing Room, lue le 30/12/2026",
+ "tenues": [
+  {
+   "bench_id": "B01",
+   "look_id": "1mkhyj24mo50qfy9ndby",
+   "groupe": "portee_creee_par_rita",
+   "jeu": "apprentissage",
+   "nom": "Tenue n°312 · 8 novembre",
+   "version_base": 4,
+   "porte": true,
+   "items": {
+    "acc": [
+     "boucles-oreilles-cabochon-camel"
+    ],
+    "bag": "panier-cuir-tresse",
+    "bottom": "jean-large-bleu-clair",
+    "top": "cardigan-taupe"
+   },
+   "note_originale": "",
+   "reconstitution": null,
+   "planche": "planches/B01.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B02",
+   "look_id": "3xp02eby5k1n0z3mj6sm",
+   "groupe": "portee_creee_par_rita",
+   "jeu": "evaluation",
+   "nom": "Tenue n°309 · 14 novembre",
+   "version_base": 2,
+   "porte": true,
+   "items": {
+    "acc": [
+     "collier-perles-blanches"
+    ],
+    "bottom": "pantalon-large-rayures-tennis",
+    "jacket": "veste-pauw-col-drape",
+    "shoes": "escarpins-martinelli"
+   },
+   "note_originale": "",
+   "reconstitution": null,
+   "planche": "planches/B02.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B03",
+   "look_id": "6r3whupzllxya9wvjeuw",
+   "groupe": "portee_creee_par_rita",
+   "jeu": "apprentissage",
+   "nom": "Tenue n°115 · 5 novembre",
+   "version_base": 2,
+   "porte": true,
+   "items": {
+    "acc": [
+     "lunettes-ovales-noires"
+    ],
+    "bottom": "jean-large-bleu-clair",
+    "shoes": "babouches-bleues",
+    "top": "debardeur-jaune-strass"
+   },
+   "note_originale": "",
+   "reconstitution": null,
+   "planche": "planches/B03.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B04",
+   "look_id": "ia578gwbk2g7bsrcpzb2",
+   "groupe": "portee_creee_par_rita",
+   "jeu": "evaluation",
+   "nom": "Tenue n°288 · 16 novembre",
+   "version_base": 1,
+   "porte": true,
+   "items": {
+    "acc": [
+     "lunettes-ovales-noires",
+     "boucles-oreilles-lapis",
+     "bracelets-joncs-ecaille",
+     "ceinture-cuir-tressee-liu-jo"
+    ],
+    "bottom": "jean-large-bleu-clair",
+    "jacket": "kimono-jacquard-jaune",
+    "shoes": "babouches-bleues",
+    "top": "tshirt-blanc-basique"
+   },
+   "note_originale": "",
+   "reconstitution": null,
+   "planche": "planches/B04.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B05",
+   "look_id": "wxjtbvutn0vxq5ijyj0p",
+   "groupe": "portee_creee_par_rita",
+   "jeu": "apprentissage",
+   "nom": "Tenue n°93 · 4 novembre",
+   "version_base": 4,
+   "porte": true,
+   "items": {
+    "acc": [
+     "casquette-kaki"
+    ],
+    "bottom": "legging-rouge-oysho",
+    "jacket": "hoodie-noir-oversize",
+    "shoes": "baskets-on-cloud"
+   },
+   "note_originale": "",
+   "reconstitution": null,
+   "planche": "planches/B05.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B06",
+   "look_id": "ne15088cebvdrnnp2zoa",
+   "groupe": "portee_creee_par_rita",
+   "jeu": "evaluation",
+   "nom": "Tenue n°256 · 8 novembre",
+   "version_base": 2,
+   "porte": true,
+   "items": {
+    "acc": [
+     "lunettes-ovales-noires",
+     "boucles-oreilles-feuilles-strass"
+    ],
+    "bag": "cabas-tory-burch-t-monogram",
+    "bottom": "pantalon-ballon-denim-brut",
+    "shoes": "escarpins-martinelli",
+    "top": "tshirt-sans-manches-strass-anthracite"
+   },
+   "note_originale": "",
+   "reconstitution": null,
+   "planche": "planches/B06.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B07",
+   "look_id": "djerf-denim",
+   "groupe": "portee_auteur_incertain",
+   "jeu": "apprentissage",
+   "nom": "Matilda Djerf · Chemise et baggy",
+   "version_base": 3,
+   "porte": true,
+   "items": {
+    "acc": [
+     "collier-anneau-dore"
+    ],
+    "bag": "cabas-tory-burch-t-monogram",
+    "bottom": "jean-coutures-torsadees",
+    "shoes": "mocassins-metallises",
+    "top": "chemise-frangee"
+   },
+   "note_originale": "",
+   "reconstitution": null,
+   "planche": "planches/B07.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B08",
+   "look_id": "kendall-noir",
+   "groupe": "portee_auteur_incertain",
+   "jeu": "evaluation",
+   "nom": "Kendall Jenner · Total black",
+   "version_base": 3,
+   "porte": true,
+   "items": {
+    "acc": [
+     "collier-cuir-tresse-noir",
+     "manchette-vague-doree"
+    ],
+    "bag": "sac-versace-jeans-couture",
+    "bottom": "pantalon-velours-baggy",
+    "jacket": "gilet-zippe-maille",
+    "shoes": "talons-bijoux",
+    "top": "haut-chauve-souris"
+   },
+   "note_originale": "",
+   "reconstitution": null,
+   "planche": "planches/B08.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B09",
+   "look_id": "new-orange-cutout",
+   "groupe": "portee_auteur_incertain",
+   "jeu": "apprentissage",
+   "nom": "Orange et denim",
+   "version_base": 2,
+   "porte": true,
+   "items": {
+    "acc": [
+     "collier-anneau-dore",
+     "lunettes-ovales-noires"
+    ],
+    "bag": "sac-versace-jeans-couture",
+    "bottom": "jean-cargo-baggy-poches",
+    "shoes": "mocassins-metallises",
+    "top": "body-orange-cut-out"
+   },
+   "note_originale": "",
+   "reconstitution": null,
+   "planche": "planches/B09.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B10",
+   "look_id": "sofia-riviera",
+   "groupe": "portee_auteur_incertain",
+   "jeu": "evaluation",
+   "nom": "Sofia Richie · Riviera",
+   "version_base": 3,
+   "porte": true,
+   "items": {
+    "acc": [
+     "joncs-resine-marbree",
+     "lunettes-ecaille-parfois"
+    ],
+    "bag": "panier-cuir-tresse",
+    "dress": "robe-dos-nu-volants-ivoire",
+    "shoes": "sandales-perlees"
+   },
+   "note_originale": "",
+   "reconstitution": null,
+   "planche": "planches/B10.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B11",
+   "look_id": "voy-budapest-ruinbar",
+   "groupe": "gardee_explicitement",
+   "jeu": "apprentissage",
+   "nom": "Budapest · Ruin bar",
+   "version_base": 2,
+   "porte": false,
+   "items": {
+    "acc": [
+     "ceinture-cloutee",
+     "lunettes-rondes-noires"
+    ],
+    "bottom": "jean-coutures-torsadees",
+    "jacket": "veste-leopard-col-fourrure",
+    "shoes": "bottes-franges",
+    "top": "debardeur-sequins-champagne"
+   },
+   "note_originale": "Les bars en ruine, Szimpla et compagnie : des murs décrépis, de la lumière de guirlandes. Les sequins champagne attrapent cette lumière, la veste léopard à col fourrure tient chaud entre deux bars. Le jean aux coutures torsadées et des bottes plates en daim, pour marcher toute la soirée.",
+   "reconstitution": null,
+   "planche": "planches/B11.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B12",
+   "look_id": "voy2-napoleon-jean",
+   "groupe": "gardee_explicitement",
+   "jeu": "evaluation",
+   "nom": "Voyage · Napoléon en balade",
+   "version_base": 2,
+   "porte": false,
+   "items": {
+    "acc": [
+     "collier-perles-blanches"
+    ],
+    "bag": "sac-tapisserie",
+    "bottom": "jean-large-brut-selected",
+    "jacket": "veste-napoleon-zara",
+    "shoes": "sneakers-kurt-geiger",
+    "top": "haut-col-drape-ecru-mango"
+   },
+   "note_originale": "La veste Napoléon pour marcher toute la journée. Le col drapé écru et les perles gardent le côté précieux, le jean brut et les sneakers moumoute le rendent pratique, même pour les pavés. Une tenue facile à porter en famille, avec une seule pièce forte.",
+   "reconstitution": null,
+   "planche": "planches/B12.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B13",
+   "look_id": "voy2-pochette-camel",
+   "groupe": "gardee_explicitement",
+   "jeu": "apprentissage",
+   "nom": "Voyage · Satin camel et pochette dorée",
+   "version_base": 2,
+   "porte": false,
+   "items": {
+    "acc": [
+     "collier-perles-blanches"
+    ],
+    "bag": "pochette-jimmy-choo-chandra",
+    "bottom": "pantalon-satin-large-camel",
+    "jacket": "manteau-gris-ceinture",
+    "shoes": "ballerines-zebre-massimo-dutti",
+    "top": "haut-col-drape-ecru-mango"
+   },
+   "note_originale": "Pour un restaurant ou un concert classique. Le pantalon large en satin camel et le col drapé écru donnent une silhouette fluide, et le manteau anthracite ceinturé la structure. La pochette dorée, les perles, et des babies plates. C'est élégant, couvrant et confortable.",
+   "reconstitution": null,
+   "planche": "planches/B13.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B14",
+   "look_id": "voy2-jupe-camaieu",
+   "groupe": "gardee_explicitement",
+   "jeu": "evaluation",
+   "nom": "Voyage · Jupe marron, camaïeu beige",
+   "version_base": 1,
+   "porte": false,
+   "items": {
+    "acc": [
+     "collier-perles-blanches"
+    ],
+    "bag": "sac-liu-jo-chevrons",
+    "bottom": "jupe-suedine-marron-trapeze",
+    "jacket": "manteau-laine-bouclee-beige",
+    "layer": "cardigan-taupe",
+    "shoes": "bottes-franges",
+    "top": "tshirt-ml-beige"
+   },
+   "note_originale": "Tout en dégradé du crème au marron : le manteau bouclé, le cardigan taupe, puis la jupe en suédine. Les bottes en daim restent dans la même matière que la jupe, et les perles éclairent le visage. C'est doux, chic, et confortable pour une journée de musées.",
+   "reconstitution": null,
+   "planche": "planches/B14.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B15",
+   "look_id": "R1-mohair-prince-de-galles",
+   "groupe": "rejetee_reconstituee",
+   "jeu": "apprentissage",
+   "nom": "Reconstitution · Mohair orange, prince-de-galles, sac olive, bonnet",
+   "version_base": null,
+   "porte": false,
+   "items": {
+    "top": "pull-mohair-rayures-orange",
+    "bottom": "minijupe-carreaux-patchwork",
+    "bag": "sac-tory-burch-kira-olive",
+    "acc": [
+     "bonnet-paillettes"
+    ]
+   },
+   "note_originale": "",
+   "reconstitution": "Pièces citées dans STYLE-RULES.md (« ce qu'elle supprime »). Chaussures et autres pièces de la tenue originale inconnues.",
+   "planche": "planches/B15.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B16",
+   "look_id": "zoe2-sequins-satin-camel",
+   "groupe": "erreur_identifiee",
+   "jeu": "apprentissage",
+   "nom": "Rachel Zoe · Sequins champagne et satin camel",
+   "version_base": 1,
+   "porte": false,
+   "items": {
+    "acc": [
+     "lunettes-diesel-oversize-olive",
+     "bracelets-joncs-ecaille"
+    ],
+    "bag": "pochette-jimmy-choo-chandra",
+    "bottom": "pantalon-satin-large-camel",
+    "jacket": "kimono-jacquard-cognac",
+    "shoes": "slingbacks-kurt-geiger",
+    "top": "debardeur-sequins-champagne"
+   },
+   "note_originale": "Le glam 70s de soirée qu'elle adore : un débardeur à sequins champagne, un pantalon en satin très large et un kimono cognac façon caftan par-dessus. Un camaïeu doré qui brille sans jamais faire trop, avec la pochette Jimmy Choo et les joncs écaille.",
+   "reconstitution": null,
+   "planche": "planches/B16.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B17",
+   "look_id": "zoe2-tigre-fourrure-chocolat",
+   "groupe": "erreur_identifiee",
+   "jeu": "evaluation",
+   "nom": "Rachel Zoe · Mini tigre et fourrure chocolat",
+   "version_base": 1,
+   "porte": false,
+   "items": {
+    "acc": [
+     "lunettes-rondes-noires",
+     "manchette-vague-doree"
+    ],
+    "bottom": "jupe-tigre-poulain-scalpers",
+    "jacket": "manteau-fausse-fourrure-chocolat",
+    "shoes": "bottes-franges",
+    "top": "tshirt-ml-chocolat"
+   },
+   "note_originale": "La mini en poulain sous un grand manteau de fourrure, avec des bottes à franges en daim et des lunettes rondes : c'est le look Rachel Zoe des années 70 à la Talitha Getty. Le chocolat du t-shirt et du manteau calme le tigre, et la manchette dorée ajoute la touche de glamour.",
+   "reconstitution": null,
+   "planche": "planches/B17.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B18",
+   "look_id": "zoe-leopard-noir",
+   "groupe": "erreur_identifiee",
+   "jeu": "apprentissage",
+   "nom": "Rachel Zoe · Léopard sur noir",
+   "version_base": 3,
+   "porte": false,
+   "items": {
+    "acc": [
+     "lunettes-ovales-noires",
+     "bracelets-joncs-dores",
+     "manchette-vague-doree",
+     "collier-anneau-dore",
+     "boucles-oreilles-feuilles-strass"
+    ],
+    "bag": "sac-versace-jeans-couture",
+    "bottom": "jean-large-brut-selected",
+    "jacket": "veste-leopard-col-fourrure",
+    "shoes": "talons-bijoux",
+    "top": "haut-dos-nu-satin-noir"
+   },
+   "note_originale": "Le léopard sur le dos nu en satin noir et un jean foncé, avec des talons hauts dorés : du glamour de jour. Comme elle, on empile l'or.",
+   "reconstitution": null,
+   "planche": "planches/B18.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B19",
+   "look_id": "espace-alien",
+   "groupe": "experimentale_sans_retour",
+   "jeu": "apprentissage",
+   "nom": "Shoot espace · Alien chic",
+   "version_base": 1,
+   "porte": false,
+   "items": {
+    "acc": [
+     "jonc-gouttes-argent",
+     "boucles-oreilles-mandala-argent"
+    ],
+    "bottom": "pantalon-cargo-argent-zara",
+    "shoes": "slingbacks-kurt-geiger",
+    "top": "pull-sans-manches-vert-fluo"
+   },
+   "note_originale": "Le vert fluo et l'argent, deux couleurs qui n'existent pas dans la nature. Le col montant allonge le cou en photo et les slingbacks à sequins accrochent la lumière au sol. Le vert est la seule couleur, tout le reste est métal.",
+   "reconstitution": null,
+   "planche": "planches/B19.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B20",
+   "look_id": "osee-nuisette-camo",
+   "groupe": "experimentale_sans_retour",
+   "jeu": "evaluation",
+   "nom": "Défilé osé · Nuisette dorée sur camouflage",
+   "version_base": 1,
+   "porte": false,
+   "items": {
+    "acc": [
+     "manchette-filigrane-doree"
+    ],
+    "bottom": "pantalon-camouflage-pullbear",
+    "dress": "robe-doree-zara",
+    "jacket": "veste-napoleon-zara",
+    "shoes": "slingbacks-kurt-geiger"
+   },
+   "note_originale": "La nuisette dorée col bénitier par-dessus le pantalon camouflage, puis la veste Napoléon en velours brodée. La lingerie, l'uniforme et le costume d'époque sur une même silhouette. Les slingbacks à sequins finissent le look dans le précieux.",
+   "reconstitution": null,
+   "planche": "planches/B20.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B21",
+   "look_id": "sx-strass-nu",
+   "groupe": "experimentale_sans_retour",
+   "jeu": "apprentissage",
+   "nom": "Sexy · Seconde peau à strass",
+   "version_base": 1,
+   "porte": false,
+   "items": {
+    "acc": [
+     "bracelets-joncs-dores"
+    ],
+    "bottom": "jean-large-brut-selected",
+    "shoes": "talons-bijoux",
+    "top": "body-tulle-strass-transparent"
+   },
+   "note_originale": "Le body en tulle transparent à strass comme une seconde peau, avec le jean brut taille basse et les sandales dorées. Rien d'autre.",
+   "reconstitution": null,
+   "planche": "planches/B21.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B22",
+   "look_id": "c333-noir-jean",
+   "groupe": "conventionnelle_sans_retour",
+   "jeu": "apprentissage",
+   "nom": "Léopard gris et jean brut",
+   "version_base": 2,
+   "porte": false,
+   "items": {
+    "bottom": "jean-large-brut-selected",
+    "shoes": "ballerines-zebre-massimo-dutti",
+    "top": "debardeur-leopard-gris"
+   },
+   "note_originale": "Le débardeur léopard gris, moulant, sur un jean brut large : l'imprimé en version douce, et les babies zébrées pour un deuxième motif discret.",
+   "reconstitution": null,
+   "planche": "planches/B22.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B23",
+   "look_id": "rosie-offduty",
+   "groupe": "conventionnelle_sans_retour",
+   "jeu": "evaluation",
+   "nom": "Rosie · Off-duty gris et taupe",
+   "version_base": 1,
+   "porte": false,
+   "items": {
+    "acc": [
+     "lunettes-ovales-noires",
+     "montre-cartier-must-21"
+    ],
+    "bag": "cabas-tory-burch-t-monogram",
+    "bottom": "jean-large-bleu-clair",
+    "jacket": "manteau-gris-ceinture",
+    "shoes": "baskets-on-cloud",
+    "top": "cardigan-taupe"
+   },
+   "note_originale": "Gris, taupe et baskets : le off-duty de Rosie, confortable mais chaque pièce est bien coupée.",
+   "reconstitution": null,
+   "planche": "planches/B23.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B24",
+   "look_id": "blair-constance",
+   "groupe": "conventionnelle_sans_retour",
+   "jeu": "apprentissage",
+   "nom": "Blair · Uniforme Constance Billard",
+   "version_base": 3,
+   "porte": false,
+   "items": {
+    "acc": [
+     "collier-perles-blanches"
+    ],
+    "bag": "sac-chloe-c-rouge",
+    "bottom": "pantacourt-noir",
+    "jacket": "blazer-carreaux-rose",
+    "shoes": "ballerines-zebre-massimo-dutti",
+    "top": "chemise-blanche-rayee"
+   },
+   "note_originale": "L'uniforme scolaire, joué au premier degré : blazer à carreaux, chemise, perles. L'insolence est dans les babies zébrées, seule pièce qu'aucune école n'autoriserait.",
+   "reconstitution": null,
+   "planche": "planches/B24.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B25",
+   "look_id": "ksa-diner",
+   "groupe": "contexte_specifique",
+   "jeu": "apprentissage",
+   "nom": "Arabie saoudite · Dîner d'affaires",
+   "version_base": 2,
+   "porte": false,
+   "items": {
+    "acc": [
+     "boucles-oreilles-grappe-perles"
+    ],
+    "bag": "pochette-jimmy-choo-chandra",
+    "bottom": "pantalon-satin-large-camel",
+    "shoes": "slingbacks-kurt-geiger",
+    "top": "chemise-soie-cache-coeur-bleu-roi"
+   },
+   "note_originale": "La soie bleu roi sur le satin camel, deux matières qui brillent un peu, en restant couvrante. On garde le manteau bouclé sur les épaules. La pochette dorée, les grappes de perles et les slingbacks font le côté soirée.",
+   "reconstitution": null,
+   "planche": "planches/B25.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B26",
+   "look_id": "safari-lodge-dejeuner",
+   "groupe": "contexte_specifique",
+   "jeu": "evaluation",
+   "nom": "Safari · Déjeuner au lodge",
+   "version_base": 1,
+   "porte": false,
+   "items": {
+    "acc": [
+     "lunettes-ecaille-parfois",
+     "bracelets-joncs-ecaille"
+    ],
+    "bag": "panier-cuir-tresse",
+    "bottom": "pantalon-satin-large-camel",
+    "shoes": "sandales-perlees",
+    "top": "haut-col-drape-ecru-mango"
+   },
+   "note_originale": "La pause au lodge : écru et camel, le satin qui bouge à la chaleur, des sandales plates et l'écaille. Le safari chic des années 70.",
+   "reconstitution": null,
+   "planche": "planches/B26.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B27",
+   "look_id": "combi-pluie-trench",
+   "groupe": "contexte_specifique",
+   "jeu": "apprentissage",
+   "nom": "Combi en jean · Jour de pluie",
+   "version_base": 1,
+   "porte": false,
+   "items": {
+    "acc": [
+     "parapluie-leopard",
+     "lunettes-ecaille-parfois"
+    ],
+    "bag": "sac-fausse-fourrure-chaine",
+    "dress": "combinaison-jean-brut-manches-longues",
+    "jacket": "trench-cuir-cognac",
+    "shoes": "bottes-franges"
+   },
+   "note_originale": "Tout est uni et brun autour du bleu, pour laisser le léopard du parapluie être le seul motif. Le trench en cuir cognac et les bottes en daim restent dans la même famille de couleurs. Le jour où il pleut, c'est le parapluie qui fait la tenue.",
+   "reconstitution": null,
+   "planche": "planches/B27.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B28",
+   "look_id": "tigre-chocolat-bottes",
+   "groupe": "recente_sans_retour",
+   "jeu": "apprentissage",
+   "nom": "Jupe tigre · Chocolat et bottes noires",
+   "version_base": 1,
+   "porte": false,
+   "items": {
+    "acc": [
+     "boucles-oreilles-cabochon-camel"
+    ],
+    "bag": "sac-fausse-fourrure-chaine",
+    "bottom": "jupe-tigre-poulain-scalpers",
+    "shoes": "bottes-western-noires-python",
+    "top": "tshirt-ml-chocolat"
+   },
+   "note_originale": "La façon la plus simple de porter le tigre en journée. Le t-shirt chocolat ajusté et les bottes noires reprennent les deux couleurs de l'imprimé, qui reste la seule idée forte. Le sac en fausse fourrure camel répond au poil de la jupe et les cabochons camel gardent tout dans la même gamme chaude. Camaïeu brun, rien qui jure.",
+   "reconstitution": null,
+   "planche": "planches/B28.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B29",
+   "look_id": "rouge-zara-camaieu-rouge",
+   "groupe": "recente_sans_retour",
+   "jeu": "evaluation",
+   "nom": "Pantalon rouge · Camaïeu rouge",
+   "version_base": 1,
+   "porte": false,
+   "items": {
+    "bag": "sac-chloe-c-rouge",
+    "bottom": "pantalon-large-rouge-zara",
+    "shoes": "bottes-western-noires-python",
+    "top": "cardigan-cotele-rouge-col-asymetrique"
+   },
+   "note_originale": "Tout en rouge, une seule idée forte : le cardigan côtelé à grand col asymétrique, le pantalon et le sac croco rouge. Les textures différentes, la maille, le crêpe et le croco, évitent l'effet uniforme. Les bottes noires cassent le rouge en bas.",
+   "reconstitution": null,
+   "planche": "planches/B29.jpg",
+   "pieces_sans_vignette": []
+  },
+  {
+   "bench_id": "B30",
+   "look_id": "velours-bronze-satin-lilas",
+   "groupe": "recente_sans_retour",
+   "jeu": "apprentissage",
+   "nom": "Velours bronze · Satin rose lilas",
+   "version_base": 1,
+   "porte": false,
+   "items": {
+    "bag": "pochette-jimmy-choo-chandra",
+    "bottom": "pantalon-velours-bronze-riverso",
+    "shoes": "slingbacks-kurt-geiger",
+    "top": "chemise-satin-mauve"
+   },
+   "note_originale": "Le rose lilas est presque l'opposé du bronze olive sur le cercle chromatique : la chemise en satin fait briller le velours sans le noyer. Satin et velours ensemble font tout de suite soirée. La pochette Jimmy Choo dorée et les slingbacks à bout doré ajoutent le précieux.",
+   "reconstitution": null,
+   "planche": "planches/B30.jpg",
+   "pieces_sans_vignette": []
+  }
+ ]
+}

@@ -4,17 +4,20 @@ Modules versionnés, indépendants de la conversation. À relire au début de ch
 
 | Module | Contenu | Statut |
 |---|---|---|
-| `00_AUDIT_SYSTEME_EXISTANT.md` | Diagnostic de la méthode actuelle, biais, ressources, obstacles | V1, à valider |
-| `01_CONSTITUTION_ESTHETIQUE.md` | Cadre de jugement permanent | V1, à valider |
-| `02_GRAMMAIRE_STYLISTIQUE.md` | Mécanismes du style, sourcés | À faire (phase 1.2) |
+| `00_AUDIT_SYSTEME_EXISTANT.md` | Diagnostic de la méthode actuelle, biais, ressources, obstacles | V1.1, orientation validée |
+| `01_CONSTITUTION_ESTHETIQUE.md` | Cadre de jugement permanent | V1.1, orientation validée, corrections intégrées |
+| `02_GRAMMAIRE_STYLISTIQUE.md` | Grammaire générative : A architecture de la silhouette, B composition, C matérialité | V0.1 : module A rédigé, à valider |
 | `03_BIBLIOTHEQUE_ESTHETIQUE/` | Références annotées (liens, pas d'images protégées) | À faire (phase 1.3, pilote de 10) |
 | `04_PROTOCOLE_CALIBRATION.md` | Tests et méthode d'évaluation | À faire (phase 1.4) |
-| `05_JOURNAL_ERREURS_ET_CORRECTIONS.md` | Erreurs signalées ou découvertes, mécanismes ratés | Ouvert, 10 entrées |
+| `05_JOURNAL_ERREURS_ET_CORRECTIONS.md` | Erreurs signalées ou découvertes, mécanismes ratés | Ouvert, 11 entrées |
 | `06_INTEGRATION_MOTEUR_OUTFITS.md` | Architecture de la boucle de création | À faire, après validation des phases 1.1 à 1.4 |
+| `07_REPRESENTATION_PHYSIQUE.md` | Données physiques des pièces : observé / inféré / inconnu, enrichissement progressif | V1, à valider |
+| `benchmark/` | 30 tenues de référence gelées (18 apprentissage, 12 évaluation), planches, protocole avant/après | V1, gelé le 30/12/2026 |
 
 Règles de travail :
 
-- Les règles de goût **personnelles** restent dans `../STYLE-RULES.md`. Ces modules contiennent le cadre de jugement général. Les deux ne se mélangent pas.
+- Trois catégories de connaissances (constitution, art. 0) : **principes généraux** dans ces modules ; **préférences de Rita** et **contraintes** dans `../STYLE-RULES.md`, sections étiquetées. Une préférence ne devient jamais un principe.
+- **Le moteur en production n'est pas modifié** tant que la nouvelle logique n'a pas battu l'ancienne sur le benchmark.
 - Une modification de module = un commit, avec un numéro de version dans l'en-tête.
 - Aucune référence, collection ou citation n'est ajoutée sans source vérifiée.
 
