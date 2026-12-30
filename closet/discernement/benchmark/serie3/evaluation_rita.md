@@ -21,3 +21,15 @@ Préférences relatives : **non exprimées** pour les trois planches.
 ## Notes de protocole
 - « Déjà porté » : le contrôle anti-doublon ne compare qu'aux tenues **enregistrées** dans l'application. Les tenues réellement portées sans être enregistrées lui échappent. C'est une limite de mesure de la nouveauté.
 - « Pas encore essayé le pantalon » : la désirabilité dépend parfois d'une donnée physique inconnue. On l'enregistre comme « indéterminée », pas comme un rejet.
+
+## Confirmation de Rita (30/12/2026, toujours avant révélation)
+
+> « Oui, ta lecture de L3-2 est juste. L3-1 : préférence gauche. Droite : b. L3-2 : préférence droite, mais je ne porterais aucune des deux. L3-3 : gauche c, droite d. Préférence : Droite. »
+
+| Planche | Préférence | Gauche | Droite |
+|---|---|---|---|
+| L3-1 | gauche | désirabilité indéterminée (pantalon jamais essayé) | **b** (tenue déjà portée) |
+| L3-2 | droite (relative) | **b** : elle ne la porterait pas | **b** : elle ne la porterait pas |
+| L3-3 | droite | **c** | **d** |
+
+Victoire relative sans réussite absolue : en L3-2, une tenue est préférée alors qu'aucune des deux ne serait portée.
