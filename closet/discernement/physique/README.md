@@ -41,7 +41,7 @@ Score = fréquence d'usage + caractère structurant de la pièce (vestes, mantea
 
 Une ou deux à la fois, au fil des conversations :
 
-1. **Jeans larges brut foncé et bleu clair** (60 tenues à eux deux) : avec des chaussures plates, ils touchent le sol, cassent sur la chaussure ou s'arrêtent à la cheville ? Taille haute ou naturelle ?
+1. **Jeans larges brut foncé et bleu clair** (31 et 29 tenues) : avec des chaussures plates, ils touchent le sol, cassent sur la chaussure ou s'arrêtent à la cheville ? Taille haute ou naturelle ?
 2. **Bottes à franges en daim** (34 tenues) : jusqu'où monte la tige (mi-mollet, genou) ? Les franges restent-elles visibles sous un jean large ?
 3. **Blazer oversize en faux cuir noir** (28 tenues) : il s'arrête à la hanche, à mi-fesse ou à mi-cuisse ? Les épaules sont-elles structurées ou tombantes ?
 4. **Pantalon large en satin camel** (23 tenues) : avec des babies, il traîne ? Il tombe de façon fluide ou il est plutôt tenu ?
