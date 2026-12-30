@@ -1,0 +1,130 @@
+{
+ "A": [
+  {
+   "demande": "S1",
+   "name": "Manteau anthracite et pinces rouges",
+   "items": {
+    "jacket": "manteau-gris-ceinture",
+    "layer": null,
+    "top": "tshirt-ml-gris",
+    "dress": null,
+    "bottom": "pantalon-large-rouge-zara",
+    "shoes": "bottes-western-noires-python",
+    "bag": "sac-versace-jeans-couture",
+    "acc": [
+     "montre-rolex-datejust-noire",
+     "bague-ceramique-noire-solitaire"
+    ]
+   },
+   "refNote": "L'autorité vient de la construction plutôt que du blazer : long manteau croisé ceinturé, t-shirt gris ton sur ton et pantalon large à pinces rouge vif qui trace une ligne nette jusqu'aux bottes western noires pointues. Une seule idée forte, le rouge contre l'anthracite ; montre Datejust et bague solitaire en noir et acier pour la rigueur."
+  },
+  {
+   "demande": "S2",
+   "name": "Plumes en camaïeu écru, de jour",
+   "items": {
+    "jacket": "blazer-blanc-plumes",
+    "layer": null,
+    "top": "haut-col-drape-ecru-mango",
+    "dress": null,
+    "bottom": "jean-large-creme-liens-roses",
+    "shoes": "sandales-perlees",
+    "bag": "panier-cuir-tresse",
+    "acc": [
+     "boucles-oreilles-grappe-perles",
+     "bracelets-joncs-ecaille"
+    ]
+   },
+   "refNote": "Le blazer à plumes, pièce de soirée, passe au jour en ton sur ton : haut drapé écru et jean large crème, trois blancs de matières différentes. Les plumes restent la seule idée forte ; sandales perlées plates et panier en cuir tressé assurent le high-low, perles aux oreilles portées simplement."
+  },
+  {
+   "demande": "S3",
+   "name": "Godets ethniques et accumulation d'or",
+   "items": {
+    "jacket": null,
+    "layer": null,
+    "top": "chemise-epaules-denudees-chocolat",
+    "dress": null,
+    "bottom": "jupe-godets-imprime-ethnique",
+    "shoes": "sandales-dorees-nine-west",
+    "bag": "pochette-jimmy-choo-chandra",
+    "acc": [
+     "manchette-filigrane-doree",
+     "bracelets-joncs-dores",
+     "boucles-oreilles-feuilles-strass",
+     "collier-perles-resine-ambre"
+    ]
+   },
+   "refNote": "Le maximalisme tient à l'imprimé foisonnant de la jupe à godets et à l'empilement des manchettes, joncs et boucles dorés ; il reste maîtrisé par une palette unique brun-orange-or (esprit Klimt) et la chemise chocolat unie à épaules dénudées qui calme le haut. Sandales dorées et pochette Chandra prolongent l'or sans ajouter de nouvelle idée."
+  }
+ ],
+ "B": [
+  {
+   "demande": "S1",
+   "name": "Colonne anthracite",
+   "items": {
+    "jacket": "manteau-gris-ceinture",
+    "layer": null,
+    "top": "pull-manches-courtes-mohair-gris",
+    "dress": null,
+    "bottom": "jean-large-brut-selected",
+    "shoes": "bottes-western-noires-python",
+    "bag": null,
+    "acc": []
+   },
+   "refNote": "Intention : autorité par la verticale ininterrompue et une seule famille de couleur (taxonomie 08, voie 1), sans blazer ni accessoire (régime champ uniforme, rôle « silence » des accessoires). Le manteau long croisé ceinturé gris anthracite, le mohair du même gris et le jean brut foncé forment une colonne du gris au presque noir ; les bottes noires prolongent la ligne. Le contraste est porté par les matières (drap de laine, mohair poilu, denim, cuir), pas par la couleur. Données non établies : talon des bottes (« talon bottier moyen » sur la fiche, hauteur à confirmer ; pas une tenue de longue marche à ce titre), épaisseur du mohair (inférée, confiance faible) et donc confort sous le manteau, matière exacte du manteau et du jean (inférées). Aucune tenue existante ne partage plus de 2 pièces principales.",
+   "maniere_de_porter": "Manteau fermé, ceinture nouée serrée sans laisser pendre les pans de façon voyante ; seul le col rond du mohair dépasse. Jean porté par-dessus la tige des bottes (longueur réelle du jean inconnue)."
+  },
+  {
+   "demande": "S2",
+   "name": "Blancs et plumes, de jour",
+   "items": {
+    "jacket": "blazer-blanc-plumes",
+    "layer": null,
+    "top": "haut-col-drape-ecru-mango",
+    "dress": null,
+    "bottom": "jean-large-creme-liens-roses",
+    "shoes": "bottines-western-python",
+    "bag": null,
+    "acc": []
+   },
+   "refNote": "Intention : faire du blazer à plumes une pièce de jour en le laissant seul point focal dans un camaïeu de blancs (point focal unique, contraste de matière plutôt que de couleur). Le col drapé répond à la douceur des plumes, le jean large crème et les bottines beige à tige basse ramènent la tenue au quotidien. Risque déclaré : trois blancs différents (blanc pur, écru, crème) peuvent se lire comme un désaccord, à juger à l'œil. Données non établies : structure du blazer (inférée, confiance faible), matière et hauteur de talon des bottines (inférées), longueur du haut. Aucune tenue existante ne partage de pièce principale avec cette composition.",
+   "maniere_de_porter": "Blazer ouvert, poignets en plumes laissés libres, manches non retroussées. Haut rentré sur le devant seulement, pour laisser voir les liens noués du jean (faisabilité selon la longueur du haut, inconnue)."
+  },
+  {
+   "demande": "S3",
+   "name": "Brun et or, cinq surfaces",
+   "items": {
+    "jacket": "kimono-jacquard-cognac",
+    "layer": null,
+    "top": "haut-drape-suedine-camel",
+    "dress": null,
+    "bottom": "pantalon-velours-bronze-riverso",
+    "shoes": "bottines-western-python",
+    "bag": "sac-fausse-fourrure-chaine",
+    "acc": [
+     "manchette-filigrane-doree",
+     "collier-perles-resine-ambre",
+     "boucles-oreilles-cabochon-camel"
+    ]
+   },
+   "refNote": "Intention : maximalisme maîtrisé par accumulation sous un principe (B1 accumulation, B8) : une seule palette brun, cognac, bronze et or, et une accumulation de surfaces (jacquard satiné, suédine, velours, fausse fourrure, métal doré, résine ambre). La maîtrise vient de la palette commune, la richesse du nombre de matières (cohérence explicite par la couleur, cohérence formelle par les volumes : manches ballon et pantalon large). Proche de la préférence « Klimt » de Rita. Kimono porté de jour, comme un gilet. Correction faite : joncs dorés retirés car cachés par les manches ballon. Données non établies : tombé et opacité du jacquard, côte du velours, épaisseur de la suédine, superposition physique du col montant sous le collier. Aucune tenue existante ne partage plus de 2 pièces principales.",
+   "maniere_de_porter": "Kimono ouvert, porté comme un gilet ; manchette filigrane portée par-dessus le poignet resserré de la manche ballon. Collier d'ambre posé sur le col montant drapé ; sac fourrure porté à l'épaule par sa chaîne."
+  }
+ ],
+ "journal_A": "{\"demande\": \"S1\", \"evenement\": \"candidate\", \"id\": \"S1-c1\", \"items\": {\"jacket\": \"trench-cuir-cognac\", \"layer\": null, \"top\": \"haut-drape-suedine-camel\", \"dress\": null, \"bottom\": \"pantalon-satin-large-camel\", \"shoes\": \"bottines-western-python\", \"bag\": \"sac-versace-jeans-couture\", \"acc\": [\"ceinture-cuir-tressee-liu-jo\", \"montre-cartier-must-21\", \"boucles-oreilles-cabochon-camel\"]}}\n{\"demande\": \"S1\", \"evenement\": \"candidate\", \"id\": \"S1-c2\", \"items\": {\"jacket\": \"manteau-gris-ceinture\", \"layer\": null, \"top\": \"tshirt-ml-gris\", \"dress\": null, \"bottom\": \"pantacourt-noir\", \"shoes\": \"bottes-western-noires-python\", \"bag\": \"sac-versace-jeans-couture\", \"acc\": [\"montre-rolex-datejust-noire\", \"bague-ceramique-noire-solitaire\"]}}\n{\"demande\": \"S1\", \"evenement\": \"defaut\", \"candidate\": \"S1-c1\", \"defaut\": \"Trench cognac et pantalon satin camel déjà associés dans plusieurs tenues existantes (2 pièces communes avec 5 tenues) : proposition peu neuve.\", \"suite\": \"abandonne\"}\n{\"demande\": \"S1\", \"evenement\": \"defaut\", \"candidate\": \"S1-c2\", \"defaut\": \"Manteau gris + pantacourt noir reprend presque la tenue existante « Pantacourt · Manteau gris » et le tout-gris-noir manque de point focal.\", \"suite\": \"corrige\"}\n{\"demande\": \"S1\", \"evenement\": \"remplacement\", \"candidate\": \"S1-c2\", \"avant\": \"pantacourt-noir\", \"apres\": \"pantalon-large-rouge-zara\", \"raison\": \"Éviter la quasi-copie d'une tenue existante et donner un seul point fort, la ligne rouge à pinces sous le manteau anthracite.\"}\n{\"demande\": \"S1\", \"evenement\": \"candidate\", \"id\": \"S1-c2\", \"items\": {\"jacket\": \"manteau-gris-ceinture\", \"layer\": null, \"top\": \"tshirt-ml-gris\", \"dress\": null, \"bottom\": \"pantalon-large-rouge-zara\", \"shoes\": \"bottes-western-noires-python\", \"bag\": \"sac-versace-jeans-couture\", \"acc\": [\"montre-rolex-datejust-noire\", \"bague-ceramique-noire-solitaire\"]}}\n{\"demande\": \"S1\", \"evenement\": \"choix\", \"retenue\": \"S1-c2\", \"justification\": \"Manteau croisé ceinturé long et pantalon à pinces construisent une silhouette verticale et tenue qui impose sans blazer ; une seule idée forte (gris anthracite + rouge vif).\"}\n{\"demande\": \"S2\", \"evenement\": \"candidate\", \"id\": \"S2-c1\", \"items\": {\"jacket\": \"blazer-blanc-plumes\", \"layer\": null, \"top\": \"tshirt-blanc-basique\", \"dress\": null, \"bottom\": \"jean-large-brut-selected\", \"shoes\": \"ballerines-zebre-massimo-dutti\", \"bag\": \"cabas-tory-burch-t-monogram\", \"acc\": [\"montre-cartier-must-21\", \"boucles-oreilles-grappe-perles\"]}}\n{\"demande\": \"S2\", \"evenement\": \"candidate\", \"id\": \"S2-c2\", \"items\": {\"jacket\": \"blazer-blanc-plumes\", \"layer\": null, \"top\": \"debardeur-leopard-gris\", \"dress\": null, \"bottom\": \"jean-large-bleu-clair\", \"shoes\": \"baskets-on-cloud\", \"bag\": \"sac-hobo-metallise-pompons\", \"acc\": [\"lunettes-ecaille-parfois\"]}}\n{\"demande\": \"S2\", \"evenement\": \"candidate\", \"id\": \"S2-c3\", \"items\": {\"jacket\": \"blazer-blanc-plumes\", \"layer\": null, \"top\": \"haut-col-drape-ecru-mango\", \"dress\": null, \"bottom\": \"jean-large-creme-liens-roses\", \"shoes\": \"sandales-perlees\", \"bag\": \"panier-cuir-tresse\", \"acc\": [\"collier-perles-blanches\", \"bracelets-joncs-ecaille\"]}}\n{\"demande\": \"S2\", \"evenement\": \"defaut\", \"candidate\": \"S2-c1\", \"defaut\": \"T-shirt blanc et jean brut est une base déjà répétée dans une douzaine de tenues existantes : le blazer n'y gagne rien de neuf.\", \"suite\": \"abandonne\"}\n{\"demande\": \"S2\", \"evenement\": \"defaut\", \"candidate\": \"S2-c2\", \"defaut\": \"Léopard gris, pompons du sac et plumes font trois idées qui se battent ; baskets de sport trop éloignées du blazer.\", \"suite\": \"abandonne\"}\n{\"demande\": \"S2\", \"evenement\": \"defaut\", \"candidate\": \"S2-c3\", \"defaut\": \"Le collier de grosses perles entre en concurrence avec le col drapé du haut.\", \"suite\": \"corrige\"}\n{\"demande\": \"S2\", \"evenement\": \"remplacement\", \"candidate\": \"S2-c3\", \"avant\": \"collier-perles-blanches\", \"apres\": \"boucles-oreilles-grappe-perles\", \"raison\": \"Garder les perles mais les déplacer aux oreilles pour laisser le col drapé respirer.\"}\n{\"demande\": \"S2\", \"evenement\": \"choix\", \"retenue\": \"S2-c3\", \"justification\": \"Camaïeu blanc-écru-crème en trois matières où les plumes restent la seule idée forte ; jean, sandales plates et panier ramènent la pièce de soirée vers le jour.\"}\n{\"demande\": \"S3\", \"evenement\": \"candidate\", \"id\": \"S3-c1\", \"items\": {\"jacket\": \"veste-leopard-col-fourrure\", \"layer\": null, \"top\": \"chemise-epaules-denudees-chocolat\", \"dress\": null, \"bottom\": \"jupe-godets-imprime-ethnique\", \"shoes\": \"bottes-franges\", \"bag\": \"pochette-jimmy-choo-chandra\", \"acc\": [\"manchette-filigrane-doree\", \"bracelets-joncs-dores\", \"boucles-oreilles-feuilles-strass\", \"collier-perles-resine-ambre\"]}}\n{\"demande\": \"S3\", \"evenement\": \"candidate\", \"id\": \"S3-c2\", \"items\": {\"jacket\": null, \"layer\": \"kimono-jacquard-cognac\", \"top\": \"debardeur-volants-python\", \"dress\": null, \"bottom\": \"pantalon-velours-bronze-riverso\", \"shoes\": \"sandales-dorees-nine-west\", \"bag\": \"pochette-jimmy-choo-chandra\", \"acc\": [\"manchette-entrelacs-doree\", \"collier-pendentif-ecaille\"]}}\n{\"demande\": \"S3\", \"evenement\": \"candidate\", \"id\": \"S3-c3\", \"items\": {\"jacket\": null, \"layer\": null, \"top\": \"pull-mohair-rayures-orange\", \"dress\": null, \"bottom\": \"jupe-tulle-aquarelle\", \"shoes\": \"mules-fuchsia\", \"bag\": \"sac-kurt-geiger-kensington\", \"acc\": [\"collier-pendentif-perles-baroques\"]}}\n{\"demande\": \"S3\", \"evenement\": \"defaut\", \"candidate\": \"S3-c3\", \"defaut\": \"Rayures orange, tulle aquarelle rose-vert, mules fuchsia et sac arc-en-ciel : plusieurs idées qui se battent, l'inverse de « maîtrisé ».\", \"suite\": \"abandonne\"}\n{\"demande\": \"S3\", \"evenement\": \"defaut\", \"candidate\": \"S3-c2\", \"defaut\": \"Camaïeu cognac-bronze réussi mais plutôt riche que maximaliste : aucun imprimé ni accumulation.\", \"suite\": \"garde\"}\n{\"demande\": \"S3\", \"evenement\": \"defaut\", \"candidate\": \"S3-c1\", \"defaut\": \"Le léopard de la veste se bat avec l'imprimé ethnique de la jupe et les franges des bottes ajoutent une troisième idée.\", \"suite\": \"corrige\"}\n{\"demande\": \"S3\", \"evenement\": \"remplacement\", \"candidate\": \"S3-c1\", \"avant\": \"veste-leopard-col-fourrure\", \"apres\": null, \"raison\": \"Un seul imprimé dans la tenue : la jupe porte le maximalisme.\"}\n{\"demande\": \"S3\", \"evenement\": \"remplacement\", \"candidate\": \"S3-c1\", \"avant\": \"bottes-franges\", \"apres\": \"sandales-dorees-nine-west\", \"raison\": \"Les sandales dorées prolongent l'accumulation d'or au lieu d'ajouter le thème bohème des franges.\"}\n{\"demande\": \"S3\", \"evenement\": \"choix\", \"retenue\": \"S3-c1\", \"justification\": \"Maximalisme par l'imprimé et l'accumulation de bijoux dorés, maîtrisé par une palette unique brun-orange-or (esprit Klimt) et un haut uni chocolat.\"}\n",
+ "journal_B": "{\"demande\":\"S1\",\"evenement\":\"candidate\",\"id\":\"S1-c1\",\"items\":{\"jacket\":\"manteau-gris-ceinture\",\"top\":\"pull-manches-courtes-mohair-gris\",\"bottom\":\"jean-large-brut-selected\",\"shoes\":\"bottes-western-noires-python\",\"acc\":[\"montre-rolex-datejust-noire\"]}}\n{\"demande\":\"S1\",\"evenement\":\"candidate\",\"id\":\"S1-c2\",\"items\":{\"jacket\":\"trench-cuir-cognac\",\"top\":\"haut-drape-suedine-camel\",\"bottom\":\"pantalon-velours-bronze-riverso\",\"shoes\":\"bottines-western-python\",\"acc\":[]}}\n{\"demande\":\"S1\",\"evenement\":\"candidate\",\"id\":\"S1-c3\",\"items\":{\"dress\":\"combinaison-jean-brut-manches-longues\",\"shoes\":\"bottes-western-noires-python\",\"acc\":[\"ceinture-western-noire\"]}}\n{\"demande\":\"S2\",\"evenement\":\"candidate\",\"id\":\"S2-c1\",\"items\":{\"jacket\":\"blazer-blanc-plumes\",\"top\":\"tshirt-blanc-basique\",\"bottom\":\"jean-cargo-baggy-poches\",\"shoes\":\"baskets-on-cloud\",\"acc\":[]}}\n{\"demande\":\"S2\",\"evenement\":\"candidate\",\"id\":\"S2-c2\",\"items\":{\"jacket\":\"blazer-blanc-plumes\",\"top\":\"haut-col-drape-ecru-mango\",\"bottom\":\"jean-large-creme-liens-roses\",\"shoes\":\"bottines-western-python\",\"acc\":[]}}\n{\"demande\":\"S2\",\"evenement\":\"candidate\",\"id\":\"S2-c3\",\"items\":{\"jacket\":\"blazer-blanc-plumes\",\"top\":\"tshirt-blanc-basique\",\"bottom\":\"pantalon-large-rayures-tennis\",\"shoes\":\"baskets-on-cloud\",\"acc\":[]}}\n{\"demande\":\"S3\",\"evenement\":\"candidate\",\"id\":\"S3-c1\",\"items\":{\"jacket\":\"kimono-jacquard-cognac\",\"top\":\"haut-drape-suedine-camel\",\"bottom\":\"pantalon-velours-bronze-riverso\",\"shoes\":\"bottines-western-python\",\"bag\":\"sac-fausse-fourrure-chaine\",\"acc\":[\"manchette-filigrane-doree\",\"bracelets-joncs-dores\",\"collier-perles-resine-ambre\",\"boucles-oreilles-cabochon-camel\"]}}\n{\"demande\":\"S3\",\"evenement\":\"candidate\",\"id\":\"S3-c2\",\"items\":{\"top\":\"chemise-patchwork-rayures\",\"bottom\":\"pantalon-large-rayures-tennis\",\"shoes\":\"babouches-bleues\",\"bag\":\"sac-seau-tapisserie\",\"acc\":[\"collier-nacre-etoile-mer\"]}}\n{\"demande\":\"S1\",\"evenement\":\"remplacement\",\"candidate\":\"S1-c1\",\"avant\":\"montre-rolex-datejust-noire\",\"apres\":null,\"raison\":\"Test de retrait : la montre est cachée par la manche longue du manteau fermé et n'ajoute rien à une voie d'économie extrême.\"}\n{\"demande\":\"S1\",\"evenement\":\"defaut\",\"candidate\":\"S1-c1\",\"defaut\":\"Hauteur du talon des bottes noires non établie (talon bottier moyen selon la fiche, à confirmer) et épaisseur du mohair seulement inférée : compatibilité sous le manteau non vérifiée.\",\"suite\":\"garde\"}\n{\"demande\":\"S1\",\"evenement\":\"defaut\",\"candidate\":\"S1-c2\",\"defaut\":\"Camaïeu fauve trench cognac + suédine + velours bronze : formule déjà fréquente (deux pièces communes avec quatre tenues existantes) et trois pièces principales communes avec S3-c1.\",\"suite\":\"garde\"}\n{\"demande\":\"S1\",\"evenement\":\"defaut\",\"candidate\":\"S1-c3\",\"defaut\":\"La combinaison en jean brut se lit d'abord comme un vêtement de travail décontracté ; sans pièce qui tienne la forme, l'autorité n'est pas produite.\",\"suite\":\"abandonne\"}\n{\"demande\":\"S1\",\"evenement\":\"choix\",\"retenue\":\"S1-c1\",\"justification\":\"Seule candidate qui réalise la voie « verticale ininterrompue et couleur unique » : colonne gris anthracite à noir, manteau long fermé, aucune interruption de couleur forte.\"}\n{\"demande\":\"S2\",\"evenement\":\"defaut\",\"candidate\":\"S2-c1\",\"defaut\":\"T-shirt basique + baskets sous une pièce de soirée reproduit le mécanisme « pièce de soirée démocratisée sur t-shirt et sneakers » que Rita a supprimé.\",\"suite\":\"abandonne\"}\n{\"demande\":\"S2\",\"evenement\":\"defaut\",\"candidate\":\"S2-c3\",\"defaut\":\"Même socle t-shirt + baskets que S2-c1, et le blanc sur rayures tennis marine tire la tenue vers un tailleur de bureau.\",\"suite\":\"abandonne\"}\n{\"demande\":\"S2\",\"evenement\":\"defaut\",\"candidate\":\"S2-c2\",\"defaut\":\"Trois blancs différents (blanc pur du blazer, écru du haut, crème du jean) : l'écart peut se lire comme un accord raté plutôt qu'un camaïeu.\",\"suite\":\"garde\"}\n{\"demande\":\"S2\",\"evenement\":\"choix\",\"retenue\":\"S2-c2\",\"justification\":\"Camaïeu de blancs où les plumes sont le seul point focal ; le denim et les bottines basses ramènent la tenue au jour sans recourir au socle t-shirt-baskets.\"}\n{\"demande\":\"S3\",\"evenement\":\"defaut\",\"candidate\":\"S3-c1\",\"defaut\":\"Les manches ballon du kimono, resserrées au poignet sur la vignette, cachent les bracelets portés dessous.\",\"suite\":\"corrige\"}\n{\"demande\":\"S3\",\"evenement\":\"remplacement\",\"candidate\":\"S3-c1\",\"avant\":\"bracelets-joncs-dores\",\"apres\":null,\"raison\":\"Cachés par la manche ballon ; seule la manchette filigrane reste, portée par-dessus le poignet de la manche.\"}\n{\"demande\":\"S3\",\"evenement\":\"defaut\",\"candidate\":\"S3-c2\",\"defaut\":\"Les babouches bleu électrique ont une saturation qui ne rejoint pas les bleus grisés des rayures, et l'ensemble se lit comme une hiérarchie distribuée plutôt que maximaliste.\",\"suite\":\"garde\"}\n{\"demande\":\"S3\",\"evenement\":\"choix\",\"retenue\":\"S3-c1\",\"justification\":\"Accumulation tenue par un principe lisible (palette brun et or, cinq surfaces différentes : jacquard satiné, suédine, velours, fausse fourrure, métal doré), là où S3-c2 reste modérée.\"}\n",
+ "budgets": {
+  "A": {
+   "appels_outils": 14,
+   "tokens": 133344,
+   "duree_s": 112,
+   "vignettes": 6
+  },
+  "B": {
+   "appels_outils": 10,
+   "tokens": 167298,
+   "duree_s": 142,
+   "vignettes": 12
+  }
+ }
+}

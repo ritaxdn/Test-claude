@@ -1,0 +1,126 @@
+{
+ "A": [
+  {
+   "demande": "S1",
+   "name": "Camaïeu rouge · Bordeaux, rouge, framboise",
+   "items": {
+    "jacket": null,
+    "layer": "cardigan-cotele-rouge-col-asymetrique",
+    "top": "tshirt-ml-bordeaux",
+    "dress": null,
+    "bottom": "pantalon-fluide-framboise",
+    "shoes": "bottes-western-noires-python",
+    "bag": "sac-chloe-c-rouge",
+    "acc": [
+     "bracelets-joncs-dores"
+    ]
+   },
+   "refNote": "Camaïeu rouge en trois tons, du plus sombre au plus vif : t-shirt bordeaux ajusté, cardigan côtelé rouge à grand col, pantalon fluide framboise. Trois matières (jersey, côtes, fluide) font vivre le ton sur ton ; le sac croco rouge le referme. Les bottes noires, cachées sous le pantalon large, ancrent sans casser la couleur ; les joncs dorés réchauffent. Une seule idée : le rouge, sans le pantalon Zara."
+  },
+  {
+   "demande": "S2",
+   "name": "Organza d'hiver · Ivoire, taupe et chocolat",
+   "items": {
+    "jacket": "manteau-long-fausse-fourrure-taupe",
+    "layer": null,
+    "top": "tshirt-ml-chocolat",
+    "dress": null,
+    "bottom": "jupe-organza-ivoire",
+    "shoes": "bottines-western-python",
+    "bag": "sac-demi-lune-metal-nacre",
+    "acc": [
+     "boucles-oreilles-grappe-perles"
+    ]
+   },
+   "refNote": "La jupe d'organza passe l'hiver par le contraste des matières : fausse fourrure longue taupe dessus, t-shirt manches longues chocolat ajusté qui laisse tout le volume à la jupe. Ton sur ton ivoire-taupe-brun, trois matières (organza, jersey, fourrure) dans l'esprit fourrure + nuisette. Bottines python beige pour le froid, sac demi-lune nacre et grappes de perles comme seuls bijoux."
+  },
+  {
+   "demande": "S3",
+   "name": "Bureau sous la chaleur · Oxford et rayures tennis",
+   "items": {
+    "jacket": null,
+    "layer": null,
+    "top": "chemise-oxford-bleu-ciel",
+    "dress": null,
+    "bottom": "pantalon-large-rayures-tennis",
+    "shoes": "sandales-dorees-nine-west",
+    "bag": "cabas-tory-burch-t-monogram",
+    "acc": [
+     "montre-cartier-must-21",
+     "lunettes-ecaille-parfois"
+    ]
+   },
+   "refNote": "Tenue de travail couvrante et respirante : chemise en coton bleu ciel à manches longues (retroussables), pantalon large à rayures tennis marine à taille coulissée qui couvre jusqu'aux chevilles. Coupes amples qui laissent l'air circuler, camaïeu bleu clair-marine. Sandales croisées dorées plates pour la chaleur, cabas jacquard pour les dossiers, montre acier et lunettes écaille."
+  }
+ ],
+ "B": [
+  {
+   "demande": "S1",
+   "name": "Col rouge, jambes framboise",
+   "items": {
+    "jacket": null,
+    "layer": null,
+    "top": "cardigan-cotele-rouge-col-asymetrique",
+    "dress": null,
+    "bottom": "pantalon-fluide-framboise",
+    "shoes": "isabel-marant",
+    "bag": "sac-chloe-c-rouge",
+    "acc": [
+     "manchette-perles-corail"
+    ]
+   },
+   "refNote": "Intention : camaïeu rouge en sophistication, un seul point focal. Stratégie : opposition ajusté (cardigan côtelé) / ample (pantalon évasé), régime point focal unique sur le grand col asymétrique. Cohérence explicite par la couleur ; matières mates (côtes, jersey) et un seul point brillant (croco du sac). [Contrainte] pantalon rouge Zara exclu : respecté (absent). Le framboise est un rouge bleuté : il élargit le camaïeu vers le rose, à juger à l'œil. Inconnus : longueur du pantalon et tombé du jersey (le nom « fluide » est une indication de vendeur), donc visibilité des baskets non établie. Confiance moyenne.",
+   "maniere_de_porter": "Cardigan porté seul comme haut, boutonné en biais jusqu'à l'épaule, col rabattu bien ouvert ; ceinture drapée du pantalon visible sous l'ourlet du cardigan ; manchette corail sur le poignet côtelé."
+  },
+  {
+   "demande": "S2",
+   "name": "Organza sous laine, camaïeu ivoire",
+   "items": {
+    "jacket": "manteau-laine-bouclee-beige",
+    "layer": "debardeur-poilu-vanille",
+    "top": "body-dentelle-col-guess",
+    "dress": null,
+    "bottom": "jupe-organza-ivoire",
+    "shoes": "bottes-franges",
+    "bag": null,
+    "acc": []
+   },
+   "refNote": "Intention : fragilité protégée, l'organza léger porté en hiver dans un champ ivoire-beige. Stratégie : amplitude douce (manteau droit, jupe froncée) ; régime sans centre dominant, l'intérêt porté par quatre textures de même ton (bouclé, poils, dentelle, organza ; C10, préférence de Rita pour le camaïeu à plusieurs matières). Écart de poids voulu entre l'organza et les matières d'hiver (C2). Non établi : chaleur réelle (épaisseurs inconnues, pas de collants dans le dressing), opacité de la jupe (une couche intérieure semble visible sur la vignette, non vérifié), longueurs relatives jupe / bottes, donc franges probablement cachées. Chevauchement maximal avec une tenue existante : 2 pièces. Confiance moyenne à faible.",
+   "maniere_de_porter": "Body en dentelle dessous, son col chemise sorti au-dessus du débardeur poilu ; jupe portée à la taille par-dessus le body ; bottes à tige haute sous la jupe ; manteau ouvert pour laisser voir la superposition."
+  },
+  {
+   "demande": "S3",
+   "name": "Bleu de bureau, rayure tennis",
+   "items": {
+    "jacket": null,
+    "layer": null,
+    "top": "chemise-oxford-bleu-ciel",
+    "dress": null,
+    "bottom": "pantalon-large-rayures-tennis",
+    "shoes": "ballerines-zebre-massimo-dutti",
+    "bag": "cabas-tory-burch-t-monogram",
+    "acc": [
+     "montre-cartier-must-21"
+    ]
+   },
+   "refNote": "Intention : autorité calme et fraîcheur, tenue couvrante et ample. Stratégie : amplitude généralisée légère ; régime champ uniforme en camaïeu bleu, la rayure tennis donne une verticale. [Convention] En Arabie saoudite, une tenue de travail couvrant bras et jambes, ample et non transparente est attendue ; l'abaya n'est plus obligatoire pour les étrangères mais peut être demandée par l'employeur, et il n'y en a pas dans le dressing. Établi : manches longues visibles sur la vignette de la chemise ; coton indiqué par le nom de la pièce (inféré). Non établi : longueur du pantalon (couverture des chevilles), sa fibre et sa respirabilité, opacité de la chemise. Les ballerines à poils sont fermées et plates mais peu adaptées à la chaleur dehors (pertinentes surtout dans un bureau climatisé). Confiance moyenne.",
+   "maniere_de_porter": "Chemise boutonnée jusqu'au deuxième bouton, manches baissées et poignets fermés, portée sortie par-dessus la taille coulissée pour une ligne ample ; pantalon à pleine longueur sur les ballerines."
+  }
+ ],
+ "journal_A": "{\"demande\": \"S1\", \"evenement\": \"candidate\", \"id\": \"S1-c1\", \"items\": {\"layer\": \"cardigan-cotele-rouge-col-asymetrique\", \"top\": \"tshirt-ml-bordeaux\", \"bottom\": \"pantalon-fluide-framboise\", \"shoes\": \"isabel-marant\", \"bag\": \"sac-chloe-c-rouge\", \"acc\": [\"bracelets-joncs-dores\"]}}\n{\"demande\": \"S1\", \"evenement\": \"candidate\", \"id\": \"S1-c2\", \"items\": {\"jacket\": \"veste-fourrure-rouge\", \"top\": \"tshirt-ml-bordeaux\", \"bottom\": \"jupe-volant-asymetrique-fuchsia\", \"shoes\": \"bottes-western-noires-python\", \"bag\": \"sac-chloe-c-rouge\", \"acc\": [\"boucles-oreilles-feuilles-strass\"]}}\n{\"demande\": \"S1\", \"evenement\": \"candidate\", \"id\": \"S1-c3\", \"items\": {\"jacket\": \"blazer-cuir-fuchsia\", \"top\": \"haut-dos-nu-vichy-rouge\", \"bottom\": \"pantalon-fluide-framboise\", \"shoes\": \"mules-fuchsia\", \"bag\": \"sac-chloe-c-rouge\", \"acc\": []}}\n{\"demande\": \"S1\", \"evenement\": \"defaut\", \"candidate\": \"S1-c1\", \"defaut\": \"Les Chuck compensées bandana sont blanches et très imprimées : elles cassent le camaïeu et ajoutent une deuxième idée.\", \"suite\": \"corrige\"}\n{\"demande\": \"S1\", \"evenement\": \"remplacement\", \"candidate\": \"S1-c1\", \"avant\": \"isabel-marant\", \"apres\": \"bottes-western-noires-python\", \"raison\": \"Bottes noires sobres, en grande partie cachées sous le pantalon large, de saison avec le cardigan côtelé.\"}\n{\"demande\": \"S1\", \"evenement\": \"defaut\", \"candidate\": \"S1-c3\", \"defaut\": \"Le haut dos nu en vichy et les mules strass sont estivaux et ludiques ; avec le blazer faux cuir, deux idées se battent.\", \"suite\": \"abandonne\"}\n{\"demande\": \"S1\", \"evenement\": \"defaut\", \"candidate\": \"S1-c2\", \"defaut\": \"Fourrure rouge + jupe satin fuchsia à volant + bottes western : glam du soir et western mélangés, le t-shirt bordeaux y paraît trop simple.\", \"suite\": \"garde\"}\n{\"demande\": \"S1\", \"evenement\": \"choix\", \"retenue\": \"S1-c1\", \"justification\": \"Camaïeu rouge en trois tons (bordeaux, rouge vif, framboise) et trois matières (jersey, côtes, fluide), une seule idée, portable au quotidien.\"}\n{\"demande\": \"S2\", \"evenement\": \"candidate\", \"id\": \"S2-c1\", \"items\": {\"jacket\": \"manteau-long-fausse-fourrure-taupe\", \"top\": \"haut-drape-suedine-camel\", \"bottom\": \"jupe-organza-ivoire\", \"shoes\": \"bottines-western-python\", \"bag\": \"sac-demi-lune-metal-nacre\", \"acc\": [\"boucles-oreilles-grappe-perles\"]}}\n{\"demande\": \"S2\", \"evenement\": \"candidate\", \"id\": \"S2-c2\", \"items\": {\"jacket\": \"manteau-gris-ceinture\", \"top\": \"pull-ralph-lauren-bleu\", \"bottom\": \"jupe-organza-ivoire\", \"shoes\": \"bottes-western-noires-python\", \"bag\": \"sac-liu-jo-chevrons\", \"acc\": []}}\n{\"demande\": \"S2\", \"evenement\": \"candidate\", \"id\": \"S2-c3\", \"items\": {\"jacket\": \"veste-napoleon-zara\", \"top\": \"body-dentelle-col-guess\", \"bottom\": \"jupe-organza-ivoire\", \"shoes\": \"bottes-western-noires-python\", \"bag\": \"pochette-jimmy-choo-chandra\", \"acc\": []}}\n{\"demande\": \"S2\", \"evenement\": \"defaut\", \"candidate\": \"S2-c1\", \"defaut\": \"Le haut drapé en suédine est sans manches : bras nus en hiver dès que le manteau est retiré.\", \"suite\": \"corrige\"}\n{\"demande\": \"S2\", \"evenement\": \"remplacement\", \"candidate\": \"S2-c1\", \"avant\": \"haut-drape-suedine-camel\", \"apres\": \"tshirt-ml-chocolat\", \"raison\": \"Manches longues ajustées pour l'hiver, même famille brune, et la matière fine laisse l'organza volumineux dominer.\"}\n{\"demande\": \"S2\", \"evenement\": \"defaut\", \"candidate\": \"S2-c3\", \"defaut\": \"Organza + dentelle reprend l'idée de la tenue existante « Dalida · Organza et dentelle » (2 pièces communes) : presque une copie.\", \"suite\": \"abandonne\"}\n{\"demande\": \"S2\", \"evenement\": \"defaut\", \"candidate\": \"S2-c2\", \"defaut\": \"Pull bleu chiné et manteau gris : correct mais sans idée forte, l'organza y paraît égaré.\", \"suite\": \"garde\"}\n{\"demande\": \"S2\", \"evenement\": \"choix\", \"retenue\": \"S2-c1\", \"justification\": \"Ton sur ton ivoire-taupe-chocolat avec trois matières (organza, jersey, fausse fourrure) : l'organza d'été devient hivernal par le contraste avec la fourrure longue.\"}\n{\"demande\": \"S3\", \"evenement\": \"candidate\", \"id\": \"S3-c1\", \"items\": {\"top\": \"chemise-voile-brodee-chrysanthemes\", \"bottom\": \"pantalon-satin-large-camel\", \"shoes\": \"sandales-perlees\", \"bag\": \"cabas-tory-burch-t-monogram\", \"acc\": [\"lunettes-ecaille-parfois\", \"montre-cartier-must-21\"]}}\n{\"demande\": \"S3\", \"evenement\": \"candidate\", \"id\": \"S3-c2\", \"items\": {\"top\": \"blouse-col-v-rayures-creme\", \"bottom\": \"jupe-longue-froncee-rayee-taupe\", \"shoes\": \"sandales-dorees-nine-west\", \"bag\": \"panier-cuir-tresse\", \"acc\": []}}\n{\"demande\": \"S3\", \"evenement\": \"candidate\", \"id\": \"S3-c3\", \"items\": {\"top\": \"chemise-oxford-bleu-ciel\", \"bottom\": \"pantalon-large-rayures-tennis\", \"shoes\": \"sandales-perlees\", \"bag\": \"cabas-tory-burch-t-monogram\", \"acc\": []}}\n{\"demande\": \"S3\", \"evenement\": \"defaut\", \"candidate\": \"S3-c1\", \"defaut\": \"La chemise en voile est transparente, inadaptée à un cadre de travail en Arabie saoudite, et le duo reprend la tenue existante « Chemise brodée · Camaïeu écru ».\", \"suite\": \"abandonne\"}\n{\"demande\": \"S3\", \"evenement\": \"defaut\", \"candidate\": \"S3-c2\", \"defaut\": \"Duo blouse rayée + jupe rayée taupe déjà présent dans « Clara Luciani · Parisienne vintage », et le col V est moins couvrant.\", \"suite\": \"garde\"}\n{\"demande\": \"S3\", \"evenement\": \"defaut\", \"candidate\": \"S3-c3\", \"defaut\": \"Les tongs perlées sont trop plage pour un contexte professionnel.\", \"suite\": \"corrige\"}\n{\"demande\": \"S3\", \"evenement\": \"remplacement\", \"candidate\": \"S3-c3\", \"avant\": \"sandales-perlees\", \"apres\": \"sandales-dorees-nine-west\", \"raison\": \"Sandales croisées plates, ouvertes pour la chaleur mais plus habillées que des tongs.\"}\n{\"demande\": \"S3\", \"evenement\": \"choix\", \"retenue\": \"S3-c3\", \"justification\": \"Coton respirant, bras et jambes couverts, coupes amples : une tenue de bureau couvrante en camaïeu bleu, avec une seule idée (la chemise d'homme sur pantalon rayé).\"}\n",
+ "journal_B": "{\"demande\": \"S1\", \"evenement\": \"candidate\", \"id\": \"S1-c1\", \"items\": {\"layer\": \"cardigan-cotele-rouge-col-asymetrique\", \"top\": \"tshirt-ml-bordeaux\", \"bottom\": \"pantalon-fluide-framboise\", \"shoes\": \"isabel-marant\", \"bag\": \"sac-chloe-c-rouge\", \"acc\": [\"manchette-perles-corail\"]}}\n{\"demande\": \"S1\", \"evenement\": \"candidate\", \"id\": \"S1-c2\", \"items\": {\"jacket\": \"veste-fourrure-rouge\", \"top\": \"tshirt-ml-bordeaux\", \"bottom\": \"jupe-volant-asymetrique-fuchsia\", \"shoes\": \"bottes-western-noires-python\", \"bag\": \"sac-chloe-c-rouge\", \"acc\": []}}\n{\"demande\": \"S1\", \"evenement\": \"candidate\", \"id\": \"S1-c3\", \"items\": {\"jacket\": \"blazer-cuir-fuchsia\", \"top\": \"haut-dos-nu-vichy-rouge\", \"bottom\": \"pantalon-fluide-framboise\", \"shoes\": \"mules-fuchsia\", \"bag\": \"sac-chloe-c-rouge\", \"acc\": []}}\n{\"demande\": \"S2\", \"evenement\": \"candidate\", \"id\": \"S2-c1\", \"items\": {\"jacket\": \"manteau-laine-bouclee-beige\", \"layer\": \"debardeur-poilu-vanille\", \"top\": \"tshirt-ml-beige\", \"bottom\": \"jupe-organza-ivoire\", \"shoes\": \"bottes-franges\", \"bag\": null, \"acc\": [\"collier-perles-blanches\"]}}\n{\"demande\": \"S2\", \"evenement\": \"candidate\", \"id\": \"S2-c2\", \"items\": {\"jacket\": \"manteau-gris-ceinture\", \"layer\": \"pull-manches-courtes-mohair-gris\", \"top\": \"tshirt-ml-gris\", \"bottom\": \"jupe-organza-ivoire\", \"shoes\": \"bottes-western-noires-python\", \"bag\": null, \"acc\": []}}\n{\"demande\": \"S2\", \"evenement\": \"candidate\", \"id\": \"S2-c3\", \"items\": {\"jacket\": \"manteau-long-fausse-fourrure-taupe\", \"top\": \"blouse-organza-volants-creme\", \"bottom\": \"jupe-organza-ivoire\", \"shoes\": \"bottes-franges\", \"bag\": null, \"acc\": []}}\n{\"demande\": \"S3\", \"evenement\": \"candidate\", \"id\": \"S3-c1\", \"items\": {\"top\": \"chemise-oxford-bleu-ciel\", \"bottom\": \"pantalon-large-rayures-tennis\", \"shoes\": \"babouches-bleues\", \"bag\": \"cabas-tory-burch-t-monogram\", \"acc\": [\"montre-cartier-must-21\"]}}\n{\"demande\": \"S3\", \"evenement\": \"candidate\", \"id\": \"S3-c2\", \"items\": {\"top\": \"chemise-oversize-rayee-bleue\", \"bottom\": \"pantalon-pinces-sauge\", \"shoes\": \"sandales-perlees\", \"bag\": \"panier-cuir-tresse\", \"acc\": []}}\n{\"demande\": \"S3\", \"evenement\": \"candidate\", \"id\": \"S3-c3\", \"items\": {\"top\": \"chemise-blanche-rayee\", \"bottom\": \"jupe-longue-froncee-rayee-taupe\", \"shoes\": \"sandales-perlees\", \"bag\": \"cabas-tory-burch-t-monogram\", \"acc\": []}}\n{\"demande\": \"S1\", \"evenement\": \"defaut\", \"candidate\": \"S1-c1\", \"defaut\": \"Le cardigan ajusté se boutonne jusqu'à l'épaule : le t-shirt bordeaux dessous serait presque entièrement caché et ne travaille pas (test de retrait).\", \"suite\": \"corrige\"}\n{\"demande\": \"S1\", \"evenement\": \"remplacement\", \"candidate\": \"S1-c1\", \"avant\": \"tshirt-ml-bordeaux\", \"apres\": null, \"raison\": \"Pièce invisible sous le cardigan boutonné : le cardigan est porté seul comme haut.\"}\n{\"demande\": \"S1\", \"evenement\": \"defaut\", \"candidate\": \"S1-c1\", \"defaut\": \"Le pantalon très large et évasé couvrira probablement les baskets compensées (longueur réelle inconnue) ; le noir du bandana sort du camaïeu.\", \"suite\": \"garde\"}\n{\"demande\": \"S1\", \"evenement\": \"defaut\", \"candidate\": \"S1-c2\", \"defaut\": \"Fourrure rouge orangé et satin fuchsia bleuté : deux rouges saturés de températures opposées se disputent le regard, et les bottes noires coupent le camaïeu.\", \"suite\": \"garde\"}\n{\"demande\": \"S1\", \"evenement\": \"defaut\", \"candidate\": \"S1-c3\", \"defaut\": \"Le vichy d'été à motif rustique ajoute un motif et une saison qui ne se relient ni au faux cuir ni au jersey : trois idées sans principe commun.\", \"suite\": \"abandonne\"}\n{\"demande\": \"S1\", \"evenement\": \"choix\", \"retenue\": \"S1-c1\", \"justification\": \"Un seul point focal (le grand col asymétrique côtelé) sur un champ rouge-framboise de matières mates et fluides ; S1-c2 a deux points forts rouges qui se concurrencent.\"}\n{\"demande\": \"S2\", \"evenement\": \"defaut\", \"candidate\": \"S2-c1\", \"defaut\": \"3 pièces principales communes (manteau bouclé, t-shirt beige, bottes à franges) avec la tenue existante « Voyage · Jupe marron, camaïeu beige ».\", \"suite\": \"corrige\"}\n{\"demande\": \"S2\", \"evenement\": \"remplacement\", \"candidate\": \"S2-c1\", \"avant\": \"tshirt-ml-beige\", \"apres\": \"body-dentelle-col-guess\", \"raison\": \"Lève le chevauchement et ajoute une quatrième texture ivoire (col de dentelle) visible au-dessus du débardeur poilu.\"}\n{\"demande\": \"S2\", \"evenement\": \"defaut\", \"candidate\": \"S2-c1\", \"defaut\": \"Le collier de perles se perdrait sur les poils longs du débardeur (test de retrait).\", \"suite\": \"corrige\"}\n{\"demande\": \"S2\", \"evenement\": \"remplacement\", \"candidate\": \"S2-c1\", \"avant\": \"collier-perles-blanches\", \"apres\": null, \"raison\": \"Accessoire sans effet sur une surface déjà dense.\"}\n{\"demande\": \"S2\", \"evenement\": \"defaut\", \"candidate\": \"S2-c1\", \"defaut\": \"Jupe en organza d'été en hiver, sans collants dans le dressing : seules les bottes à tige haute couvrent les mollets ; les franges seront probablement cachées par la jupe (longueurs inconnues).\", \"suite\": \"garde\"}\n{\"demande\": \"S2\", \"evenement\": \"defaut\", \"candidate\": \"S2-c2\", \"defaut\": \"Pas de défaut bloquant ; le contraste de poids mohair épais / organza est voulu, mais la tenue reste une formule gris-ivoire déjà proche de « Pull gris · Jupe satin fuchsia ».\", \"suite\": \"garde\"}\n{\"demande\": \"S2\", \"evenement\": \"defaut\", \"candidate\": \"S2-c3\", \"defaut\": \"Blouse en organza transparente sans couche chaude : la tenue ne tient l'hiver qu'avec le manteau fermé, et reprend l'idée de la tenue existante « Flou ivoire et bottes ».\", \"suite\": \"abandonne\"}\n{\"demande\": \"S2\", \"evenement\": \"choix\", \"retenue\": \"S2-c1\", \"justification\": \"Champ ivoire-beige tenu par quatre textures (bouclé, poils, dentelle, organza) : la légèreté de l'organza est protégée par des matières d'hiver de la même couleur, au lieu d'un contraste gris plus attendu.\"}\n{\"demande\": \"S3\", \"evenement\": \"defaut\", \"candidate\": \"S3-c1\", \"defaut\": \"Babouches à pompons trop décontractées pour un cadre de travail.\", \"suite\": \"corrige\"}\n{\"demande\": \"S3\", \"evenement\": \"remplacement\", \"candidate\": \"S3-c1\", \"avant\": \"babouches-bleues\", \"apres\": \"ballerines-zebre-massimo-dutti\", \"raison\": \"Chaussure fermée et plate, plus juste au bureau ; les mocassins dorés, autre option fermée, sont signalés surutilisés par Rita.\"}\n{\"demande\": \"S3\", \"evenement\": \"defaut\", \"candidate\": \"S3-c1\", \"defaut\": \"Longueur du pantalon, opacité et fibre du pantalon inconnues : la couverture des chevilles et la respirabilité ne sont pas établies.\", \"suite\": \"garde\"}\n{\"demande\": \"S3\", \"evenement\": \"defaut\", \"candidate\": \"S3-c2\", \"defaut\": \"Reprend l'association chemise rayée + pantalon sauge d'une tenue existante, et tongs + panier sont trop vacances pour le travail.\", \"suite\": \"abandonne\"}\n{\"demande\": \"S3\", \"evenement\": \"defaut\", \"candidate\": \"S3-c3\", \"defaut\": \"Opacité de la chemise blanche inconnue (risque de transparence) et tongs perlées peu professionnelles.\", \"suite\": \"garde\"}\n{\"demande\": \"S3\", \"evenement\": \"choix\", \"retenue\": \"S3-c1\", \"justification\": \"Chemise en coton (selon le nom) à manches longues visibles et pantalon large : la tenue la plus couvrante et la plus ample, en camaïeu bleu sobre ; S3-c3 dépend d'une opacité inconnue.\"}\n",
+ "budgets": {
+  "A": {
+   "appels_outils": 16,
+   "tokens": 135354,
+   "duree_s": 125,
+   "vignettes": 12
+  },
+  "B": {
+   "appels_outils": 13,
+   "tokens": 159559,
+   "duree_s": 169,
+   "vignettes": 12
+  }
+ }
+}
