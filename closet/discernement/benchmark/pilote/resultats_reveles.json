@@ -1,0 +1,111 @@
+{
+ "A": [
+  {
+   "demande": "D1",
+   "name": "Argent et cuir noir, pieds à plat",
+   "items": {
+    "jacket": "blazer-faux-cuir-bershka",
+    "layer": null,
+    "top": "haut-metallise-col-perle",
+    "dress": null,
+    "bottom": "jean-large-brut-selected",
+    "shoes": "ballerines-zebre-massimo-dutti",
+    "bag": "sac-longchamp-argente",
+    "acc": [
+     "boucles-oreilles-chaines-perle",
+     "montre-cartier-must-21"
+    ]
+   },
+   "refNote": "Le glam du soir en version high-low : un seul point lumineux, le haut métallisé argent à col perlé, posé sur un jean large brut et un blazer oversize en faux cuir noir. Après une journée de marche, les babies Mary Jane plates en poils zébrés gardent le confort tout en restant dans la gamme noir et blanc. Sac Brioche argenté et créoles perle répondent au métal du haut, sans ajouter d'autre idée."
+  },
+  {
+   "demande": "D2",
+   "name": "Velours bronze et bleu chiné",
+   "items": {
+    "jacket": "trench-cuir-cognac",
+    "layer": null,
+    "top": "pull-ralph-lauren-bleu",
+    "dress": null,
+    "bottom": "pantalon-velours-bronze-riverso",
+    "shoes": "bottines-western-python",
+    "bag": "sac-seau-tapisserie",
+    "acc": [
+     "ceinture-cuir-tressee-liu-jo",
+     "boucles-oreilles-cabochon-camel"
+    ]
+   },
+   "refNote": "Couleurs opposées pour un dimanche détendu : le brun olive du velours face au bleu chiné d'un pull en laine tout simple. Le trench en cuir cognac et la ceinture tressée font le lien avec les poches tressées du pantalon, les bottines western python (beige, touches corail) adoucissent le tout. Le sac seau tapisserie bleu marine reprend le bleu du pull. Matières d'hiver de même poids : laine, velours, cuir."
+  },
+  {
+   "demande": "D3",
+   "name": "Sweat de sport, jupe de bal",
+   "items": {
+    "jacket": null,
+    "layer": null,
+    "top": "hoodie-gris-oversize",
+    "dress": null,
+    "bottom": "jupe-tulle-aquarelle",
+    "shoes": "baskets-on-cloud",
+    "bag": "sac-tory-burch-kira-olive",
+    "acc": [
+     "collier-perles-blanches"
+    ]
+   },
+   "refNote": "Une seule idée étrange : le hoodie gris chiné à manches ballon sur la jupe midi en tulle aquarelle rose et vert, le molleton épais contre la transparence vaporeuse. Baskets blanches pour rester portable, collier de grosses perles nacrées posé sur le sweat pour le décalage chic. Le sac Kira olive reprend le vert des traînées de la jupe."
+  }
+ ],
+ "B": [
+  {
+   "demande": "D1",
+   "name": "Lame d'argent sur colonne noire",
+   "items": {
+    "jacket": "manteau-gris-ceinture",
+    "layer": null,
+    "top": "haut-metallise-col-perle",
+    "dress": null,
+    "bottom": "pantalon-velours-baggy",
+    "shoes": "bottes-western-noires-python",
+    "bag": "sac-versace-jeans-couture",
+    "acc": [
+     "boucles-oreilles-chaines-perle"
+    ]
+   },
+   "maniere_de_porter": "Haut métallisé rentré dans le velours. Manteau ouvert pour montrer le haut, et ceinture nouée lâche dans le dos. L'ourlet très large du velours tombe sur les bottes.",
+   "refNote": "Intention : faire monter le soir par le haut, sur une base faite pour marcher. Point focal unique : l'argent champagne et son col perlé. Le velours noir, les bottes noires et le sac noir forment une colonne sombre. [Contrainte] Bottes plates confortables, sans talons. Les boucles d'oreilles reprennent le perlé du col. Confiance moyenne : on ne sait pas si l'ourlet cache les bottes, car la longueur est inconnue."
+  },
+  {
+   "demande": "D2",
+   "name": "Velours bronze, voile bleu canard",
+   "items": {
+    "jacket": "manteau-laine-bouclee-beige",
+    "layer": null,
+    "top": "blouse-smockee-bleu-canard",
+    "dress": null,
+    "bottom": "pantalon-velours-bronze-riverso",
+    "shoes": "sneakers-kurt-geiger",
+    "bag": "sac-tory-burch-kira-olive",
+    "acc": [
+     "boucles-oreilles-cabochon-camel"
+    ]
+   },
+   "maniere_de_porter": "Blouse rentrée ou laissée bouffer sur la taille smockée. Manteau bouclé porté ouvert.",
+   "refNote": "Intention : un dimanche décontracté et chaleureux, construit sur deux zones. En bas, une masse brune et texturée : velours délavé, suède et moumoute des sneakers. En haut, la lumière du voile lurex bleu canard. La relation tient par le contraste mat / brillant et par l'écho des textures : le bouclé du manteau répond à la moumoute, le sac olive au reflet olive du velours. Objection : les sneakers sont chargées. Elles restent parce qu'elles prolongent la palette du bas au lieu d'ajouter une idée."
+  },
+  {
+   "demande": "D3",
+   "name": "La chemise de bureau qui a poussé une fourrure",
+   "items": {
+    "jacket": null,
+    "layer": "debardeur-poilu-vanille",
+    "top": "chemise-oxford-bleu-ciel",
+    "dress": null,
+    "bottom": "pantalon-ballon-denim-brut",
+    "shoes": "ballerines-zebre-massimo-dutti",
+    "bag": null,
+    "acc": []
+   },
+   "maniere_de_porter": "Débardeur à poils longs enfilé par-dessus la chemise boutonnée jusqu'au col. Les pans et les poignets de la chemise dépassent sous le débardeur court. Le pantalon ballon est resserré à la cheville, pour laisser voir les babies.",
+   "refNote": "Intention : une étrangeté par inversion des couches. Une pièce de poils, faite pour le soir, se porte comme un pull d'écolier sur une chemise oxford sage. Le poil revient aux pieds avec les babies zébrées en poils, et le ballon reprend la rondeur du débardeur. Le reste est basique et portable, sans accessoire. Confiance faible : la longueur du débardeur par rapport à la chemise et la taille portée du ballon sont inconnues."
+  }
+ ]
+}

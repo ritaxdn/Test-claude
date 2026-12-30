@@ -45,3 +45,4 @@ Toute modification du protocole ou des méthodes après le pilote sera notée ic
 ## Registre des modifications
 
 - **30/12/2026, après la génération du pilote et avant tout jugement de Rita** : la grammaire passe de V0.2 à V0.3 (B7 révisé sur la cohérence, module C ajouté) et la constitution de V1.2 à V1.3 (art. 1). Ces changements viennent des corrections demandées par Rita (cohérence) et du plan (module C). Ils ne viennent **pas** des résultats du pilote, qui ne sont pas encore jugés. Le pilote a été produit avec la grammaire **V0.2** (sha256 `e9e292eb…`). Les 9 demandes restantes utiliseront la version en vigueur au moment de leur lancement, qui sera notée ici.
+- **30/12/2026, révélation** : tirage ouvert après l'évaluation de ChatGPT (`evaluation_chatgpt.md`, enregistrée séparément). Voir `REVELATION.md`. Aucune méthode modifiée.
