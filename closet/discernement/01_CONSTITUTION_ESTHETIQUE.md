@@ -1,8 +1,10 @@
 # 01 — Constitution esthétique
 
-Version : V1.1 · Date : 30 décembre 2026 · Statut : orientation validée, corrections V1.1 intégrées
+Version : V1.2 · Date : 30 décembre 2026 · Statut : V1.1 validée ; corrections V1.2 intégrées, à valider
 
 Changements V1 → V1.1 : ajout de l'article 0 (trois catégories de connaissances) et de l'article 10 (répétition), réécriture de l'article 9 (critique qui modifie la tenue, pas de bureaucratie), hypothèse de la logique « silhouette d'abord » (article 11).
+
+Changements V1.1 → V1.2 : article 12 (pas de nouveaux automatismes). Articles 1 et 2 et grille annexe : la hiérarchie n'exige plus un point focal unique, elle exige un parcours ou un principe lisible. Grille : notes relatives à l'intention.
 
 Ce document est un **cadre de jugement**, pas un style. Il dit *comment* évaluer une tenue, quel que soit l'univers esthétique dans lequel elle s'inscrit. Il est relu avant chaque création et chaque critique.
 
@@ -38,7 +40,7 @@ Quatre conditions, toutes nécessaires :
 
 1. **Intention.** On peut dire en une phrase ce que la tenue cherche à produire (une sensation, une attitude, une référence, une fonction). Si l'intention n'est formulable qu'après coup, c'est un signal d'alerte.
 2. **Cohérence des moyens.** Les proportions, les matières, les couleurs, les accessoires et les références vont dans le sens de l'intention, ou s'y opposent *volontairement* (Article 4).
-3. **Hiérarchie.** Le regard sait où se poser en premier, puis où aller ensuite. Même une tenue maximaliste organise son désordre.
+3. **Organisation du regard.** Le regard a un **parcours** ou un **principe** : un point focal, plusieurs points reliés, une tension, un champ uniforme ou une accumulation tenue par un principe (grammaire, module B). Ce qui échoue, c'est l'absence de relation entre les éléments forts, pas leur nombre.
 4. **Pertinence.** La tenue est juste pour son usage (marcher, dîner, voyager, travailler, célébrer), son lieu, son climat, et pour la personne qui la porte, son corps, ses habitudes et son identité.
 
 Une tenue peut remplir ces conditions dans n'importe quel registre : un jean et un t-shirt blanc parfaitement proportionnés autant qu'une silhouette de défilé.
@@ -49,7 +51,7 @@ Une tenue peut remplir ces conditions dans n'importe quel registre : un jean et 
 |---|---|---|
 | Intention | Implicite, générique (« chic », « casual ») | Précise et singulière |
 | Moyens | Associations sûres, déjà vues | Au moins un choix qu'on n'aurait pas anticipé et qui, après coup, paraît évident |
-| Hiérarchie | Pas d'erreur | Un point focal clair *et* une lecture secondaire qui récompense le second regard |
+| Organisation du regard | Pas d'erreur | Un régime de hiérarchie choisi (unique, multiple, en tension, distribué, sans centre, accumulé) et une lecture secondaire qui récompense le second regard |
 | Détail | Absent ou décoratif | Un détail qui porte du sens (une longueur, un revers, une matière inattendue) |
 | Substituabilité | On peut changer une pièce par une autre sans perte | Retirer ou changer une pièce casse quelque chose |
 
@@ -169,7 +171,16 @@ Ce n'est **pas** un principe établi. C'est une hypothèse :
 - elle devrait améliorer les tenues où la forme compte le plus (pièces à volume, superpositions, longueurs à équilibrer) ;
 - elle peut être inutile ou pire quand la demande part d'une pièce précise (« une tenue avec cette jupe »), quand le vestiaire offre peu d'alternatives, ou quand l'intention est surtout chromatique.
 
-Elle sera comparée à la logique actuelle sur le benchmark (`benchmark/`), à l'aveugle, avant toute mise en production.
+Elle sera comparée à la logique actuelle sur le benchmark prospectif (`benchmark/prospectif_v1.md`), à l'aveugle, avant toute mise en production.
+
+## Article 12 — Ne pas remplacer d'anciens automatismes par de nouveaux
+
+- **Un mécanisme n'est pas une règle.** La grammaire décrit des causes et des effets. Un mécanisme ne justifie le rejet d'une tenue que **relativement à l'intention déclarée**, et l'argument doit le dire.
+- **Toute convention a des contre-exemples réussis.** Avant d'écrire qu'un procédé « fonctionne » ou « échoue », je cherche le cas où c'est l'inverse (grammaire, §Contre-exemples). Si je n'en trouve pas, je reste prudent au lieu de généraliser.
+- **La connaissance doit élargir l'espace des possibles.** Chaque nouveau mécanisme doit ajouter au moins une **option de génération** (une stratégie de volume, un régime de hiérarchie, une manière de porter). Un mécanisme qui ne fait qu'éliminer est suspect.
+- **Le but n'est pas l'harmonie.** Le système vise des tenues intentionnelles, intéressantes, pertinentes et maîtrisées, y compris complexes, déséquilibrées ou non conventionnelles. Une tenue équilibrée, harmonieuse et sans intérêt n'est pas un succès.
+- **Une observation n'est pas une identité.** Une régularité dans ce que porte Rita reste une hypothèse tant qu'on n'a pas exclu l'habitude, le confort, le contexte, les pièces disponibles et la coïncidence. Elle n'oriente pas les propositions.
+- **Une estimation reste une estimation.** Une donnée physique inférée garde son statut à chaque usage (`07`).
 
 ---
 
@@ -180,12 +191,12 @@ Pour chaque tenue, avant de l'écrire :
 | Dimension | Question | Note 1 à 5 | Confiance |
 |---|---|---|---|
 | Intention | Formulable en une phrase, singulière ? | | |
-| Hiérarchie | Point focal clair, lecture secondaire ? | | |
+| Organisation du regard | Le régime de hiérarchie est-il choisi et lisible ? Les éléments forts sont-ils reliés ? | | |
 | Proportions | Rapport des volumes et des longueurs maîtrisé ? | | |
 | Matières | Poids, textures et tombés compatibles ou volontairement opposés ? | | |
 | Couleur | L'accord sert-il l'intention ? | | |
 | Pertinence | Juste pour l'usage, le lieu, le climat ? | | |
 | Singularité | Au moins un choix non anticipé et juste ? | | |
-| Économie | Chaque pièce travaille-t-elle ? | | |
+| Nécessité | Chaque pièce joue-t-elle un rôle, y compris dans une accumulation ? | | |
 
-Les notes servent à comparer des variantes entre elles, pas à produire un score absolu. Les critères sont pondérés selon l'intention : en minimalisme, l'économie compte double ; en maximalisme, la hiérarchie compte double.
+Les notes servent à comparer des variantes **entre elles**, pour une **même intention**, pas à produire un score absolu. La pondération dépend de l'intention. Une grille trop bien remplie ne prouve pas qu'une tenue est bonne (art. 9).

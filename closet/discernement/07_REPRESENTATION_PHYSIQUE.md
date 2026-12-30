@@ -1,6 +1,6 @@
 # 07 — Représentation physique du vêtement
 
-Version : V1 · Date : 30 décembre 2026 · Statut : à valider
+Version : V1.1 · Date : 30 décembre 2026 · Statut : validé par Rita ; fichier de données créé (`physique/`)
 
 But : savoir ce que je sais vraiment de chaque pièce avant de raisonner sur une silhouette, et enrichir ces données progressivement, sans inventaire manuel complet.
 
@@ -76,9 +76,9 @@ Ordre proposé, du moins coûteux au plus coûteux pour Rita :
 - Je ne fais **pas** de recommandation de proportion fine (par exemple « la veste doit s'arrêter 5 cm sous la taille ») sur une pièce dont la longueur est inconnue.
 - Je préfère proposer **deux options** quand un inconnu change le résultat : par exemple, chaussures plates si la jambe du pantalon tombe au sol, talon si elle est longue avec ourlet.
 
-## 7. Décisions à valider par Rita
+## 7. Décisions de Rita (30/12/2026)
 
-- Créer le fichier `physique/pieces_phys.json` (inférences de premier niveau, dans le dépôt, pas en base) ?
-- Répondre à des questions ciblées dans les réponses ?
-- Accepter éventuellement un questionnaire court sur les pièces structurantes ?
-- Ajouter plus tard un champ `phys` aux fiches de l'appli (ce serait une modification de l'appli, à décider après la phase de mesure) ?
+- Fichier `physique/pieces_phys.json` : **oui**, dans le dépôt, sans modifier l'appli. Créé (voir `physique/README.md`).
+- Questions ciblées : **oui**, ponctuelles et priorisées par impact (liste dans `physique/README.md`).
+- Questionnaire et champ `phys` dans l'appli : pas pour le moment.
+- Statuts retenus : **observé, déclaré, inféré, inconnu**. « Déclaré » remplace « observé » pour ce que dit Rita, et « observé » est réservé à ce qui est vu sur une photo portée ou vérifié.
