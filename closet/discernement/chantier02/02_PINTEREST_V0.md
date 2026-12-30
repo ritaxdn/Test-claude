@@ -25,7 +25,7 @@ Date : 30/12/2026. Source : 20 captures d'écran envoyées par Rita, soit enviro
 
 ## Ce que mon moteur ne comprend pas (écarts avec mes 347 tenues)
 
-1. **Le calme comme base.** Je mets en moyenne 5,7 pièces et plusieurs éléments forts. Ses épingles de jour en ont 3 ou 4, et **un seul** point fort (une matière, une couleur ou un imprimé). Le reste est neutre et bien coupé.
+1. **Le calme comme base.** Mes tenues empilent plus de pièces et souvent plusieurs éléments forts. Ses épingles de jour en ont 3 ou 4, et **un seul** point fort (une matière, une couleur ou un imprimé). Le reste est neutre et bien coupé.
 2. **La longueur et la proportion.** Le pantalon qui tombe jusqu'au sol, la jupe midi qui fait colonne. Je ne raisonne presque jamais en longueurs, parce que je ne connais pas celles de ses pièces.
 3. **La matière avant l'imprimé.** Le suède, le cuir et la maille font le luxe. J'utilise plutôt l'imprimé et la brillance pour créer l'intérêt.
 4. **L'écho volontaire d'une couleur d'accent** (le cobalt répété 3 fois). ChatGPT critiquait les « rappels trop explicites ». Sur ses épingles, cet écho est assumé.
@@ -34,14 +34,13 @@ Date : 30/12/2026. Source : 20 captures d'écran envoyées par Rita, soit enviro
 
 ## Comparaison avec ce qu'elle porte et ce qu'elle possède
 
-- **Ce qui concorde** :
+- **Ce qui concorde** (pièces vérifiées dans le dressing) :
   - jean large clair ;
-  - chemise oxford et chemise rayée bleue ;
-  - pantalon large en satin camel ;
-  - jupe et haut en suédine ;
-  - trench zèbre, jupe python droite ;
-  - pantalon à rayures tennis ;
-  - escarpins pointus, mocassins.
+  - pantalon large en satin camel à pinces ;
+  - trench en cuir cognac ceinturé ;
+  - trench zèbre, jupe droite python ;
+  - pantalon large à rayures tennis ;
+  - escarpins python, mocassins.
 
   Ses tenues portées (formule répétée, un éclat sur denim, lunettes signature) sont **plus proches** de ses épingles que mes tenues.
 - **Pièces des épingles absentes du dressing** :
