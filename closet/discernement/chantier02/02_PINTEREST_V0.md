@@ -84,3 +84,8 @@ Ces règles sont des **hypothèses de travail**, à confirmer par ses réponses 
 6. « Chic Street Style » : **costume tigre et t-shirt rock**.
 7. « Everyday Outfits » : **cardigan navajo, jean, ceinture concho**.
 8. « extraHOT » : **manteau léopard, résille à étoiles, ceinture western**.
+
+## Réponses de Rita (30/12)
+1 BP · 2 BP · 3 BP · 4 BP · 5 B · 6 B · 7 BP · 8 BP. Elles sont intégrées au profil `03_PROFIL_ESTHETIQUE_V0.md`.
+
+Correction : « un seul point fort par tenue » passe du statut de règle à celui de tendance. Les images 3 et 7, qu'elle porterait, combinent plusieurs éléments.
