@@ -1,0 +1,36 @@
+{
+ "version": "0.1 (30/12/2026, profil validé par Rita)",
+ "lecture": "Poids de -1 (à éviter) à +1 (à favoriser). Ce sont des préférences pondérées, pas des règles. Les 4 axes sont séparés : beau = elle le trouve beau ; porterait = elle dit qu'elle le porterait ; porte = elle le porte effectivement ; devenir = aspiration. conf : 3 confirmé, 2 signal explicite ou concordant, 1 hypothèse.",
+ "jour": [
+  {"trait": "jean large bleu clair ou pantalon long et large comme base", "porte": 1.0, "porterait": 0.8, "conf": 3},
+  {"trait": "éclat (strass/sequins) sur denim simple, sans sneakers", "porte": 0.8, "porterait": 0.8, "conf": 3},
+  {"trait": "variation d'une formule déjà portée (changer une pièce)", "porte": 0.9, "conf": 3},
+  {"trait": "lunettes ovales noires, or (joncs, cabochons camel)", "porte": 0.9, "conf": 3},
+  {"trait": "peu de couches, sac seulement s'il sert", "porte": 0.6, "conf": 3},
+  {"trait": "pièce féminine + chaussure décalée", "porte": 0.6, "conf": 2},
+  {"trait": "accent de couleur franche sur base neutre, répété 2-3 fois", "porterait": 0.8, "beau": 0.8, "conf": 2, "refs": ["R09", "R21"]},
+  {"trait": "colonne minimale (col roulé + jupe midi/longue + bottes)", "porterait": 0.8, "beau": 0.8, "conf": 2, "refs": ["R15", "R01"]},
+  {"trait": "preppy : col de chemise sous maille", "porterait": 0.7, "beau": 0.8, "conf": 2, "refs": ["R24", "R25", "R48"]},
+  {"trait": "folk / western doux", "porterait": 0.7, "beau": 0.8, "conf": 2, "refs": ["R49", "R53"]},
+  {"trait": "chaussure décontractée (tongs) avec pantalon habillé", "porterait": 0.6, "conf": 2, "refs": ["R21", "R60"]},
+  {"trait": "matière (suède, cuir, maille, satin) comme point fort plutôt que l'imprimé", "beau": 0.7, "conf": 1},
+  {"trait": "un seul point fort", "beau": 0.4, "conf": 1, "note": "tendance seulement ; les images 3 et 7 (BP) en combinent plusieurs"},
+  {"trait": "façon de porter visible (chemise ouverte, manches, rentré, ourlet)", "beau": 0.6, "conf": 1}
+ ],
+ "soiree": [
+  {"trait": "glamour rock : léopard, résille, ceinture western", "porterait": 0.8, "beau": 0.9, "conf": 2, "refs": ["R65"]},
+  {"trait": "sequins, fourrure, peau, références 70-90", "beau": 0.7, "conf": 1, "refs": ["R64", "R66", "R67", "R68", "R69"]}
+ ],
+ "aspiration": [
+  {"trait": "maximalisme de jour : plusieurs pièces fortes ensemble", "beau": 0.8, "porterait": -0.3, "devenir": 0.4, "conf": 2, "refs": ["R35"]},
+  {"trait": "imprimé animal de la tête aux pieds", "beau": 0.8, "porterait": -0.3, "devenir": 0.4, "conf": 2, "refs": ["R36"]},
+  {"trait": "tenues dictées denses (registre contenu ?)", "devenir": 0.3, "conf": 1}
+ ],
+ "eviter_par_defaut": [
+  {"trait": "veste + sac systématiques", "poids": -0.7, "conf": 3},
+  {"trait": "jean brut foncé comme base par défaut", "poids": -0.4, "conf": 2},
+  {"trait": "réflexes : bottes western noires, manteau gris, velours bronze", "poids": -0.5, "conf": 2},
+  {"trait": "mocassins Tod's (signalés surutilisés, mais portés : contradiction ouverte)", "poids": -0.3, "conf": 1}
+ ],
+ "contraintes_dures": "voir STYLE-RULES.md et verif_contraintes.py (legging, doublons, talons/marche/voyage, kimonos jour, denims de lavages différents)"
+}

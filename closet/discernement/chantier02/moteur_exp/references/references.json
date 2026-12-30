@@ -1,0 +1,1873 @@
+[
+ {
+  "cap": "P1",
+  "box": [
+   10,
+   240,
+   455,
+   1005
+  ],
+  "desc": "Col roulé noir, jupe midi cuir noir, mules pointues kitten, pochette noire, lunettes fines",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "monochrome noir",
+   "matière (cuir) comme point fort",
+   "colonne midi",
+   "chaussure fine pointue"
+  ],
+  "palette": [
+   "noir",
+   "blanc"
+  ],
+  "pieces": [
+   "col roulé",
+   "jupe midi cuir",
+   "mules pointues"
+  ],
+  "reponse_rita": null,
+  "tableau": "Tenue",
+  "id": "R01"
+ },
+ {
+  "cap": "P1",
+  "box": [
+   465,
+   240,
+   912,
+   1005
+  ],
+  "desc": "Trench suède chocolat, chemise satin aqua, jean bleu droit, escarpins aqua/chocolat, sac zèbre",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "base neutre + un accent saturé répété (aqua chemise+escarpins)",
+   "matière (suède, satin)",
+   "imprimé animal en neutre"
+  ],
+  "palette": [
+   "chocolat",
+   "aqua",
+   "jean bleu"
+  ],
+  "pieces": [
+   "trench suède",
+   "chemise satin",
+   "jean droit",
+   "escarpins"
+  ],
+  "reponse_rita": null,
+  "tableau": "Tenue",
+  "id": "R02"
+ },
+ {
+  "cap": "P1",
+  "box": [
+   10,
+   1068,
+   455,
+   1860
+  ],
+  "desc": "Chemise bleu ciel ouverte, top bleu, jupe longue blanche, grosse ceinture cognac, bottes hautes suède taupe",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "ceinture marque la taille sur colonne longue",
+   "bleu ciel + blanc + cognac",
+   "bottes sous jupe longue"
+  ],
+  "palette": [
+   "bleu ciel",
+   "blanc",
+   "cognac"
+  ],
+  "pieces": [
+   "chemise",
+   "jupe longue",
+   "ceinture",
+   "bottes hautes"
+  ],
+  "reponse_rita": null,
+  "tableau": "Tenue",
+  "id": "R03"
+ },
+ {
+  "cap": "P1",
+  "box": [
+   465,
+   1095,
+   912,
+   1660
+  ],
+  "desc": "Moodboard Kalahari : veste cuir caramel, top rouille décolleté, jupe frangée, sandales, sac écaille",
+  "registre": "soiree-ete",
+  "mecanismes": [
+   "camaïeu terre (caramel, rouille)",
+   "franges",
+   "décolleté profond"
+  ],
+  "palette": [
+   "caramel",
+   "rouille"
+  ],
+  "pieces": [
+   "veste cuir",
+   "jupe frangée"
+  ],
+  "reponse_rita": null,
+  "tableau": "Tenue",
+  "id": "R04"
+ },
+ {
+  "cap": "P2",
+  "box": [
+   10,
+   385,
+   455,
+   940
+  ],
+  "desc": "Pull cobalt sur t-shirt blanc, jupe crayon croco cognac, mules kitten chocolat, sac suède brun",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "un accent saturé (cobalt) sur base cognac/brun",
+   "matière (croco, suède)",
+   "col de t-shirt qui dépasse"
+  ],
+  "palette": [
+   "cobalt",
+   "cognac",
+   "blanc"
+  ],
+  "pieces": [
+   "pull",
+   "jupe crayon croco",
+   "mules"
+  ],
+  "reponse_rita": null,
+  "tableau": "Tenue",
+  "id": "R05"
+ },
+ {
+  "cap": "P2",
+  "box": [
+   465,
+   240,
+   912,
+   790
+  ],
+  "desc": "Caraco satin camel, pantalon suède beige évasé, mocassins fourrés bleu, sac suède vert, lunettes",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "ton sur ton camel/beige",
+   "matière (satin, suède)",
+   "accent bleu aux pieds"
+  ],
+  "palette": [
+   "camel",
+   "beige",
+   "bleu",
+   "vert"
+  ],
+  "pieces": [
+   "caraco satin",
+   "pantalon suède",
+   "mocassins"
+  ],
+  "reponse_rita": null,
+  "tableau": "Tenue",
+  "id": "R06"
+ },
+ {
+  "cap": "P2",
+  "box": [
+   465,
+   855,
+   912,
+   1525
+  ],
+  "desc": "Débardeur crochet orange col polo, jean baril brut, sandales orange/violet, sac tweed coloré",
+  "registre": "jour-ete",
+  "mecanismes": [
+   "accent saturé (orange) repris chaussures+sac",
+   "jean baril brut",
+   "preppy été"
+  ],
+  "palette": [
+   "orange",
+   "jean brut"
+  ],
+  "pieces": [
+   "débardeur maille",
+   "jean baril",
+   "sandales à talon"
+  ],
+  "reponse_rita": null,
+  "tableau": "Tenue",
+  "id": "R07"
+ },
+ {
+  "cap": "P2",
+  "box": [
+   10,
+   1030,
+   455,
+   1825
+  ],
+  "desc": "Cardigan doré frangé ceinturé, pantalon satin bordeaux ample, sac matelassé doré, sneakers GG",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "pièce riche + pantalon fluide + sneakers (décalage)",
+   "or + bordeaux"
+  ],
+  "palette": [
+   "or",
+   "bordeaux",
+   "noir"
+  ],
+  "pieces": [
+   "cardigan doré",
+   "pantalon satin",
+   "sneakers"
+  ],
+  "reponse_rita": null,
+  "tableau": "Tenue",
+  "id": "R08"
+ },
+ {
+  "cap": "P3",
+  "box": [
+   465,
+   292,
+   912,
+   1085
+  ],
+  "desc": "Cape blanche drapée, jean bleu droit, escarpins cobalt, pochette cobalt, boucles cobalt",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "base neutre + accent cobalt répété 3 fois",
+   "volume en haut, jambe droite"
+  ],
+  "palette": [
+   "blanc",
+   "jean",
+   "cobalt"
+  ],
+  "pieces": [
+   "cape",
+   "jean droit",
+   "escarpins"
+  ],
+  "reponse_rita": "BP",
+  "tableau": "Tenue",
+  "id": "R09"
+ },
+ {
+  "cap": "P3",
+  "box": [
+   10,
+   570,
+   455,
+   1165
+  ],
+  "desc": "Robe sequins argent, veste fourrure noire, gants dentelle, coiffe perlée, mules plumes",
+  "registre": "soiree",
+  "mecanismes": [
+   "sequins + fourrure",
+   "accessoires théâtraux"
+  ],
+  "palette": [
+   "argent",
+   "noir",
+   "rouge"
+  ],
+  "pieces": [
+   "robe sequins",
+   "fourrure"
+  ],
+  "reponse_rita": null,
+  "tableau": "Tenue",
+  "id": "R10"
+ },
+ {
+  "cap": "P3",
+  "box": [
+   10,
+   1252,
+   455,
+   1810
+  ],
+  "desc": "Blazer gris oversize, t-shirt blanc, jean écru baril, bottines noires, cabas noir",
+  "registre": "jour",
+  "mecanismes": [
+   "neutres gris/écru/noir",
+   "oversize sur baril"
+  ],
+  "palette": [
+   "gris",
+   "écru",
+   "noir"
+  ],
+  "pieces": [
+   "blazer",
+   "jean écru",
+   "bottines"
+  ],
+  "reponse_rita": null,
+  "tableau": "Tenue",
+  "id": "R11"
+ },
+ {
+  "cap": "P3",
+  "box": [
+   465,
+   1148,
+   912,
+   1740
+  ],
+  "desc": "Manteau fausse fourrure brun, t-shirt gris, pantalon velours moutarde, sac jaune, mocassins + chaussettes",
+  "registre": "jour",
+  "mecanismes": [
+   "couleur forte (moutarde/jaune) répétée",
+   "fourrure en jour",
+   "mocassins chaussettes"
+  ],
+  "palette": [
+   "brun",
+   "gris",
+   "moutarde"
+  ],
+  "pieces": [
+   "manteau fourrure",
+   "pantalon velours",
+   "mocassins"
+  ],
+  "reponse_rita": null,
+  "tableau": "Tenue",
+  "id": "R12"
+ },
+ {
+  "cap": "P4",
+  "box": [
+   10,
+   447,
+   455,
+   983
+  ],
+  "desc": "Pull noir ajusté, jupe zèbre, mules noires pointues, sac suède vert olive, boucles",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "imprimé animal en neutre",
+   "sac couleur comme accent"
+  ],
+  "palette": [
+   "noir",
+   "zèbre",
+   "olive"
+  ],
+  "pieces": [
+   "pull noir",
+   "jupe zèbre",
+   "mules"
+  ],
+  "reponse_rita": null,
+  "tableau": "Tenue",
+  "id": "R13"
+ },
+ {
+  "cap": "P4",
+  "box": [
+   465,
+   352,
+   912,
+   910
+  ],
+  "desc": "Blouse noire manches à pompons, pantalon suède beige évasé, compensées zèbre, sac noir, boucles or",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "matière (suède)",
+   "imprimé animal aux pieds",
+   "manches volumineuses"
+  ],
+  "palette": [
+   "noir",
+   "beige",
+   "or"
+  ],
+  "pieces": [
+   "blouse",
+   "pantalon suède",
+   "compensées zèbre"
+  ],
+  "reponse_rita": null,
+  "tableau": "Tenue",
+  "id": "R14"
+ },
+ {
+  "cap": "P4",
+  "box": [
+   465,
+   998,
+   912,
+   1630
+  ],
+  "desc": "Personal Uniform : col roulé noir, jupe longue cuir noir fendue, bottes hautes pointues, sac taupe",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "uniforme monochrome",
+   "colonne longue",
+   "bottes sous jupe"
+  ],
+  "palette": [
+   "noir",
+   "taupe"
+  ],
+  "pieces": [
+   "col roulé",
+   "jupe longue cuir",
+   "bottes hautes"
+  ],
+  "reponse_rita": "BP",
+  "tableau": "Tenue",
+  "id": "R15"
+ },
+ {
+  "cap": "P5",
+  "box": [
+   10,
+   240,
+   455,
+   985
+  ],
+  "desc": "Veste cuir bleu pétrole, t-shirt blanc, pantalon molleton gris à pinces, chaussures pointues blanches",
+  "registre": "jour",
+  "mecanismes": [
+   "sportswear habillé (molleton coupé tailleur)",
+   "cuir couleur"
+  ],
+  "palette": [
+   "bleu pétrole",
+   "gris",
+   "blanc"
+  ],
+  "pieces": [
+   "veste cuir",
+   "pantalon molleton"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R16"
+ },
+ {
+  "cap": "P5",
+  "box": [
+   465,
+   420,
+   912,
+   1145
+  ],
+  "desc": "Trench kaki ouvert, débardeur côtelé blanc col V, chino beige large, mules bordeaux, sac brun",
+  "registre": "jour",
+  "mecanismes": [
+   "neutres + accent bordeaux aux pieds",
+   "débardeur simple"
+  ],
+  "palette": [
+   "kaki",
+   "blanc",
+   "beige",
+   "bordeaux"
+  ],
+  "pieces": [
+   "trench",
+   "débardeur",
+   "chino large"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R17"
+ },
+ {
+  "cap": "P5",
+  "box": [
+   10,
+   1048,
+   455,
+   1645
+  ],
+  "desc": "Chemise blanche cintrée, jean blanc droit",
+  "registre": "jour",
+  "mecanismes": [
+   "total blanc"
+  ],
+  "palette": [
+   "blanc"
+  ],
+  "pieces": [
+   "chemise",
+   "jean blanc"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R18"
+ },
+ {
+  "cap": "P5",
+  "box": [
+   465,
+   1210,
+   912,
+   1955
+  ],
+  "desc": "Chemise bleu ciel ouverte, jean brut large, ceinture noire",
+  "registre": "jour",
+  "mecanismes": [
+   "chemise très ouverte",
+   "jean brut large"
+  ],
+  "palette": [
+   "bleu ciel",
+   "indigo"
+  ],
+  "pieces": [
+   "chemise",
+   "jean brut"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R19"
+ },
+ {
+  "cap": "P6",
+  "box": [
+   10,
+   300,
+   455,
+   1093
+  ],
+  "desc": "Veste cuir rose poudré col montant, pantalon chino beige très large, mocassins suède, sac structuré brun",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "pantalon très large qui casse sur la chaussure",
+   "couleur douce en haut"
+  ],
+  "palette": [
+   "rose",
+   "beige",
+   "brun"
+  ],
+  "pieces": [
+   "veste cuir",
+   "pantalon large",
+   "mocassins"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R20"
+ },
+ {
+  "cap": "P6",
+  "box": [
+   465,
+   383,
+   912,
+   975
+  ],
+  "desc": "Veste noire courte, t-shirt blanc, pantalon rouge large, tongs, sac brun",
+  "registre": "jour",
+  "mecanismes": [
+   "un accent saturé (rouge) sur noir/blanc",
+   "tongs avec pantalon"
+  ],
+  "palette": [
+   "rouge",
+   "noir",
+   "blanc"
+  ],
+  "pieces": [
+   "veste courte",
+   "pantalon rouge large",
+   "tongs"
+  ],
+  "reponse_rita": "BP",
+  "tableau": "outfit",
+  "id": "R21"
+ },
+ {
+  "cap": "P6",
+  "box": [
+   10,
+   1180,
+   455,
+   1960
+  ],
+  "desc": "Pull noir col V sur t-shirt blanc, jean droit délavé, bottines, sac noir",
+  "registre": "jour",
+  "mecanismes": [
+   "col de t-shirt qui dépasse",
+   "basique parfait"
+  ],
+  "palette": [
+   "noir",
+   "jean",
+   "blanc"
+  ],
+  "pieces": [
+   "pull col V",
+   "jean droit"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R22"
+ },
+ {
+  "cap": "P6",
+  "box": [
+   465,
+   1040,
+   912,
+   1685
+  ],
+  "desc": "Pull maille taupe manches courtes, pantalon satin noir large, cabas brun, lunettes",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "maille + satin (mat/brillant)",
+   "pantalon fluide"
+  ],
+  "palette": [
+   "taupe",
+   "noir"
+  ],
+  "pieces": [
+   "pull court",
+   "pantalon satin"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R23"
+ },
+ {
+  "cap": "P7",
+  "box": [
+   10,
+   395,
+   455,
+   1037
+  ],
+  "desc": "Veste suède brune, pull col V beige, chemise blanche, mini-jupe plissée carreaux, sac Dior",
+  "registre": "jour",
+  "mecanismes": [
+   "preppy : col de chemise sous maille",
+   "superposition de neutres chauds"
+  ],
+  "palette": [
+   "brun",
+   "beige",
+   "blanc"
+  ],
+  "pieces": [
+   "veste suède",
+   "pull col V",
+   "chemise",
+   "mini plissée"
+  ],
+  "reponse_rita": "BP",
+  "tableau": "outfit",
+  "id": "R24"
+ },
+ {
+  "cap": "P7",
+  "box": [
+   465,
+   240,
+   912,
+   843
+  ],
+  "desc": "Cardigan torsadé jaune pâle, chemise rayée bleue (col+poignets visibles), pantalon blanc, ceinture",
+  "registre": "jour",
+  "mecanismes": [
+   "preppy : rayure qui dépasse au col et aux poignets",
+   "pastel + blanc"
+  ],
+  "palette": [
+   "jaune",
+   "bleu",
+   "blanc"
+  ],
+  "pieces": [
+   "cardigan",
+   "chemise rayée",
+   "pantalon blanc"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R25"
+ },
+ {
+  "cap": "P7",
+  "box": [
+   10,
+   1100,
+   455,
+   1890
+  ],
+  "desc": "Veste matelassée rouge brodée, chemise rayée bleue, jean large retroussé, baskets rouges, sac monogramme",
+  "registre": "jour",
+  "mecanismes": [
+   "rouge + rayure bleue",
+   "ourlet retroussé"
+  ],
+  "palette": [
+   "rouge",
+   "bleu",
+   "indigo"
+  ],
+  "pieces": [
+   "veste matelassée",
+   "chemise rayée",
+   "jean large"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R26"
+ },
+ {
+  "cap": "P7",
+  "box": [
+   465,
+   905,
+   912,
+   1500
+  ],
+  "desc": "Veste courte beige, t-shirt blanc, foulard soie bleu noué sur la veste, jean, ceinture western",
+  "registre": "jour",
+  "mecanismes": [
+   "foulard comme accent de couleur",
+   "ceinture western"
+  ],
+  "palette": [
+   "beige",
+   "blanc",
+   "bleu"
+  ],
+  "pieces": [
+   "veste",
+   "t-shirt",
+   "foulard",
+   "jean"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R27"
+ },
+ {
+  "cap": "P8",
+  "box": [
+   465,
+   327,
+   912,
+   1120
+  ],
+  "desc": "Trench beige col cuir, chemise vichy rouge, jean, gants cuir brun",
+  "registre": "jour",
+  "mecanismes": [
+   "chemise à carreaux sous trench",
+   "gants"
+  ],
+  "palette": [
+   "beige",
+   "rouge",
+   "jean"
+  ],
+  "pieces": [
+   "trench",
+   "chemise vichy",
+   "jean"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R28"
+ },
+ {
+  "cap": "P8",
+  "box": [
+   10,
+   718,
+   455,
+   1470
+  ],
+  "desc": "Blouson + pantalon toile moutarde (ton sur ton), boots Timberland, sac camouflage",
+  "registre": "jour",
+  "mecanismes": [
+   "total look utilitaire ton sur ton"
+  ],
+  "palette": [
+   "moutarde"
+  ],
+  "pieces": [
+   "blouson",
+   "pantalon toile",
+   "boots"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R29"
+ },
+ {
+  "cap": "P8",
+  "box": [
+   465,
+   1185,
+   912,
+   1780
+  ],
+  "desc": "Manteau suède cognac, col roulé noir, pantalon cuir cognac",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "camaïeu cognac suède/cuir",
+   "noir en contrepoint"
+  ],
+  "palette": [
+   "cognac",
+   "noir"
+  ],
+  "pieces": [
+   "manteau suède",
+   "pantalon cuir"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R30"
+ },
+ {
+  "cap": "P9",
+  "box": [
+   10,
+   423,
+   455,
+   1085
+  ],
+  "desc": "Chemise bleu ciel ouverte, pantalon tailleur chocolat très large, sac",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "bleu ciel + chocolat",
+   "pantalon long qui casse"
+  ],
+  "palette": [
+   "bleu ciel",
+   "chocolat"
+  ],
+  "pieces": [
+   "chemise",
+   "pantalon tailleur"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R31"
+ },
+ {
+  "cap": "P9",
+  "box": [
+   465,
+   330,
+   912,
+   925
+  ],
+  "desc": "Chemise noire très ouverte, jupe croco vernie noire",
+  "registre": "soiree",
+  "mecanismes": [
+   "décolleté profond",
+   "matière (croco verni)"
+  ],
+  "palette": [
+   "noir"
+  ],
+  "pieces": [
+   "chemise",
+   "jupe croco"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R32"
+ },
+ {
+  "cap": "P9",
+  "box": [
+   10,
+   1173,
+   455,
+   1730
+  ],
+  "desc": "Polo rayé brun/vert, jupe midi kaki fendue, escarpins blancs pointus, sac brun",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "polo sport + jupe midi + escarpins (mélange sport/habillé)"
+  ],
+  "palette": [
+   "brun",
+   "kaki",
+   "blanc"
+  ],
+  "pieces": [
+   "polo rayé",
+   "jupe midi fendue",
+   "escarpins"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R33"
+ },
+ {
+  "cap": "P9",
+  "box": [
+   465,
+   990,
+   912,
+   1700
+  ],
+  "desc": "Chemise blanche ample manches retroussées, jupe crayon vernie noire midi, escarpins pointus",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "chemise ample + jupe ajustée (volume/ligne)",
+   "manches retroussées"
+  ],
+  "palette": [
+   "blanc",
+   "noir"
+  ],
+  "pieces": [
+   "chemise",
+   "jupe crayon vernie",
+   "escarpins"
+  ],
+  "reponse_rita": null,
+  "tableau": "outfit",
+  "id": "R34"
+ },
+ {
+  "cap": "P10",
+  "box": [
+   10,
+   245,
+   455,
+   840
+  ],
+  "desc": "Fourrure jaune, pull crème, pantalon argent métallisé, gants sequins, sac argent",
+  "registre": "jour-max",
+  "mecanismes": [
+   "plusieurs pièces fortes à la fois",
+   "brillance de jour"
+  ],
+  "palette": [
+   "jaune",
+   "argent",
+   "crème"
+  ],
+  "pieces": [
+   "fourrure",
+   "pantalon métallisé",
+   "gants sequins"
+  ],
+  "reponse_rita": "B",
+  "tableau": "Chic Street Style",
+  "id": "R35"
+ },
+ {
+  "cap": "P10",
+  "box": [
+   465,
+   245,
+   912,
+   1053
+  ],
+  "desc": "Costume tigre (veste + pantalon), t-shirt rock, lunettes papillon",
+  "registre": "jour-max",
+  "mecanismes": [
+   "imprimé de la tête aux pieds",
+   "t-shirt rock qui casse le costume"
+  ],
+  "palette": [
+   "tigre",
+   "blanc"
+  ],
+  "pieces": [
+   "costume imprimé",
+   "t-shirt graphique"
+  ],
+  "reponse_rita": "B",
+  "tableau": "Chic Street Style",
+  "id": "R36"
+ },
+ {
+  "cap": "P10",
+  "box": [
+   10,
+   903,
+   455,
+   1495
+  ],
+  "desc": "Chemise rayée oversize, pantalon velours jaune pâle, mules zèbre/argent, sac baril beige",
+  "registre": "jour",
+  "mecanismes": [
+   "ton sur ton pâle",
+   "imprimé animal aux pieds"
+  ],
+  "palette": [
+   "jaune pâle",
+   "beige",
+   "zèbre"
+  ],
+  "pieces": [
+   "chemise rayée",
+   "pantalon velours",
+   "mules zèbre"
+  ],
+  "reponse_rita": null,
+  "tableau": "Chic Street Style",
+  "id": "R37"
+ },
+ {
+  "cap": "P10",
+  "box": [
+   465,
+   1118,
+   912,
+   1600
+  ],
+  "desc": "Ensemble molleton gris (hoodie + jogging), valise rouge, cabas noir",
+  "registre": "voyage",
+  "mecanismes": [
+   "confort de voyage soigné",
+   "une touche de couleur (valise)"
+  ],
+  "palette": [
+   "gris",
+   "rouge",
+   "noir"
+  ],
+  "pieces": [
+   "hoodie",
+   "jogging"
+  ],
+  "reponse_rita": null,
+  "tableau": "Chic Street Style",
+  "id": "R38"
+ },
+ {
+  "cap": "P10",
+  "box": [
+   465,
+   1665,
+   912,
+   2000
+  ],
+  "desc": "Veste python sur t-shirt blanc, jean clair, lunettes noires",
+  "registre": "jour",
+  "mecanismes": [
+   "imprimé animal en neutre sur jean clair"
+  ],
+  "palette": [
+   "python",
+   "blanc",
+   "jean clair"
+  ],
+  "pieces": [
+   "veste python",
+   "jean clair"
+  ],
+  "reponse_rita": null,
+  "tableau": "Chic Street Style",
+  "id": "R39"
+ },
+ {
+  "cap": "P11",
+  "box": [
+   10,
+   563,
+   455,
+   1095
+  ],
+  "desc": "Cardigan mohair violet, t-shirt blanc, bermuda croco verni noir, tongs",
+  "registre": "jour",
+  "mecanismes": [
+   "couleur forte en maille",
+   "bermuda verni + tongs (décalage)"
+  ],
+  "palette": [
+   "violet",
+   "noir",
+   "blanc"
+  ],
+  "pieces": [
+   "cardigan",
+   "bermuda verni",
+   "tongs"
+  ],
+  "reponse_rita": null,
+  "tableau": "Chic Street Style",
+  "id": "R40"
+ },
+ {
+  "cap": "P11",
+  "box": [
+   465,
+   425,
+   912,
+   1158
+  ],
+  "desc": "Veste tweed frangée multicolore courte (crop), jean bleu très large, escarpins turquoise",
+  "registre": "jour",
+  "mecanismes": [
+   "une pièce très riche + jean simple",
+   "ventre visible"
+  ],
+  "palette": [
+   "multicolore",
+   "jean",
+   "turquoise"
+  ],
+  "pieces": [
+   "veste tweed crop",
+   "jean large",
+   "escarpins"
+  ],
+  "reponse_rita": null,
+  "tableau": "Chic Street Style",
+  "id": "R41"
+ },
+ {
+  "cap": "P11",
+  "box": [
+   10,
+   1185,
+   455,
+   1780
+  ],
+  "desc": "Pull pêche oversize, pantalon camel large, casquette, lunettes",
+  "registre": "voyage",
+  "mecanismes": [
+   "pastel + camel",
+   "casquette"
+  ],
+  "palette": [
+   "pêche",
+   "camel"
+  ],
+  "pieces": [
+   "pull oversize",
+   "pantalon large",
+   "casquette"
+  ],
+  "reponse_rita": null,
+  "tableau": "Chic Street Style",
+  "id": "R42"
+ },
+ {
+  "cap": "P11",
+  "box": [
+   465,
+   1220,
+   912,
+   1815
+  ],
+  "desc": "Veste poilue rayée orange/noir, chemise rayée blanche ouverte, débardeur",
+  "registre": "jour",
+  "mecanismes": [
+   "une pièce très riche + chemise blanche simple"
+  ],
+  "palette": [
+   "orange",
+   "noir",
+   "blanc"
+  ],
+  "pieces": [
+   "veste texturée",
+   "chemise rayée"
+  ],
+  "reponse_rita": null,
+  "tableau": "Chic Street Style",
+  "id": "R43"
+ },
+ {
+  "cap": "P12",
+  "box": [
+   10,
+   240,
+   455,
+   807
+  ],
+  "desc": "Pull marine col V, chemise jean (col+poignets visibles), bandana, jean clair, baskets violettes, bracelets",
+  "registre": "jour",
+  "mecanismes": [
+   "double denim (lavages différents)",
+   "bandana",
+   "bracelets empilés"
+  ],
+  "palette": [
+   "marine",
+   "jean clair",
+   "violet"
+  ],
+  "pieces": [
+   "pull col V",
+   "chemise jean",
+   "jean clair"
+  ],
+  "reponse_rita": null,
+  "tableau": "Chic Street Style",
+  "id": "R44"
+ },
+ {
+  "cap": "P12",
+  "box": [
+   465,
+   505,
+   912,
+   1075
+  ],
+  "desc": "Chemise grise ouverte, brassière noire, jean baril, tongs",
+  "registre": "jour",
+  "mecanismes": [
+   "ventre visible",
+   "jean baril + tongs"
+  ],
+  "palette": [
+   "gris",
+   "noir",
+   "jean"
+  ],
+  "pieces": [
+   "chemise ouverte",
+   "brassière",
+   "jean baril"
+  ],
+  "reponse_rita": null,
+  "tableau": "Chic Street Style",
+  "id": "R45"
+ },
+ {
+  "cap": "P12",
+  "box": [
+   10,
+   870,
+   455,
+   1423
+  ],
+  "desc": "Pull taupe, marinière qui dépasse, foulard noir/rouge/bleu noué, jean clair, lunettes",
+  "registre": "jour",
+  "mecanismes": [
+   "rayure qui dépasse",
+   "foulard comme accent"
+  ],
+  "palette": [
+   "taupe",
+   "noir",
+   "jean clair"
+  ],
+  "pieces": [
+   "pull",
+   "marinière",
+   "foulard",
+   "jean"
+  ],
+  "reponse_rita": null,
+  "tableau": "Chic Street Style",
+  "id": "R46"
+ },
+ {
+  "cap": "P12",
+  "box": [
+   465,
+   1140,
+   912,
+   1795
+  ],
+  "desc": "Blouson satin ivoire volumineux, bracelet écaille, boucles or",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "volume + matière brillante ivoire"
+  ],
+  "palette": [
+   "ivoire",
+   "or",
+   "écaille"
+  ],
+  "pieces": [
+   "blouson satin"
+  ],
+  "reponse_rita": null,
+  "tableau": "Chic Street Style",
+  "id": "R47"
+ },
+ {
+  "cap": "P13",
+  "box": [
+   10,
+   240,
+   455,
+   1065
+  ],
+  "desc": "Blazer tweed brun, pull col V camel, chemise bleue, jean, panier + sac",
+  "registre": "jour",
+  "mecanismes": [
+   "preppy : chemise sous pull sous blazer"
+  ],
+  "palette": [
+   "brun",
+   "camel",
+   "bleu"
+  ],
+  "pieces": [
+   "blazer tweed",
+   "pull col V",
+   "chemise",
+   "jean"
+  ],
+  "reponse_rita": null,
+  "tableau": "Everyday Outfits",
+  "id": "R48"
+ },
+ {
+  "cap": "P13",
+  "box": [
+   465,
+   743,
+   912,
+   1337
+  ],
+  "desc": "Cardigan jacquard motif navajo, chemise, jean large, ceinture concho, cabas suède",
+  "registre": "jour",
+  "mecanismes": [
+   "folk/western doux",
+   "ceinture western",
+   "cabas suède"
+  ],
+  "palette": [
+   "brun",
+   "écru",
+   "jean"
+  ],
+  "pieces": [
+   "cardigan jacquard",
+   "jean large",
+   "ceinture western"
+  ],
+  "reponse_rita": "BP",
+  "tableau": "Everyday Outfits",
+  "id": "R49"
+ },
+ {
+  "cap": "P13",
+  "box": [
+   10,
+   1128,
+   455,
+   1960
+  ],
+  "desc": "Zippé carreaux brun/noir, t-shirt blanc, jean droit, sac noir",
+  "registre": "jour",
+  "mecanismes": [
+   "maille graphique brune + jean"
+  ],
+  "palette": [
+   "brun",
+   "noir",
+   "jean"
+  ],
+  "pieces": [
+   "pull zippé",
+   "jean droit"
+  ],
+  "reponse_rita": null,
+  "tableau": "Everyday Outfits",
+  "id": "R50"
+ },
+ {
+  "cap": "P13",
+  "box": [
+   465,
+   1400,
+   912,
+   1960
+  ],
+  "desc": "Cardigan brun, chemise blanche longue qui dépasse, pantalon beige, bandana",
+  "registre": "jour",
+  "mecanismes": [
+   "chemise qui dépasse sous cardigan"
+  ],
+  "palette": [
+   "brun",
+   "blanc",
+   "beige"
+  ],
+  "pieces": [
+   "cardigan",
+   "chemise",
+   "pantalon beige"
+  ],
+  "reponse_rita": null,
+  "tableau": "Everyday Outfits",
+  "id": "R51"
+ },
+ {
+  "cap": "P14",
+  "box": [
+   10,
+   240,
+   455,
+   1013
+  ],
+  "desc": "Cardigan châle jacquard ceinturé, t-shirt blanc, jean",
+  "registre": "jour",
+  "mecanismes": [
+   "folk doux",
+   "maille épaisse ceinturée"
+  ],
+  "palette": [
+   "gris-brun",
+   "écru",
+   "jean"
+  ],
+  "pieces": [
+   "cardigan châle",
+   "jean"
+  ],
+  "reponse_rita": null,
+  "tableau": "Everyday Outfits",
+  "id": "R52"
+ },
+ {
+  "cap": "P14",
+  "box": [
+   465,
+   670,
+   912,
+   1340
+  ],
+  "desc": "Défilé : cardigan vert brodé strass, nœud au cou, jean, ceinture western, bottes cognac, sac franges",
+  "registre": "jour",
+  "mecanismes": [
+   "western doux + éclat discret (strass)"
+  ],
+  "palette": [
+   "vert",
+   "jean",
+   "cognac"
+  ],
+  "pieces": [
+   "cardigan brodé",
+   "jean",
+   "bottes western"
+  ],
+  "reponse_rita": null,
+  "tableau": "Everyday Outfits",
+  "id": "R53"
+ },
+ {
+  "cap": "P14",
+  "box": [
+   10,
+   1078,
+   455,
+   1875
+  ],
+  "desc": "Pull camel, t-shirt blanc, pantalon velours chocolat, ceinture, cabas bordeaux",
+  "registre": "jour",
+  "mecanismes": [
+   "camaïeu brun/camel",
+   "t-shirt qui dépasse"
+  ],
+  "palette": [
+   "camel",
+   "chocolat",
+   "bordeaux"
+  ],
+  "pieces": [
+   "pull",
+   "pantalon velours"
+  ],
+  "reponse_rita": null,
+  "tableau": "Everyday Outfits",
+  "id": "R54"
+ },
+ {
+  "cap": "P14",
+  "box": [
+   465,
+   1405,
+   912,
+   1960
+  ],
+  "desc": "Blazer tweed sur veste en jean, chemise blanche, foulard",
+  "registre": "jour",
+  "mecanismes": [
+   "superposition blazer sur veste jean"
+  ],
+  "palette": [
+   "brun",
+   "jean",
+   "blanc"
+  ],
+  "pieces": [
+   "blazer tweed",
+   "veste jean",
+   "chemise"
+  ],
+  "reponse_rita": null,
+  "tableau": "Everyday Outfits",
+  "id": "R55"
+ },
+ {
+  "cap": "P15",
+  "box": [
+   465,
+   365,
+   912,
+   1158
+  ],
+  "desc": "Ensemble maille mohair bleu ciel (pull zippé + jupe longue), petit sac assorti",
+  "registre": "jour",
+  "mecanismes": [
+   "ton sur ton total en maille"
+  ],
+  "palette": [
+   "bleu ciel"
+  ],
+  "pieces": [
+   "pull",
+   "jupe longue maille"
+  ],
+  "reponse_rita": null,
+  "tableau": "Everyday Outfits",
+  "id": "R56"
+ },
+ {
+  "cap": "P15",
+  "box": [
+   10,
+   903,
+   455,
+   1460
+  ],
+  "desc": "Pull zippé torsadé lavande, jean clair",
+  "registre": "jour",
+  "mecanismes": [
+   "pastel + jean clair"
+  ],
+  "palette": [
+   "lavande",
+   "jean clair"
+  ],
+  "pieces": [
+   "pull zippé",
+   "jean"
+  ],
+  "reponse_rita": null,
+  "tableau": "Everyday Outfits",
+  "id": "R57"
+ },
+ {
+  "cap": "P15",
+  "box": [
+   465,
+   1230,
+   912,
+   1925
+  ],
+  "desc": "Haut maille fine transparente marine, pantalon marine large, manchette or",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "monochrome marine",
+   "transparence discrète"
+  ],
+  "palette": [
+   "marine",
+   "or"
+  ],
+  "pieces": [
+   "maille fine",
+   "pantalon large"
+  ],
+  "reponse_rita": null,
+  "tableau": "Everyday Outfits",
+  "id": "R58"
+ },
+ {
+  "cap": "P16",
+  "box": [
+   10,
+   463,
+   455,
+   1133
+  ],
+  "desc": "Tunique blanche oversize, pantalon beige large, ballerines",
+  "registre": "jour",
+  "mecanismes": [
+   "volume blanc + beige"
+  ],
+  "palette": [
+   "blanc",
+   "beige"
+  ],
+  "pieces": [
+   "tunique",
+   "pantalon large"
+  ],
+  "reponse_rita": null,
+  "tableau": "Everyday Outfits",
+  "id": "R59"
+ },
+ {
+  "cap": "P16",
+  "box": [
+   465,
+   240,
+   912,
+   1003
+  ],
+  "desc": "Débardeur blanc, pantalon satin marine à pinces, tongs, joncs or",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "tailleur fluide + tongs",
+   "joncs or"
+  ],
+  "palette": [
+   "blanc",
+   "marine",
+   "or"
+  ],
+  "pieces": [
+   "débardeur",
+   "pantalon satin",
+   "tongs"
+  ],
+  "reponse_rita": null,
+  "tableau": "Everyday Outfits",
+  "id": "R60"
+ },
+ {
+  "cap": "P16",
+  "box": [
+   10,
+   1222,
+   455,
+   1960
+  ],
+  "desc": "Blouson marine, pantalon gris à pinces large",
+  "registre": "jour",
+  "mecanismes": [
+   "neutres marine/gris"
+  ],
+  "palette": [
+   "marine",
+   "gris"
+  ],
+  "pieces": [
+   "blouson",
+   "pantalon gris"
+  ],
+  "reponse_rita": null,
+  "tableau": "Everyday Outfits",
+  "id": "R61"
+ },
+ {
+  "cap": "P18",
+  "box": [
+   465,
+   512,
+   912,
+   1305
+  ],
+  "desc": "Pull jacquard gris col montant, pantalon fines rayures noir, sac structuré",
+  "registre": "jour-chic",
+  "mecanismes": [
+   "maille motif + pantalon tailleur"
+  ],
+  "palette": [
+   "gris",
+   "noir"
+  ],
+  "pieces": [
+   "pull jacquard",
+   "pantalon rayé"
+  ],
+  "reponse_rita": null,
+  "tableau": "Everyday Outfits",
+  "id": "R62"
+ },
+ {
+  "cap": "P18",
+  "box": [
+   465,
+   1372,
+   912,
+   1960
+  ],
+  "desc": "T-shirt blanc, pantalon olive à pinces, montre",
+  "registre": "jour",
+  "mecanismes": [
+   "basique + pantalon tailleur couleur"
+  ],
+  "palette": [
+   "blanc",
+   "olive"
+  ],
+  "pieces": [
+   "t-shirt",
+   "pantalon à pinces"
+  ],
+  "reponse_rita": null,
+  "tableau": "Everyday Outfits",
+  "id": "R63"
+ },
+ {
+  "cap": "P19",
+  "box": [
+   10,
+   262,
+   455,
+   905
+  ],
+  "desc": "Veste fausse fourrure rouge, combishort blanc",
+  "registre": "soiree",
+  "mecanismes": [
+   "fourrure couleur + blanc"
+  ],
+  "palette": [
+   "rouge",
+   "blanc"
+  ],
+  "pieces": [
+   "fourrure",
+   "short"
+  ],
+  "reponse_rita": null,
+  "tableau": "extraHOT",
+  "id": "R64"
+ },
+ {
+  "cap": "P19",
+  "box": [
+   465,
+   262,
+   912,
+   920
+  ],
+  "desc": "Manteau léopard, blouse dentelle noire, ceinture western, short noir, collants résille étoiles",
+  "registre": "soiree",
+  "mecanismes": [
+   "glamour rock : léopard + résille + western"
+  ],
+  "palette": [
+   "léopard",
+   "noir"
+  ],
+  "pieces": [
+   "manteau léopard",
+   "blouse dentelle",
+   "ceinture western",
+   "collants résille"
+  ],
+  "reponse_rita": "BP",
+  "tableau": "extraHOT",
+  "id": "R65"
+ },
+ {
+  "cap": "P19",
+  "box": [
+   10,
+   970,
+   455,
+   1565
+  ],
+  "desc": "Robe à disques argent courte (années 60)",
+  "registre": "soiree",
+  "mecanismes": [
+   "robe métallique seule"
+  ],
+  "palette": [
+   "argent"
+  ],
+  "pieces": [
+   "robe métal"
+  ],
+  "reponse_rita": null,
+  "tableau": "extraHOT",
+  "id": "R66"
+ },
+ {
+  "cap": "P19",
+  "box": [
+   465,
+   1015,
+   912,
+   1690
+  ],
+  "desc": "Sequins bleu pétrole, look 70s",
+  "registre": "soiree",
+  "mecanismes": [
+   "sequins sombres"
+  ],
+  "palette": [
+   "bleu pétrole",
+   "noir"
+  ],
+  "pieces": [
+   "haut sequins"
+  ],
+  "reponse_rita": null,
+  "tableau": "extraHOT",
+  "id": "R67"
+ },
+ {
+  "cap": "P20",
+  "box": [
+   10,
+   256,
+   455,
+   935
+  ],
+  "desc": "Jane Birkin : haut perlé décolleté, jupe longue sombre",
+  "registre": "soiree",
+  "mecanismes": [
+   "bijou-vêtement",
+   "décontraction glamour"
+  ],
+  "palette": [
+   "argent",
+   "noir"
+  ],
+  "pieces": [
+   "haut perlé",
+   "jupe longue"
+  ],
+  "reponse_rita": null,
+  "tableau": "extraHOT",
+  "id": "R68"
+ },
+ {
+  "cap": "P20",
+  "box": [
+   465,
+   418,
+   912,
+   1085
+  ],
+  "desc": "Chemise blanche, ras-de-cou sequins rouge, mini sequins cuivre, collants léopard",
+  "registre": "soiree",
+  "mecanismes": [
+   "chemise blanche + paillettes en bas",
+   "ras-de-cou comme accent"
+  ],
+  "palette": [
+   "blanc",
+   "rouge",
+   "cuivre",
+   "léopard"
+  ],
+  "pieces": [
+   "chemise blanche",
+   "mini sequins",
+   "collants léopard"
+  ],
+  "reponse_rita": null,
+  "tableau": "extraHOT",
+  "id": "R69"
+ }
+]
