@@ -22,4 +22,15 @@ Remarques de ChatGPT :
 
 ## Évaluation après les façons de porter (phase 2)
 
-*(à compléter si l'évaluateur révise ses notes)*
+**Non aveugle** : la présence ou l'absence de façon de porter laisse deviner l'origine.
+
+Préférences inchangées. S1 passe d'une préférence légère à une préférence **très légère** pour la gauche.
+
+| Tenue | Avant | Après |
+|---|---|---|
+| S1 gauche | 2 / 4, 4, 4 | 2 / 4, 4, 4 |
+| S1 droite | 1 / 3, 4, 3 | **2 / 4, 4, 4** (la superposition mohair et jersey améliore la lecture) |
+| S2 gauche | 1 / 3, 4, 3 | inchangé |
+| S2 droite | 3 / 5, 5, 4 | inchangé (sous réserve que la veste tienne sur les épaules) |
+| S3 gauche | 2 / 4, 4, 4 | 2 / **5**, 4, 4 (nuisette détournée en jupe ; tout dépend des longueurs) |
+| S3 droite | 0 / 2, 3, 2 | inchangé |

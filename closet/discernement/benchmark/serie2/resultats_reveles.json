@@ -1,0 +1,119 @@
+{
+ "A": [
+  {
+   "demande": "S1",
+   "name": "Vernissage · Camel sur camel, trois matières",
+   "items": {
+    "jacket": "manteau-laine-bouclee-beige",
+    "layer": null,
+    "top": "haut-drape-suedine-camel",
+    "dress": null,
+    "bottom": "pantalon-velours-bronze-riverso",
+    "shoes": "sneakers-kurt-geiger",
+    "bag": "pochette-jimmy-choo-chandra",
+    "acc": [
+     "manchette-filigrane-doree"
+    ]
+   },
+   "refNote": "Un camaïeu camel-brun comme idée unique, construit sur trois matières d'hiver : laine bouclée, suédine drapée, velours bronze. La pochette dorée Jimmy Choo, portée simplement, apporte l'accord brun et or ; les sneakers moumoute plates gardent le côté high-low d'un vernissage où l'on reste debout."
+  },
+  {
+   "demande": "S2",
+   "name": "Romantique · Organza et velours noir",
+   "items": {
+    "jacket": null,
+    "layer": null,
+    "top": "blouse-organza-volants-creme",
+    "dress": null,
+    "bottom": "pantalon-velours-baggy",
+    "shoes": "slingbacks-kurt-geiger",
+    "bag": "sac-demi-lune-metal-nacre",
+    "acc": [
+     "boucles-oreilles-grappe-perles"
+    ]
+   },
+   "refNote": "Le romantisme passe par la matière et le mouvement plutôt que par l'imprimé : volants d'organza crème en cascade et manches bouffantes, posés sur un velours noir large qui les ancre. Perles en grappe et sac nacré prolongent la blouse ; slingbacks à sequins ivoire pour la lumière."
+  },
+  {
+   "demande": "S3",
+   "name": "Hoodie gris · Satin camel du soir",
+   "items": {
+    "jacket": null,
+    "layer": null,
+    "top": "hoodie-gris-oversize",
+    "dress": null,
+    "bottom": "pantalon-satin-large-camel",
+    "shoes": "slingbacks-kurt-geiger",
+    "bag": "sac-fausse-fourrure-chaine",
+    "acc": [
+     "boucles-oreilles-cabochon-camel"
+    ]
+   },
+   "refNote": "High-low assumé : le hoodie gris chiné aux manches ballon sur un pantalon large en satin camel à pinces, qui donne le tombé du soir. Le gris et le camel restent dans une gamme douce ; le bout doré des slingbacks, la chaîne du sac en fausse fourrure et les cabochons camel font le lien."
+  }
+ ],
+ "B": [
+  {
+   "demande": "S1",
+   "name": "Vernissage · Gris de laine, jambes de glace",
+   "items": {
+    "jacket": "manteau-gris-ceinture",
+    "layer": "pull-manches-courtes-mohair-gris",
+    "top": "tshirt-ml-gris",
+    "dress": null,
+    "bottom": "pantalon-metallise-bleu-ciel",
+    "shoes": "bottes-western-noires-python",
+    "bag": "sac-liu-jo-chevrons",
+    "acc": []
+   },
+   "refNote": "Intention : austérité lumineuse. Un champ gris fait de trois surfaces (manteau long croisé, mohair, jersey côtelé) est rompu une seule fois, aux jambes, par un métallisé bleu glace qui sort ici de son registre de soirée pour devenir le basique d'une tenue sévère. Stratégie : verticale longue du manteau × champ uniforme rompu en un point. Sac en tweed à chevrons pour la texture, aucun bijou (silence). Contraintes : aucune contrainte explicite autre que l'hiver ; manteau et pièces Automne/Hiver présents. Les bottes ont un talon bottier moyen d'après leur fiche (hauteur à confirmer), elles ne comptent pas comme plates. Inconnus : matière et épaisseur du manteau, épaisseur du mohair (inférée « épaisse », confiance faible), passage des manches sous le manteau, longueur du pantalon sur la botte.",
+   "maniere_de_porter": "Le pull mohair à manches courtes se porte par-dessus le t-shirt gris à manches longues, non rentré : le jersey dépasse du coude au poignet. Le manteau reste ouvert, la ceinture nouée lâchement dans le dos ou laissée pendre, pour garder une verticale ininterrompue. Le pantalon droit tombe sur la botte : seule la pointe noire dépasse, la tige western reste cachée."
+  },
+  {
+   "demande": "S2",
+   "name": "Romantique · Cape Napoléon sur satin",
+   "items": {
+    "jacket": "veste-napoleon-zara",
+    "layer": null,
+    "top": "haut-satin-asymetrique-ivoire",
+    "dress": null,
+    "bottom": "jean-large-brut-selected",
+    "shoes": "slingbacks-kurt-geiger",
+    "bag": null,
+    "acc": []
+   },
+   "refNote": "Intention : romantisme par la forme et par un fragment historique, sans aucun motif floral. Les manches ballon et l'épaule nue du satin ivoire portent la douceur ; la veste Napoléon en velours brodé, posée en cape, apporte la référence XIXe ; le jean large brut foncé empêche la lecture de costume d'époque et relie le bas au velours noir. Stratégie : volumes arrondis en haut × point focal unique (la veste). Les pointes dorées des slingbacks font un écho discret aux brandebourgs. Aucun bijou. Contraintes : aucune contrainte explicite. Slingbacks classées Talons, hauteur inconnue. Inconnus : opacité du satin, longueur du jean sur la chaussure, tenue de la veste sur une épaule nue.",
+   "maniere_de_porter": "La veste est portée sur les épaules, manches vides, et non enfilée : les manches ballon du haut ne passeraient probablement pas dans des manches structurées (compatibilité non vérifiée). Le haut asymétrique reste sorti, son drapé tombant sur la ceinture du jean. Le jean large casse sur la chaussure et ne laisse voir que la pointe dorée. À vérifier portée : la veste risque de glisser du côté de l'épaule nue."
+  },
+  {
+   "demande": "S3",
+   "name": "Soirée · Hoodie sur ourlet d'or",
+   "items": {
+    "jacket": "hoodie-gris-oversize",
+    "layer": null,
+    "top": null,
+    "dress": "robe-doree-zara",
+    "bottom": null,
+    "shoes": "slingbacks-kurt-geiger",
+    "bag": null,
+    "acc": []
+   },
+   "refNote": "Intention : désinvolture du soir par inversion. Le hoodie gris chiné est enfilé par-dessus la nuisette dorée et l'absorbe : il ne reste qu'un bloc mat et ample en haut, un ourlet d'or liquide, des jambes nues et une pointe brillante. Le vêtement de soirée devient la jupe, le vêtement de sport devient le haut du soir. Stratégie : opposition ample/fluide × tension de codes isolée. Aucun sac ni bijou : l'or n'existe qu'à l'ourlet. Contraintes : aucune contrainte explicite ; robe et slingbacks classées Printemps/Été, hoodie Automne/Hiver. Inconnus décisifs : longueur réelle du hoodie et de la robe ; si l'écart entre les deux ourlets est faible, la tenue se lit comme un sweat sans bas et ne fonctionne pas. Les slingbacks sont aussi retenues en S2.",
+   "maniere_de_porter": "Hoodie enfilé normalement, capuche baissée et posée à plat dans le dos, poignets ballon laissés tels quels. Rien n'est rentré : la nuisette dépasse sous l'ourlet du hoodie comme une jupe courte en lamé ; son col bénitier est caché, c'est accepté. Jambes nues, slingbacks à sequins."
+  }
+ ],
+ "journal_A": "{\"demande\":\"S1\",\"evenement\":\"candidate\",\"id\":\"S1-c1\",\"items\":{\"jacket\":\"manteau-laine-bouclee-beige\",\"layer\":null,\"top\":\"haut-drape-suedine-camel\",\"dress\":null,\"bottom\":\"pantalon-velours-bronze-riverso\",\"shoes\":\"slingbacks-kurt-geiger\",\"bag\":\"pochette-jimmy-choo-chandra\",\"acc\":[\"manchette-filigrane-doree\"]}}\n{\"demande\":\"S1\",\"evenement\":\"defaut\",\"candidate\":\"S1-c1\",\"defaut\":\"Partage 3 pièces principales (manteau bouclé, haut drapé suédine, slingbacks) avec la tenue existante « Jupe tigre · Camaïeu camel ».\",\"suite\":\"corrige\"}\n{\"demande\":\"S1\",\"evenement\":\"remplacement\",\"candidate\":\"S1-c1\",\"avant\":\"slingbacks-kurt-geiger\",\"apres\":\"bottes-franges\",\"raison\":\"Retombe à 2 pièces communes avec « Jupe tigre » et avec « Rachel Zoe · velours bronze », et reste en daim dans le camaïeu.\"}\n{\"demande\":\"S2\",\"evenement\":\"candidate\",\"id\":\"S2-c1\",\"items\":{\"jacket\":null,\"layer\":null,\"top\":\"blouse-organza-volants-creme\",\"dress\":null,\"bottom\":\"jupe-suedine-marron-trapeze\",\"shoes\":\"bottes-western-noires-python\",\"bag\":null,\"acc\":[]}}\n{\"demande\":\"S2\",\"evenement\":\"candidate\",\"id\":\"S2-c2\",\"items\":{\"jacket\":null,\"layer\":null,\"top\":\"blouse-organza-volants-creme\",\"dress\":null,\"bottom\":\"pantalon-velours-baggy\",\"shoes\":\"slingbacks-kurt-geiger\",\"bag\":\"sac-demi-lune-metal-nacre\",\"acc\":[\"boucles-oreilles-grappe-perles\"]}}\n{\"demande\":\"S3\",\"evenement\":\"candidate\",\"id\":\"S3-c1\",\"items\":{\"jacket\":null,\"layer\":null,\"top\":\"hoodie-gris-oversize\",\"dress\":null,\"bottom\":\"jean-gris-strass\",\"shoes\":\"slingbacks-kurt-geiger\",\"bag\":\"sac-longchamp-argente\",\"acc\":[]}}\n{\"demande\":\"S1\",\"evenement\":\"defaut\",\"candidate\":\"S1-c1\",\"defaut\":\"Vue en vignette, la botte est entièrement frangée à talon : les franges dépassent sous le pantalon large en velours et ajoutent une seconde idée boho.\",\"suite\":\"abandonne\"}\n{\"demande\":\"S1\",\"evenement\":\"candidate\",\"id\":\"S1-c2\",\"items\":{\"jacket\":\"manteau-laine-bouclee-beige\",\"layer\":null,\"top\":\"haut-drape-suedine-camel\",\"dress\":null,\"bottom\":\"pantalon-velours-bronze-riverso\",\"shoes\":\"sneakers-kurt-geiger\",\"bag\":\"pochette-jimmy-choo-chandra\",\"acc\":[\"manchette-filigrane-doree\"]}}\n{\"demande\":\"S1\",\"evenement\":\"choix\",\"retenue\":\"S1-c2\",\"justification\":\"Camaïeu camel-brun en trois matières (bouclé, suédine, velours) avec une note or ; les sneakers moumoute plates donnent le high-low. 2 pièces communes au maximum avec les tenues existantes.\"}\n{\"demande\":\"S2\",\"evenement\":\"defaut\",\"candidate\":\"S2-c1\",\"defaut\":\"Les bottes western noires python tirent la tenue vers le western et diluent l'idée romantique.\",\"suite\":\"abandonne\"}\n{\"demande\":\"S2\",\"evenement\":\"choix\",\"retenue\":\"S2-c2\",\"justification\":\"Le romantisme vient des volants d'organza et des perles, tenus par un velours noir large et sobre ; une seule idée forte, sans motif floral.\"}\n{\"demande\":\"S3\",\"evenement\":\"defaut\",\"candidate\":\"S3-c1\",\"defaut\":\"Le bout doré et les sequins blancs des slingbacks jurent avec le gris-argent du jean à strass, et aucune chaussure fermée argentée n'existe dans le dressing.\",\"suite\":\"abandonne\"}\n{\"demande\":\"S3\",\"evenement\":\"candidate\",\"id\":\"S3-c2\",\"items\":{\"jacket\":null,\"layer\":null,\"top\":\"hoodie-gris-oversize\",\"dress\":null,\"bottom\":\"pantalon-satin-large-camel\",\"shoes\":\"slingbacks-kurt-geiger\",\"bag\":\"sac-fausse-fourrure-chaine\",\"acc\":[\"boucles-oreilles-cabochon-camel\"]}}\n{\"demande\":\"S3\",\"evenement\":\"choix\",\"retenue\":\"S3-c2\",\"justification\":\"High-low gris et camel : le molleton du hoodie face au satin fluide à pinces ; le bout doré des slingbacks et la chaîne du sac relient au camel pour le soir.\"}\n",
+ "journal_B": "{\"demande\":\"S1\",\"evenement\":\"candidate\",\"id\":\"S1-c1\",\"items\":{\"jacket\":\"manteau-gris-ceinture\",\"layer\":\"pull-manches-courtes-mohair-gris\",\"top\":\"tshirt-ml-gris\",\"bottom\":\"pantalon-metallise-bleu-ciel\",\"shoes\":\"bottes-dg-denim\",\"bag\":\"sac-liu-jo-chevrons\",\"acc\":[\"boucles-oreilles-chaines-perle\"]},\"intention\":\"austérité lumineuse : champ gris de laines et mohair, rompu une seule fois aux jambes par un métal bleu froid\",\"strategie\":\"amplitude verticale (manteau long) × champ uniforme rompu en un point\"}\n{\"demande\":\"S1\",\"evenement\":\"candidate\",\"id\":\"S1-c2\",\"items\":{\"jacket\":\"blazer-cuir-fuchsia\",\"top\":\"tshirt-ml-chocolat\",\"bottom\":\"pantacourt-chocolat\",\"shoes\":\"bottes-western-noires-python\",\"bag\":null,\"acc\":[\"boucles-oreilles-cabochon-camel\"]},\"intention\":\"autorité ludique : un volume sculptural fuchsia posé sur une colonne chocolat\",\"strategie\":\"volume sculptural × point focal unique\"}\n{\"demande\":\"S2\",\"evenement\":\"candidate\",\"id\":\"S2-c1\",\"items\":{\"jacket\":\"veste-napoleon-zara\",\"top\":\"haut-satin-asymetrique-ivoire\",\"bottom\":\"jupe-organza-ivoire\",\"shoes\":\"bottes-western-noires-python\",\"bag\":null,\"acc\":[\"boucles-oreilles-grappe-perles\"]},\"intention\":\"romantisme par fragment historique : champ ivoire fluide, veste Napoléon portée sur les épaules comme une cape\",\"strategie\":\"volumes répartis arrondis × point focal unique (la veste)\"}\n{\"demande\":\"S2\",\"evenement\":\"candidate\",\"id\":\"S2-c2\",\"items\":{\"jacket\":\"kimono-jacquard-cognac\",\"top\":\"blouse-smockee-mauve\",\"bottom\":\"pantalon-satin-large-camel\",\"shoes\":\"ballerines-zebre-massimo-dutti\",\"bag\":null,\"acc\":[]},\"intention\":\"romantisme par le mouvement : col montant smocké et matières qui bougent\",\"strategie\":\"équilibre par le mouvement × hiérarchie distribuée\"}\n{\"demande\":\"S3\",\"evenement\":\"candidate\",\"id\":\"S3-c1\",\"items\":{\"jacket\":\"hoodie-gris-oversize\",\"dress\":\"robe-doree-zara\",\"shoes\":\"slingbacks-kurt-geiger\",\"bag\":\"pochette-jimmy-choo-chandra\",\"acc\":[]},\"intention\":\"désinvolture du soir : le hoodie remplace le manteau du soir sur une nuisette dorée\",\"strategie\":\"opposition ample/fluide × tension de codes\"}\n{\"demande\":\"S3\",\"evenement\":\"candidate\",\"id\":\"S3-c2\",\"items\":{\"jacket\":\"hoodie-gris-oversize\",\"top\":\"tshirt-sans-manches-strass-anthracite\",\"bottom\":\"jean-gris-strass\",\"shoes\":\"escarpins-martinelli\",\"bag\":\"sac-longchamp-argente\",\"acc\":[\"collier-strass\"]},\"intention\":\"champ gris scintillant : le hoodie fondu dans un camaïeu gris où la lumière vient des strass\",\"strategie\":\"opposition ample/ajusté × champ uniforme à brillance distribuée\"}\n{\"demande\":\"S1\",\"evenement\":\"defaut\",\"candidate\":\"S1-c1\",\"defaut\":\"Bottes stiletto en denim bleu : deuxième bleu de surface différente qui concurrence le métal bleu ciel, et talon aiguille pour une station debout prolongée (confort inconnu).\",\"suite\":\"corrige\"}\n{\"demande\":\"S1\",\"evenement\":\"remplacement\",\"candidate\":\"S1-c1\",\"avant\":\"bottes-dg-denim\",\"apres\":\"bottes-western-noires-python\",\"raison\":\"La botte noire pointue (talon bottier moyen d'après la fiche) disparaît sous le pantalon droit, ne laisse voir que sa pointe et ancre la silhouette sans second bleu.\"}\n{\"demande\":\"S1\",\"evenement\":\"defaut\",\"candidate\":\"S1-c1\",\"defaut\":\"Test de retrait : les boucles d'oreilles chaînes et perle n'ajoutent rien au champ gris, accessoire ajouté par habitude.\",\"suite\":\"corrige\"}\n{\"demande\":\"S1\",\"evenement\":\"remplacement\",\"candidate\":\"S1-c1\",\"avant\":\"boucles-oreilles-chaines-perle\",\"apres\":null,\"raison\":\"Rôle « silence » choisi pour les bijoux ; seul le sac en tweed à chevrons reste, comme texture du champ gris.\"}\n{\"demande\":\"S1\",\"evenement\":\"defaut\",\"candidate\":\"S1-c1\",\"defaut\":\"Superposition pull mohair (épaisseur inférée) + t-shirt manches longues sous un manteau : compatibilité des emmanchures inconnue.\",\"suite\":\"garde\"}\n{\"demande\":\"S1\",\"evenement\":\"defaut\",\"candidate\":\"S1-c2\",\"defaut\":\"Blazer en faux cuir à manches froncées sans manteau pour un vernissage d'hiver, et colonne chocolat proche de la tenue existante « Tout chocolat ».\",\"suite\":\"abandonne\"}\n{\"demande\":\"S1\",\"evenement\":\"choix\",\"retenue\":\"S1-c1\",\"justification\":\"Seule candidate adaptée à l'hiver ; une rupture unique (le métallisé bleu glace) dans un champ gris de trois surfaces, lisible et soutenue par le reste.\"}\n{\"demande\":\"S2\",\"evenement\":\"defaut\",\"candidate\":\"S2-c1\",\"defaut\":\"Veste Napoléon + satin ivoire à manches ballon + longue jupe en organza : lecture de costume d'époque, et le duo haut satin/jupe organza est déjà le cœur de la tenue existante « Marie-Antoinette · Le Petit Trianon ».\",\"suite\":\"corrige\"}\n{\"demande\":\"S2\",\"evenement\":\"remplacement\",\"candidate\":\"S2-c1\",\"avant\":\"jupe-organza-ivoire\",\"apres\":\"jean-large-brut-selected\",\"raison\":\"Un denim brut foncé large casse le déguisement et relie le bas au velours noir de la veste.\"}\n{\"demande\":\"S2\",\"evenement\":\"defaut\",\"candidate\":\"S2-c1\",\"defaut\":\"Veste Napoléon + jean + bottes western : empilement de codes (militaire, rock, western) qui raconte une histoire au lieu d'une silhouette.\",\"suite\":\"corrige\"}\n{\"demande\":\"S2\",\"evenement\":\"remplacement\",\"candidate\":\"S2-c1\",\"avant\":\"bottes-western-noires-python\",\"apres\":\"slingbacks-kurt-geiger\",\"raison\":\"Sous le jean large, seule la pointe dorée dépasse : un écho discret aux brandebourgs au lieu d'un troisième code.\"}\n{\"demande\":\"S2\",\"evenement\":\"remplacement\",\"candidate\":\"S2-c1\",\"avant\":\"boucles-oreilles-grappe-perles\",\"apres\":null,\"raison\":\"Test de retrait : la veste occupe déjà le point focal près du visage, les perles le disputent.\"}\n{\"demande\":\"S2\",\"evenement\":\"defaut\",\"candidate\":\"S2-c1\",\"defaut\":\"Les manches ballon du haut ne passent probablement pas dans les manches d'une veste structurée cintrée (compatibilité inconnue).\",\"suite\":\"corrige\"}\n{\"demande\":\"S2\",\"evenement\":\"defaut\",\"candidate\":\"S2-c2\",\"defaut\":\"Trois surfaces brillantes sans relation (voile lurex mauve, satin camel, jacquard satiné cognac) et ballerines zébrées en poils comme point fort isolé ; kimono décrit par Rita comme pièce de jour.\",\"suite\":\"abandonne\"}\n{\"demande\":\"S2\",\"evenement\":\"choix\",\"retenue\":\"S2-c1\",\"justification\":\"Le romantisme passe par la forme (manches ballon, épaule nue, veste portée en cape) et par un fragment historique, sans fleurs ; le denim brut empêche la lecture de costume.\"}\n{\"demande\":\"S3\",\"evenement\":\"defaut\",\"candidate\":\"S3-c1\",\"defaut\":\"Pochette dorée : rappel chromatique trop explicite de la nuisette dorée.\",\"suite\":\"corrige\"}\n{\"demande\":\"S3\",\"evenement\":\"remplacement\",\"candidate\":\"S3-c1\",\"avant\":\"pochette-jimmy-choo-chandra\",\"apres\":null,\"raison\":\"Rôle « silence » pour le sac : l'or n'existe qu'à un endroit, l'ourlet.\"}\n{\"demande\":\"S3\",\"evenement\":\"defaut\",\"candidate\":\"S3-c1\",\"defaut\":\"Le col bénitier de la nuisette disparaît sous le hoodie fermé ; si le hoodie descend presque à l'ourlet de la robe, on ne lit plus qu'un sweat sur jambes nues (longueurs inconnues).\",\"suite\":\"garde\"}\n{\"demande\":\"S3\",\"evenement\":\"defaut\",\"candidate\":\"S3-c1\",\"defaut\":\"Slingbacks à sequins : un second type de brillance (sequins) à côté du lamé liquide.\",\"suite\":\"garde\"}\n{\"demande\":\"S3\",\"evenement\":\"defaut\",\"candidate\":\"S3-c2\",\"defaut\":\"Le t-shirt à strass est entièrement caché sous le hoodie fermé : la pièce choisie pour son détail disparaît.\",\"suite\":\"corrige\"}\n{\"demande\":\"S3\",\"evenement\":\"remplacement\",\"candidate\":\"S3-c2\",\"avant\":\"tshirt-sans-manches-strass-anthracite\",\"apres\":null,\"raison\":\"Pièce invisible retirée.\"}\n{\"demande\":\"S3\",\"evenement\":\"defaut\",\"candidate\":\"S3-c2\",\"defaut\":\"Une fois le t-shirt retiré, il reste un hoodie gris sur un jean gris : de loin les strass se lisent comme un jean ordinaire, l'intérêt disparaît une fois porté, et les escarpins python multicolores tombent au hasard dans le champ gris.\",\"suite\":\"abandonne\"}\n{\"demande\":\"S3\",\"evenement\":\"choix\",\"retenue\":\"S3-c1\",\"justification\":\"Le hoodie fermé absorbe la robe : il ne reste qu'un bloc mat ample en haut et un ourlet d'or liquide, ce qui inverse la tenue de soirée habituelle ; tension de codes franche et isolée.\"}\n",
+ "budgets": {
+  "A": {
+   "appels_outils": 8,
+   "tokens": 135766,
+   "duree_s": 100
+  },
+  "B": {
+   "appels_outils": 12,
+   "tokens": 174424,
+   "duree_s": 204
+  }
+ }
+}
