@@ -1,0 +1,110 @@
+{
+ "date": "2026-12-31",
+ "phase": "3.2",
+ "lot": 1,
+ "reponses_possibles": [
+  "gauche",
+  "droite",
+  "les deux",
+  "aucune"
+ ],
+ "en_plus": "B (beau) / P (porterait) / BP par côté",
+ "comparaisons": [
+  {
+   "id": "C01",
+   "lot": 1,
+   "variable": "chaussures",
+   "contexte": "Journée de printemps en ville, puis dîner simple.",
+   "autres_differences": "la couleur change aussi (argent vs python violet/rose) ; la hauteur de talon change avec le style",
+   "gauche": {
+    "top": "tshirt-blanc-basique",
+    "bottom": "pantalon-large-rouge-zara",
+    "acc": [
+     "lunettes-ovales-noires"
+    ],
+    "shoes": "mules-argentees"
+   },
+   "droite": {
+    "top": "tshirt-blanc-basique",
+    "bottom": "pantalon-large-rouge-zara",
+    "acc": [
+     "lunettes-ovales-noires"
+    ],
+    "shoes": "escarpins-martinelli"
+   },
+   "statut": "presentee",
+   "inedite": false
+  },
+  {
+   "id": "C02",
+   "lot": 1,
+   "variable": "accessoirisation",
+   "contexte": "Déjeuner en terrasse, mi-saison.",
+   "autres_differences": "aucune",
+   "gauche": {
+    "top": "chemise-oxford-bleu-ciel",
+    "bottom": "pantalon-satin-large-camel",
+    "shoes": "ballerines-zebre-massimo-dutti"
+   },
+   "droite": {
+    "top": "chemise-oxford-bleu-ciel",
+    "bottom": "pantalon-satin-large-camel",
+    "shoes": "ballerines-zebre-massimo-dutti",
+    "acc": [
+     "lunettes-ovales-noires",
+     "bracelets-joncs-dores",
+     "boucles-oreilles-cabochon-camel",
+     "ceinture-cuir-tressee-liu-jo"
+    ]
+   },
+   "statut": "presentee",
+   "inedite": false
+  },
+  {
+   "id": "C03",
+   "lot": 1,
+   "variable": "rappel chromatique",
+   "contexte": "Journée d'automne.",
+   "autres_differences": "le sac change aussi de forme (baguette vs petit sac rigide)",
+   "gauche": {
+    "top": "pull-oversize-rouge-weekday",
+    "bottom": "jean-droit-noir-lacoste",
+    "shoes": "bottes-western-noires-python",
+    "bag": "sac-chloe-c-rouge"
+   },
+   "droite": {
+    "top": "pull-oversize-rouge-weekday",
+    "bottom": "jean-droit-noir-lacoste",
+    "shoes": "bottes-western-noires-python",
+    "bag": "sac-versace-jeans-couture"
+   },
+   "statut": "presentee",
+   "inedite": false
+  },
+  {
+   "id": "C05",
+   "lot": 1,
+   "variable": "matière",
+   "contexte": "Journée de printemps.",
+   "autres_differences": "l'encolure change aussi (ras-du-cou vs col drapé) ; ton vanille vs écru très proche",
+   "gauche": {
+    "bottom": "jean-large-bleu-clair",
+    "shoes": "ballerines-zebre-massimo-dutti",
+    "acc": [
+     "lunettes-ovales-noires"
+    ],
+    "top": "debardeur-poilu-vanille"
+   },
+   "droite": {
+    "bottom": "jean-large-bleu-clair",
+    "shoes": "ballerines-zebre-massimo-dutti",
+    "acc": [
+     "lunettes-ovales-noires"
+    ],
+    "top": "haut-col-drape-ecru-mango"
+   },
+   "statut": "presentee",
+   "inedite": false
+  }
+ ]
+}
