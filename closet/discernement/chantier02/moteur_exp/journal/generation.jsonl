@@ -39,3 +39,4 @@
 {"evenement": "choix", "retenue": "D01-V", "items": {"jacket": "veste-fourrure-rouge", "top": "chemise-blanche-rayee", "bottom": "jupe-manoush", "shoes": "bottes-western-noires-python", "bag": "sac-versace-jeans-couture", "acc": ["collier-strass"]}, "demande": "D01"}
 {"evenement": "choix", "retenue": "D01-P", "items": {"jacket": "manteau-fausse-fourrure-chocolat", "layer": "blazer-faux-cuir-bershka", "bottom": "jean-droit-noir-lacoste", "shoes": "escarpins-martinelli", "bag": "sac-demi-lune-metal-nacre", "acc": ["ceinture-western-noire"]}, "demande": "D01"}
 {"demande":"D01","evenement":"sortie","app":["exp-c2-d01-familiere","exp-c2-d01-variation","exp-c2-d01-pari"],"candidates":9,"relances":0}
+{"demande":"D01","evenement":"note","texte":"Profil esthétique NON modifié à la demande de Rita. Avant de régénérer, cadrer la vibe de la soirée."}

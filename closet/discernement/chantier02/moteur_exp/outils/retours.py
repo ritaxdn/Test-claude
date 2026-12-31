@@ -13,7 +13,7 @@ J = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'journal', 'r
 if __name__ == '__main__':
     a = argparse.ArgumentParser(); s = a.add_subparsers(dest='cmd')
     b = s.add_parser('ajout'); b.add_argument('--demande', required=True); b.add_argument('--proposition', required=True)
-    b.add_argument('--verdict', required=True, choices=['choisie', 'rejetee', 'modifiee', 'portee', 'adoree', 'pourrait_porter', 'sans_interet']); b.add_argument('--verbatim', default=''); b.add_argument('--modif', default='')
+    b.add_argument('--verdict', required=True, choices=['choisie', 'rejetee', 'modifiee', 'portee', 'adoree', 'pourrait_porter', 'sans_interet', 'pas_envie_contexte', 'beau_hors_contexte', 'prefere_hors_contexte']); b.add_argument('--verbatim', default=''); b.add_argument('--modif', default='')
     s.add_parser('bilan'); a = a.parse_args()
     if a.cmd == 'ajout':
         e = dict(date=datetime.date.today().isoformat(), demande=a.demande, proposition=a.proposition, verdict=a.verdict, verbatim=a.verbatim, modif=a.modif)
@@ -23,7 +23,7 @@ if __name__ == '__main__':
         props = {(e['demande'], e['proposition']) for e in L}; v = collections.Counter(e['verdict'] for e in L)
         n = len(props) or 1
         print(f"propositions évaluées : {len(props)}")
-        for k in ['adoree', 'portee', 'choisie', 'pourrait_porter', 'modifiee', 'sans_interet', 'rejetee']:
+        for k in ['pas_envie_contexte', 'beau_hors_contexte', 'prefere_hors_contexte', 'adoree', 'portee', 'choisie', 'pourrait_porter', 'modifiee', 'sans_interet', 'rejetee']:
             print(f"  {k:16s} {v[k]:3d}  ({100*v[k]/n:.0f} %)")
         dirs = collections.Counter((e['proposition'].split('-')[-1], e['verdict']) for e in L)
         print('par direction (F familière, V variation, P pari) :', dict(dirs))

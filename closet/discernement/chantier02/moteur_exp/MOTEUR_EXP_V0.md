@@ -76,6 +76,23 @@ Pas de longue justification. Elle peut tout rejeter : dans ce cas je régénère
 - Métrique principale : **le nombre de tenues adorées et portées**, pas le taux d'acceptation. `retours.py bilan` les suit par direction. Si le Pari ne produit jamais d'adorée, ou si la Familière n'est jamais portée, je révise la direction concernée.
 - Le profil est versionné : V0.1, puis V0.2, etc. Chaque version indique les signaux qui l'ont fait changer.
 
+### Deux jugements distincts (ajouté le 31/12 après D01)
+L'**appréciation esthétique hors contexte** (« si je devais choisir indépendamment de l'occasion ») est distincte de l'**envie de porter la tenue dans ce contexte précis** (« la vibe que je recherche ce soir »). Ils sont enregistrés séparément :
+- `pas_envie_contexte` ;
+- `beau_hors_contexte` ;
+- `prefere_hors_contexte`.
+
+Un « beau hors contexte » ne compte pas comme une acceptation. Un « pas envie ce soir » ne compte pas comme un rejet esthétique.
+
+### Cadrage de la vibe (ajouté le 31/12)
+Avant de générer, je formule la vibe de l'occasion **avec Rita** :
+- l'énergie et l'attitude ;
+- les références à atteindre et celles à éviter ;
+- la silhouette ;
+- le niveau de peau, de brillance, de chaleur et de confort.
+
+Les adjectifs seuls (« glamour, sexy, sophistiqué ») ne suffisent pas à choisir entre des directions très différentes.
+
 ## 7. Ce que je ne fais pas
 - Pas de benchmark artificiel : seulement ses vraies occasions.
 - Je ne modifie pas le moteur de production.
