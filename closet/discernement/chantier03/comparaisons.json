@@ -1,0 +1,46 @@
+{
+ "date": "2026-12-31",
+ "phase": "3.1",
+ "comparaisons": [
+  {
+   "id": "P01",
+   "variable": "proportion : pantalon tailleur très large vs jupe crayon midi (même logique chemise + bas)",
+   "gauche": "R34",
+   "droite": "R31",
+   "statut": "presentee",
+   "inedite": false
+  },
+  {
+   "id": "P02",
+   "variable": "sensualité × décontraction vs tenue polie et couvrante",
+   "gauche": "R45",
+   "droite": "R20",
+   "statut": "presentee",
+   "inedite": false
+  },
+  {
+   "id": "P03",
+   "variable": "intérêt par la matière (camaïeu suède/cuir) vs par la couleur saturée",
+   "gauche": "R07",
+   "droite": "R30",
+   "statut": "presentee",
+   "inedite": false
+  },
+  {
+   "id": "P04",
+   "variable": "intensité : une pièce très forte + basiques vs accent discret (foulard)",
+   "gauche": "R27",
+   "droite": "R43",
+   "statut": "presentee",
+   "inedite": false
+  },
+  {
+   "id": "P05",
+   "variable": "accessoirisation : preppy accessoirisé (foulard, rayure, lunettes) vs sobre sans accessoire",
+   "gauche": "R46",
+   "droite": "R54",
+   "statut": "presentee",
+   "inedite": false
+  }
+ ]
+}
