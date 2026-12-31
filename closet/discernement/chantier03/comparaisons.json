@@ -7,7 +7,7 @@
    "variable": "proportion : pantalon tailleur très large vs jupe crayon midi (même logique chemise + bas)",
    "gauche": "R34",
    "droite": "R31",
-   "statut": "presentee",
+   "statut": "repondue",
    "inedite": false
   },
   {
@@ -15,7 +15,7 @@
    "variable": "sensualité × décontraction vs tenue polie et couvrante",
    "gauche": "R45",
    "droite": "R20",
-   "statut": "presentee",
+   "statut": "repondue",
    "inedite": false
   },
   {
@@ -23,7 +23,7 @@
    "variable": "intérêt par la matière (camaïeu suède/cuir) vs par la couleur saturée",
    "gauche": "R07",
    "droite": "R30",
-   "statut": "presentee",
+   "statut": "repondue",
    "inedite": false
   },
   {
@@ -31,7 +31,7 @@
    "variable": "intensité : une pièce très forte + basiques vs accent discret (foulard)",
    "gauche": "R27",
    "droite": "R43",
-   "statut": "presentee",
+   "statut": "repondue",
    "inedite": false
   },
   {
@@ -39,8 +39,16 @@
    "variable": "accessoirisation : preppy accessoirisé (foulard, rayure, lunettes) vs sobre sans accessoire",
    "gauche": "R46",
    "droite": "R54",
-   "statut": "presentee",
+   "statut": "repondue",
    "inedite": false
   }
- ]
+ ],
+ "bilan_3.1": {
+  "exactes": 3,
+  "partielles": 1,
+  "fausses": 1,
+  "brier_hors_les_deux": 0.217,
+  "brier_hasard": 0.25,
+  "note": "Échantillon de 5 : aucun trait du profil n'est modifié sur cette base seule."
+ }
 }
