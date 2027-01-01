@@ -32,7 +32,7 @@
     ],
     "shoes": "escarpins-martinelli"
    },
-   "statut": "presentee",
+   "statut": "repondue",
    "inedite": false
   },
   {
@@ -57,7 +57,7 @@
      "ceinture-cuir-tressee-liu-jo"
     ]
    },
-   "statut": "presentee",
+   "statut": "repondue",
    "inedite": false
   },
   {
@@ -78,7 +78,7 @@
     "shoes": "bottes-western-noires-python",
     "bag": "sac-versace-jeans-couture"
    },
-   "statut": "presentee",
+   "statut": "repondue",
    "inedite": false
   },
   {
@@ -103,6 +103,112 @@
     ],
     "top": "haut-col-drape-ecru-mango"
    },
+   "statut": "repondue",
+   "inedite": false
+  },
+  {
+   "id": "C04",
+   "lot": 2,
+   "variable": "proportions (haut ajusté vs ample)",
+   "contexte": "Journée de printemps.",
+   "autres_differences": "manches longues vs coudées. Une planche à plat ne montre pas le volume porté : préférence visuelle partielle.",
+   "gauche": {
+    "bottom": "pantalon-satin-large-camel",
+    "shoes": "sandales-perlees",
+    "acc": [
+     "lunettes-ovales-noires"
+    ],
+    "top": "tshirt-oversize-kaki"
+   },
+   "droite": {
+    "bottom": "pantalon-satin-large-camel",
+    "shoes": "sandales-perlees",
+    "acc": [
+     "lunettes-ovales-noires"
+    ],
+    "top": "tshirt-ml-kaki"
+   },
+   "porter_gauche": "Journée de printemps.",
+   "porter_droite": "Journée de printemps.",
+   "statut": "presentee",
+   "inedite": false
+  },
+  {
+   "id": "C06",
+   "lot": 2,
+   "variable": "sensualité (exposition)",
+   "contexte": "Dîner d'été, le soir.",
+   "autres_differences": "matière et manches changent aussi (satin sans manches vs haut froncé manches chauve-souris)",
+   "gauche": {
+    "bottom": "pantalon-satin-large-camel",
+    "shoes": "sandales-dorees-nine-west",
+    "acc": [
+     "bracelets-joncs-dores"
+    ],
+    "top": "haut-col-bateau-fronce-noir"
+   },
+   "droite": {
+    "bottom": "pantalon-satin-large-camel",
+    "shoes": "sandales-dorees-nine-west",
+    "acc": [
+     "bracelets-joncs-dores"
+    ],
+    "top": "haut-dos-nu-satin-noir"
+   },
+   "porter_gauche": "Dîner d'été, le soir.",
+   "porter_droite": "Dîner d'été, le soir.",
+   "statut": "presentee",
+   "inedite": false
+  },
+  {
+   "id": "C07",
+   "lot": 2,
+   "variable": "façon de porter",
+   "contexte": "Journée de printemps.",
+   "autres_differences": "les pièces sont identiques ; la différence est décrite en texte seulement : mesure déclarative, pas visuelle",
+   "gauche": {
+    "layer": "chemise-oversize-rayee-bleue",
+    "top": "tshirt-blanc-basique",
+    "bottom": "jean-large-bleu-clair",
+    "shoes": "mules-argentees",
+    "acc": [
+     "lunettes-ovales-noires"
+    ]
+   },
+   "droite": {
+    "layer": "chemise-oversize-rayee-bleue",
+    "top": "tshirt-blanc-basique",
+    "bottom": "jean-large-bleu-clair",
+    "shoes": "mules-argentees",
+    "acc": [
+     "lunettes-ovales-noires"
+    ]
+   },
+   "porter_gauche": "Chemise boutonnée, rentrée devant seulement, manches retroussées au coude, col ouvert d'un bouton. Le t-shirt ne se voit pas. Journée de printemps.",
+   "porter_droite": "Chemise ouverte, portée comme une veste sur le t-shirt, manches baissées qui couvrent la main, pans libres. Journée de printemps.",
+   "statut": "presentee",
+   "inedite": false
+  },
+  {
+   "id": "C08",
+   "lot": 2,
+   "variable": "contraste des registres",
+   "contexte": "Déjeuner en ville, mi-saison.",
+   "autres_differences": "le haut change de couleur légèrement (crème vs blanc imprimé)",
+   "gauche": {
+    "jacket": "veste-tweed-beige-courte",
+    "bottom": "jupe-longue-froncee-rayee-taupe",
+    "shoes": "ballerines-zebre-massimo-dutti",
+    "top": "blouse-col-v-rayures-creme"
+   },
+   "droite": {
+    "jacket": "veste-tweed-beige-courte",
+    "bottom": "jupe-longue-froncee-rayee-taupe",
+    "shoes": "ballerines-zebre-massimo-dutti",
+    "top": "tshirt-arizona"
+   },
+   "porter_gauche": "Déjeuner en ville, mi-saison.",
+   "porter_droite": "Déjeuner en ville, mi-saison.",
    "statut": "presentee",
    "inedite": false
   }
